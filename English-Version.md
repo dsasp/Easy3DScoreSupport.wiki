@@ -16,7 +16,7 @@ Click here for [english documentation](https://github.com/dsasp/Easy3DScore/blob
 - app does not process personal information 
 - no internet connection needed
 - app data is stored on your device.
-- runs on iOS devices (but is optimized for iPhones)
+- runs on iOS devices with iOS 15.5 or higher, but is optimized for use on iPhones.
 
 Link to App Store coming soon
 
