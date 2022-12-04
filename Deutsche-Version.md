@@ -15,21 +15,10 @@ abweichen.
 
 Für die aktuelle [Dokumentation hier klicken](https://github.com/dsasp/Easy3DScoreSupport/wiki/Deutsche-Dokumentation). 
 
-
-
-## Technische Daten
-- verfügbar in deutsch und englisch.
-- es werden keine persönlichen Daten verarbeitet/gespeichert 
-- keine Internetverbindung erforderlich
-- Daten werden lokal auf deinem Gerät gespeichert
-- läuft auf iOS Geräten ab iOS 15.5, ist aber für iPhones optimiert.
-
-### Versionen
-- v0.9.9 erster Release Kandidat, im Beta Test
-
 ## Link zum AppStore 
 
 in Arbeit... 
+
 
 ## Hilfe bei Fragen
 
@@ -37,3 +26,11 @@ in Arbeit...
 
 in Arbeit ....
 
+## Technische Informationen
+- verfügbar in deutsch und englisch.
+- keine Internetverbindung erforderlich
+- alle App Daten werden nur lokal auf deinem Gerät gespeichert
+- läuft auf iOS Geräten ab iOS 15.5, ist aber für iPhones optimiert
+
+### Versionen
+- v0.9.9 erster Release Kandidat, im Beta Test
