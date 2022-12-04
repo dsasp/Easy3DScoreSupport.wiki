@@ -8,7 +8,10 @@ Die vordefinierten Wertungsarten können angepasst werden um deine Anforderungen
 
 Am Ende einer Runde auf dem 3D Parcours kann eine Zusammenfassung der Ergebnisse als PDF Datei exportiert werden.
 
-### Technische Daten
+## Dokumentation
+Für [Dokumentation hier klicken](https://github.com/dsasp/Easy3DScore/blob/main/de_help.md). 
+
+## Technische Daten
 - verfügbar in deutsch und englisch.
 - es werden keine persönlichen Daten verarbeitet/gespeichert 
 - keine Internetverbindung erforderlich
@@ -17,8 +20,6 @@ Am Ende einer Runde auf dem 3D Parcours kann eine Zusammenfassung der Ergebnisse
 
 Link zum AppStore kommt bald. 
 
-Für [Dokumentation hier klicken](https://github.com/dsasp/Easy3DScore/blob/main/de_help.md). 
+## Hilfe bei Fragen
+[Häufig gestellte Fragen](https://github.com/dsasp/Easy3DScore/blob/main/en_faq.md)
 
-### Unterstützung bei Fragen
-- [Häufig gestellte Fragen](https://github.com/dsasp/Easy3DScore/blob/main/en_faq.md)
-- Kontakt via Email (email coming soon)
