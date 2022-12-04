@@ -15,6 +15,15 @@ app might be different from documentation shown here.
 
 Click here for [english documentation](https://github.com/dsasp/Easy3DScoreSupport/wiki/English-Documentation).
 
+## Link to App Store
+coming soon
+
+## Support
+
+### FAQs
+
+coming soon
+
 ## Technical information
 - available for english and german locale
 - app does not process personal information 
@@ -25,16 +34,3 @@ Click here for [english documentation](https://github.com/dsasp/Easy3DScoreSuppo
 ### Change history
 
 - v0.9.9 release candidate 1, in beta test
-
-## Link to App Store
-
-coming soon
-
-## Support
-
-
-
-
-### FAQs
-
-coming soon
