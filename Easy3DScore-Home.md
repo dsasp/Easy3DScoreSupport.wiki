@@ -1,35 +1,13 @@
-[English version](https://github.com/dsasp/Easy3DScoreSupport/wiki/English-Version)
-
-[Deutsche version](https://github.com/dsasp/Easy3DScoreSupport/wiki/Deutsche-Version)
-
-
-
-# English
-
 Welcome to the Easy3DScore support wiki. A place to find information about Easy3DScore app.
 
-## What is Easy3DScore app?
+[Click here for English version](https://github.com/dsasp/Easy3DScoreSupport/wiki/English-Version)
 
-Easy3DScore is a simple app to document 3D archery scores. 
-It supports creating archers, courses and has a set of built-in 3D archery scoring systems.
+Willkommen zum Easy3DScore Support wiki. Hier findest du Informationen zur Easy3DScore App.
 
-### Features
+[Hier geht's zur deutschen Version](https://github.com/dsasp/Easy3DScoreSupport/wiki/Deutsche-Version)
 
 
-### Technical information
-- available for english and german locale.
-- app does not process personal information 
-- no internet connection needed
-- app data is stored on your device.
-- runs on iPhones
 
-Link to App Store coming soon
-
-For [Documentation click here](https://github.com/dsasp/Easy3DScore/blob/main/en_help.md).
-
-### Support
-- review [FAQs](https://github.com/dsasp/Easy3DScore/blob/main/en_faq.md)
-- contact me via email (email coming soon)
 
 # Deutsch
 
