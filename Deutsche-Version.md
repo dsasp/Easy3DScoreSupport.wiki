@@ -9,7 +9,13 @@ Die vordefinierten Wertungsarten können bei Bedarf angepasst werden.
 Am Ende einer Runde auf dem 3D Parcours kann eine Zusammenfassung der Ergebnisse als PDF Datei exportiert werden.
 
 ## Dokumentation
-Für [Dokumentation hier klicken](https://github.com/dsasp/Easy3DScoreSupport/wiki/Deutsche-Dokumentation). 
+
+Die Dokumentation in diesem Wiki wird ständig angepasst und kann deshalb von der in der App verfügbaren Dokumentation
+abweichen. 
+
+Für die aktuelle [Dokumentation hier klicken](https://github.com/dsasp/Easy3DScoreSupport/wiki/Deutsche-Dokumentation). 
+
+
 
 ## Technische Daten
 - verfügbar in deutsch und englisch.
