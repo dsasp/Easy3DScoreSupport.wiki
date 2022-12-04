@@ -1,4 +1,4 @@
-# Deutsch
+# [Deutsch](https://github.com/dsasp/Easy3DScoreSupport/wiki/Deutsche-Version)
 Willkommen zum **Easy3DScore** Support wiki. Hier findest du Informationen zur Easy3DScore App.
 
 [Hier geht's zur deutschen Version](https://github.com/dsasp/Easy3DScoreSupport/wiki/Deutsche-Version).
