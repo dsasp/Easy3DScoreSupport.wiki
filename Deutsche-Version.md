@@ -18,7 +18,12 @@ Für [Dokumentation hier klicken](https://github.com/dsasp/Easy3DScoreSupport/wi
 - Daten werden lokal auf deinem Gerät gespeichert
 - läuft auf iOS Geräten ab iOS 15.5, ist aber für iPhones optimiert.
 
-Link zum AppStore kommt bald. 
+### Versionen
+- v0.9.9 erster Release Kandidat, im Beta Test
+
+## Link zum AppStore 
+
+in Arbeit... 
 
 ## Hilfe bei Fragen
 
