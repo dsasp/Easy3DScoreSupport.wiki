@@ -16,7 +16,7 @@ Für [Dokumentation hier klicken](https://github.com/dsasp/Easy3DScore/blob/main
 - es werden keine persönlichen Daten verarbeitet/gespeichert 
 - keine Internetverbindung erforderlich
 - Daten werden lokal auf deinem Gerät gespeichert
-- läuft auf iPhones
+- läuft auf iOS Geräten ab iOS 15.5, ist aber für iPhones optimiert.
 
 Link zum AppStore kommt bald. 
 
