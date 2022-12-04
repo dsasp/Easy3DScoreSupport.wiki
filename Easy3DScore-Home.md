@@ -1,5 +1,7 @@
-Für Deutsch hier klicken
-For English click here
+[English version](https://github.com/dsasp/Easy3DScoreSupport/wiki/English-Version)
+
+[Deutsche version](https://github.com/dsasp/Easy3DScoreSupport/wiki/Deutsche-Version)
+
 
 
 # English
