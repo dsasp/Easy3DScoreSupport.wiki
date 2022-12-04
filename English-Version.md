@@ -20,6 +20,5 @@ Click here for [english documentation](https://github.com/dsasp/Easy3DScore/blob
 
 Link to App Store coming soon
 
-### Support
-- review [FAQs](https://github.com/dsasp/Easy3DScore/blob/main/en_faq.md)
-- contact me via email (email coming soon)
+## Support
+- [FAQs](https://github.com/dsasp/Easy3DScore/blob/main/en_faq.md)
