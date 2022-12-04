@@ -9,6 +9,10 @@ app can be exported to PDF file.
 Checkout documentation for more information.
 
 ## Documentation
+
+Documentation is subject to change. The most current version is always in this wiki. The documentation provided in the
+app might be different from documentation shown here.
+
 Click here for [english documentation](https://github.com/dsasp/Easy3DScoreSupport/wiki/English-Documentation).
 
 ## Technical information
