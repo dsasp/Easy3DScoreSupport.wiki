@@ -21,4 +21,7 @@ Click here for [english documentation](https://github.com/dsasp/Easy3DScore/blob
 Link to App Store coming soon
 
 ## Support
-- [FAQs](https://github.com/dsasp/Easy3DScore/blob/main/en_faq.md)
+
+### FAQs
+
+coming soon
