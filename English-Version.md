@@ -18,9 +18,18 @@ Click here for [english documentation](https://github.com/dsasp/Easy3DScoreSuppo
 - app data is stored on your device.
 - runs on iOS devices with iOS 15.5 or higher, but is optimized for use on iPhones.
 
-Link to App Store coming soon
+### Change history
+
+- v0.9.9 release candidate 1, in beta test
+
+## Link to App Store
+
+coming soon
 
 ## Support
+
+
+
 
 ### FAQs
 
