@@ -20,7 +20,7 @@ coming soon
 
 ## Support
 
-#### Disclaimer:
+Disclaimer:
 
 I am continually improving Easy3DScore on a best-can-do basis. 
 App development and support is taking place in my spare time, i.e. 
