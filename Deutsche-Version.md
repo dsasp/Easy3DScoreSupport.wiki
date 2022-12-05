@@ -42,3 +42,11 @@ in Arbeit ....
 
 ### Versionen
 - v0.9.9 erster Release Kandidat, im Beta Test
+
+
+# Hinweise zum Datenschutz
+Alle Daten werden lokal auf dem Gerät gespeichert. Diese können vom Nutzer gelöscht werden. 
+Mit der Deinstallation der App werden alle Nutzerdaten gelöscht. 
+Es gibt keinen automatisierten Austausch von Daten mit anderen Geräten. 
+Ausgewählte Daten können aber vom Nutzer manuell auf andere Geräte übertragen werden. 
+Die App greift nicht auf das Internet zu.
