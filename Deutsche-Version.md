@@ -49,4 +49,4 @@ Alle Daten werden lokal auf dem Gerät gespeichert. Diese können vom Nutzer jed
 Mit der Deinstallation der App werden alle Nutzerdaten gelöscht. 
 Es gibt keinen automatisierten Austausch von Daten mit anderen Geräten. 
 Ausgewählte Daten können aber vom Nutzer manuell auf andere Geräte übertragen werden. 
-Die App greift nicht auf das Internet zu.
+Die App greift nicht auf das Internet zu und legt Daten nur lokal ab.
