@@ -8,17 +8,17 @@ app can be exported to PDF file.
 
 Checkout documentation for more information.
 
-## Documentation
+## Link to App Store
+coming soon
+
+# Documentation
 
 Documentation is subject to change. The most current version is always in this wiki. The documentation provided in the
 app might be different from documentation shown here.
 
 Click here for [english documentation](https://github.com/dsasp/Easy3DScoreSupport/wiki/English-Documentation).
 
-## Link to App Store
-coming soon
-
-## Support
+# Support
 
 Disclaimer:
 
@@ -29,7 +29,7 @@ responses or bug fixes may take some time.
 Thank you for your patience,
 DS
 
-### FAQs
+## FAQs
 
 coming soon
 
@@ -40,6 +40,6 @@ coming soon
 - app data is stored on your device.
 - runs on iOS devices with iOS 15.5 or higher, but is optimized for use on iPhones.
 
-### Change history
+## Change history
 
 - v0.9.9 release candidate 1, in beta test
