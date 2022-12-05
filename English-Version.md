@@ -8,6 +8,8 @@ app can be exported to PDF file.
 
 Checkout documentation for more information.
 
+App is available for iOS devices with iOS 15.5 or higher, but is optimized for use on iPhones.
+
 ## Link to App Store
 coming soon
 
