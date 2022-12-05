@@ -46,3 +46,7 @@ coming soon
 ## Change history
 
 - v0.9.9 release candidate 1, in beta test
+
+# Privacy Information
+
+
