@@ -15,7 +15,7 @@ abweichen.
 
 Für die aktuelle [Dokumentation hier klicken](https://github.com/dsasp/Easy3DScoreSupport/wiki/Deutsche-Dokumentation). 
 
-## Link zum AppStore 
+## Link zum App Store 
 
 in Arbeit... 
 
