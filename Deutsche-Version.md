@@ -6,7 +6,7 @@ Die App wurde bewusst einfach gehalten und beschränkt sich auf wesentliche Ding
 Die App erlaubt das anlegen von Schützen und 3D Parcours, und enthält eine Reihe bekannter Wertungsarten für den 3D Bogensport.
 Die vordefinierten Wertungsarten können bei Bedarf angepasst werden.
 
-Am Ende einer Runde auf dem 3D Parcours kann eine Zusammenfassung der Ergebnisse als PDF Datei exportiert werden.
+Am Ende deiner Runde auf dem 3D Parcours kann eine Zusammenfassung der Ergebnisse als PDF Datei exportiert werden.
 
 Die App läuft z.Zt nur auf iOS Geräten ab iOS 15.5, ist aber für iPhones optimiert.
 
