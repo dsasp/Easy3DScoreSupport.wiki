@@ -37,7 +37,6 @@ in Arbeit ....
 ## Technische Informationen
 - verfügbar in deutsch und englisch.
 - keine Internetverbindung erforderlich
-- alle App Daten werden nur lokal auf deinem Gerät gespeichert
 - läuft auf iOS Geräten ab iOS 15.5, ist aber für iPhones optimiert
 
 ### Versionen
