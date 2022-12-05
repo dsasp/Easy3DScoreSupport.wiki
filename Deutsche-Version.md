@@ -8,6 +8,8 @@ Die vordefinierten Wertungsarten können bei Bedarf angepasst werden.
 
 Am Ende einer Runde auf dem 3D Parcours kann eine Zusammenfassung der Ergebnisse als PDF Datei exportiert werden.
 
+Die App läuft z.Zt nur auf iOS Geräten ab iOS 15.5, ist aber für iPhones optimiert.
+
 ## Link zum App Store 
 
 in Arbeit... 
