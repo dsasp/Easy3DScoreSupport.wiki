@@ -10,7 +10,7 @@ Mit wenigen Schritten kannst du eine 3D Runde starten, du musst
 - die Runde starten
 
 Diese App Dokumentation und Antworten auf häufig gestellte Fragen (FAQs) findest du
-im [Easy3DScore Wiki](https://github.com/dsasp/Easy3DScoreSupport/wiki/Deutsche-Dokumentation).
+im [Easy3DScore Wiki](https://github.com/dsasp/Easy3DScoreSupport/wiki/Deutsche-Version).
 
 ## Schützen anlegen
 
