@@ -22,6 +22,13 @@ in Arbeit...
 
 ## Hilfe bei Fragen
 
+Bemerkung in eigener Sache: 
+
+Ich arbeite weiter an Verbesserungen von Easy3DScore. Die Erstellung und Unterstützung der App findet in meiner Freizeit
+statt. Antworten oder Fehlerbehebungen können deshalb manchmal etwas länger dauern.
+
+Danke für eure Geduld, DS
+
 ### Häufig gestellte Fragen
 
 in Arbeit ....
