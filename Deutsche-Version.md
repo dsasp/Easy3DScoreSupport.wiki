@@ -8,28 +8,27 @@ Die vordefinierten Wertungsarten können bei Bedarf angepasst werden.
 
 Am Ende einer Runde auf dem 3D Parcours kann eine Zusammenfassung der Ergebnisse als PDF Datei exportiert werden.
 
-## Dokumentation
+## Link zum App Store 
+
+in Arbeit... 
+
+# Dokumentation
 
 Die Dokumentation in diesem Wiki wird ständig angepasst und kann deshalb von der in der App verfügbaren Dokumentation
 abweichen. 
 
 Für die aktuelle [Dokumentation hier klicken](https://github.com/dsasp/Easy3DScoreSupport/wiki/Deutsche-Dokumentation). 
 
-## Link zum App Store 
-
-in Arbeit... 
-
-
-## Hilfe bei Fragen
+# Hilfe bei Fragen
 
 Bemerkung in eigener Sache: 
 
 Ich arbeite weiter an Verbesserungen von Easy3DScore. Die Erstellung und Unterstützung der App findet in meiner Freizeit
 statt. Antworten oder Fehlerbehebungen können deshalb manchmal etwas länger dauern.
 
-Danke für eure Geduld, DS
+Danke für deine Geduld, DS
 
-### Häufig gestellte Fragen
+## Häufig gestellte Fragen (FAQs)
 
 in Arbeit ....
 
