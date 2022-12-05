@@ -9,6 +9,8 @@ Perform the following steps to start your 3D Event.
 - review built-in scoring systems
 - start a new event
 
+This documentation and FAQs can be found in the [Easy3DScore Wiki](https://github.com/dsasp/Easy3DScoreSupport/wiki/English-Version).
+
 ## Creating archers
 
 You can add archers from the start screen.
