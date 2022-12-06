@@ -27,9 +27,9 @@ Make your event settings. Tap on a row for updates.
 You can add new archer either from the start screen or from the archer selection list
 when starting a new event.
 </p>
-Start screen
-<br>tap on 'Archers'. The list of archers is shown.
+From the start screen
 <ul>
+<li>tap on 'Archers'. The list of archers is shown</li>
 <li>the list is empty when using the app for the first time
 <li>tap on '+' to add an archer</li> 
 <li>tap 'Done' to save your input</li>
@@ -41,14 +41,14 @@ Hint: you must enter a name, other fields are optional.
 </p>
 
 <h2>How do I add a 3D course?</h2>
+<p>
 You can add new course either from the start screen or from the course selection list
 when starting a new event.
-
-<br>Start Screen
-<br>
-tap on 'Course'. The list of couses is shown.
+</p>
+From the start screen
 </p>
 <ul>
+<li>tap on 'Course'. The list of couses is shown</li>
 <li>the list is empty when using the app for the first time
 <li>tap on '+' to add a course</li> 
 <li>tap 'Done' to save your input</li>
