@@ -27,8 +27,8 @@ Make your event settings. Tap on a row for updates.
 You can add new archer either from the start screen or from the archer selection list
 when starting a new event.
 </p>
-On the start screen, tap on 'Archers'. The list of archers is shown.
-<br>
+<br>Start screen
+tap on 'Archers'. The list of archers is shown.
 <ul>
 <li>the list is empty when using the app for the first time
 <li>tap on '+' to add an archer</li> 
