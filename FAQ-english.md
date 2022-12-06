@@ -78,9 +78,8 @@ Hint: You can modify the built-in scorings systems to fit your needs.
 <p>
 Once you started a new event the scoring screen for the first target is shown. 
 <br>
-The number of the current target is shown. The list of archers set for the event
-is shown below.
-<br>Every row has archer's name and score for the target.
+Screen shows the number of the current target and the list of archers set for the event.
+Every row has archer's name and archer's score for the target.
 </p>
 <ul>
 <li>tap on a row to enter archer's score</li>
