@@ -27,8 +27,8 @@ Make your event settings. Tap on a row for updates.
 You can add new archer either from the start screen or from the archer selection list
 when starting a new event.
 </p>
-<br>Start screen
-tap on 'Archers'. The list of archers is shown.
+Start screen
+<br>tap on 'Archers'. The list of archers is shown.
 <ul>
 <li>the list is empty when using the app for the first time
 <li>tap on '+' to add an archer</li> 
@@ -45,6 +45,7 @@ You can add new course either from the start screen or from the course selection
 when starting a new event.
 
 <br>Start Screen
+<br>
 tap on 'Course'. The list of couses is shown.
 </p>
 <ul>
