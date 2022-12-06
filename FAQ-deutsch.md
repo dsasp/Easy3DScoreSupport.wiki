@@ -112,7 +112,7 @@ Wechsel zum vorheriges Ziel
 
 <h2>Kann ich Zwischenergebnisse während der Runde anschauen?</h2>
 <p>
-Du kannst während einer Runde jederzeit Zwischenergebnisse anzeigen lassen.
+Du kannst dir während einer Runde jederzeit Zwischenergebnisse anzeigen lassen.
 </p>
 <ul>
 <li>tippe auf 'Statistik' um Zwischenergebnisse anzuzeigen</li>
@@ -125,14 +125,14 @@ Tippe auf die Zeile eines Schützen für Details zu diesem Schützen.
 </p>
 
 
-<h2>Wie beende ich eine 3D Runde</h2>
+<h2>Wie beende ich eine Runde</h2>
 <p>
 Du kannst eine Runde jederzeit beenden.
 Tippe auf 'Beenden' um die Runde zu verlassen.
 Informationen über die Runde und Ergebnisse der Schützen werden angezeigt.
 </p>
 <ul>
-<li>tippe auf eine Zeile um detaillierte Ergebnisse für Schützen anzuzeigen</li>
+<li>tippe auf eine Zeile um detaillierte Ergebnisse für den Schützen anzuzeigen</li>
 <li>zum endgültigen beenden der Runde auf 'Beenden' tippen und bestätigen</li>
 <li>um mit der Runde fortzufahren links oben auf '< Zurück' tippen</li>
 </ul>
@@ -140,15 +140,15 @@ Hinweis: <b>Beim beenden der Runde gehen alle Daten der Runde verloren.</b>
 
 <h2>Kann ich Rundenergebnisse exportieren?</h2>
 <p>
-Wenn du eine Runde beendest kannst du vor dem endgültigen verlassen der Runde eine
+Wenn du eine Runde beendest kannst du vor dem endgültigen Verlassen der Runde eine
 Zusammenfassung der Ergebnisse in eine PDF Datei auf deinem Gerät exportieren.
 </p>
 <ul>
-<li>tippe auf 'Speichern' um eine Zusammenfassung der Ergebnisse zu exportieren</li>
-<li>zum anzeigen öffne die 'Dateien' App und wähle 'Auf meinem iPhone'</li>
-<li>die exportierte Datei befindet sich im Ordner 'Easy3DScore'</li> 
+<li>tippe auf 'Speichern' um die Zusammenfassung der Ergebnisse zu exportieren</li>
+<li>öffne die 'Dateien' App und wähle 'Auf meinem iPhone'</li>
+<li>die exportierte Datei findest du im Ordner 'Easy3DScore'</li> 
+<li>tippe auf die Datei um sie anzuzeigen</li>
 </ul>
-
 
 
 <h2>Wie passe ich eine Wertungsart an?</h2>
@@ -165,7 +165,7 @@ Gehe zum Startbildschirm und tippe auf 'Wertung'. Die Wertungsarten werden angez
 <ul>
 <li>tippe auf eine Zeile um Details anzuzeigen, dann 'Bearbeiten'</li>
 <li>die umrahmten Felder können geändert werden</li>
-<li>tippe auf 'Fertig' um die Änderungen zu übernehmen</li>
+<li>tippe auf 'Fertig' um deine Änderungen zu übernehmen</li>
 </ul>
 
 <h2>Kann ich veränderte Wertungsarten zurücksetzen?</h2>
@@ -173,7 +173,7 @@ Gehe zum Startbildschirm und tippe auf 'Wertung'. Die Wertungsarten werden angez
 Die in der App vordefinierten Wertungsarten können nach Änderungen
 jederzeit wiederhergestellt werden.
 <br>
-<b>Hinweis: alle zuvor gemachten Anpassungen gehen verloren.</b>
+<b>Hinweis: alle von dir gemachten Anpassungen gehen verloren.</b>
 </p>
 <ul>
 <li>gehe zum Startbildschirm und tippe auf 'Wertung'. Die Liste der Wertungsarten wird angezeigt.</li>
