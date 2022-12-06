@@ -152,7 +152,7 @@ Before leaving an event you can choose to export event summary to a PDF file on 
 The app supports modifying all built-in scorings systems. You can e.g.
 modify actual arrow scores, or change scoring area names.
 <br>
-Hint: app includes some scoring systems with prefix 'Template...'. Try modifying these, i.e. leave the standard scorings systems unchanged.
+Hint: app includes some scoring systems with prefix 'Template...' these are intended to be modified. Try modifying these before adapting one of the standard scorings systems.
 </p> 
 
 Go to the start screen. Tap on 'Scoring'. The scoring systems are shown.
