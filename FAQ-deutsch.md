@@ -63,12 +63,11 @@ Hinweis: der Parcoursname muß eingetragen werden. Die anderen Felder sind optio
 <p>
 Du erreichst die vordefinierten Wertungsarten vom Startbildschirm.
 Tippe auf 'Wertung'. Die Liste der Wertungsarten wird angezeigt.
-<br>
 Die Liste enthält eine Reihe bekannter 3D Wertungsarten.
 Tippe auf eine Zeile um Details einer Wertungsart anzuzeigen. 
 </p>
 <b>
-Hinweis: Die vordefinierten Wertungsarten können angepasst werden.
+Hinweis: Die vordefinierten Wertungsarten können von dir angepasst werden.
 </b>
 
 <h2>Wie erfasse ich Treffer für ein Ziel?</h2>
