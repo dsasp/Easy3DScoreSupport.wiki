@@ -28,6 +28,7 @@ You can add new archer either from the start screen or from the archer selection
 when starting a new event.
 </p>
 On the start screen, tap on 'Archers'. The list of archers is shown.
+<br>
 <ul>
 <li>the list is empty when using the app for the first time
 <li>tap on '+' to add an archer</li> 
