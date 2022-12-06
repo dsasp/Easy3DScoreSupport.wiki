@@ -133,7 +133,7 @@ General event information and archer results are shown.
 <li>tap 'Exit' again and confirm leaving the event</li>
 <li>to continue event, tap on '< Back' in top left corner</li>
 </ul>
-HinT: <b>Leaving the event will delete all event data.</b>
+Hint: <b>Leaving the event will delete all event data.</b>
 
 <h2>How to export event result?</h2>
 <p>
