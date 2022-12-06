@@ -158,10 +158,11 @@ kannst du z.B. Pfeilwertungen für Trefferzonen oder die Namen der
 Trefferzonen anpassen.
 <br>
 Hinweis: Die App enthält einige Wertungsarten mit
-Namen wie 'Muster ...'. Versuche zuerst diese anzupassen.
+Namen wie 'Muster ...'. Versuche zuerst diese anzupassen. Diese 'Muster' sind für Anpassungen gedacht. Du 
+aber auch alle anderen Wertungsarten anpasse.
 </p> 
 
-Gehe zum Startbildschirm und tippe auf 'Wertung'. Die Wertungsarten werden angezeigt.
+Gehe zum Startbildschirm und tippe auf 'Wertung'. Die Liste der Wertungsarten erscheint.
 <ul>
 <li>tippe auf eine Zeile um Details anzuzeigen, dann 'Bearbeiten'</li>
 <li>die umrahmten Felder können geändert werden</li>
