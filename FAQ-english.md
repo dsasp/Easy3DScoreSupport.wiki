@@ -8,7 +8,7 @@ Information about the app and the most current FAQs are available in the
 
 <h2>How to start a 3D event?</h2>
 
-<p>Go to the startscreen.</p>
+<p>Go to the start screen.</p>
 <ul>
 <li>tap on 'New Event', the screen for event configuration is shown</li>
 </ul>
