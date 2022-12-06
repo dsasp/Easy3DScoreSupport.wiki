@@ -6,7 +6,7 @@ Weitere Information und aktuelle Antworten auf häufig gestellte Fragen (FAQs) f
 im <a href="https://github.com/dsasp/Easy3DScoreSupport/wiki/Deutsche-Version">Easy3DScore Wiki</a>.
 </p>
 
-<h2>Wie starte ich schnell meine erste 3D Runde?</h2>
+<h2>Wie starte ich eine 3D Runde?</h2>
 
 <p>Gehe zum Startbildschirm.</p>
 <ul>
@@ -22,7 +22,7 @@ Mache die Rundeneinstellungen. Tippe auf die jeweilige Zeile für Änderungen.
 <li>du kannst optional den vorgeschlagenen Rundennamen ändern und einen Parcours wählen</li>
 </ul>
 
-<h2>Wie lege ich neue Schützen an?</h2>
+<h2>Wie lege ich Schützen an?</h2>
 <p>
 Schützen können entweder vom Startbildschirm oder in der Auswahlliste
 beim Start einer neuen Runde angelegt werden. 
@@ -168,7 +168,7 @@ Gehe zum Startbildschirm und tippe auf 'Wertung'. Die Wertungsarten werden angez
 <li>tippe auf 'Fertig' um die Änderungen zu übernehmen</li>
 </ul>
 
-<h2>Kann ich die Wertungsarten zurücksetzen?</h2>
+<h2>Kann ich veränderte Wertungsarten zurücksetzen?</h2>
 <p>
 Die in der App vordefinierten Wertungsarten können nach Änderungen
 jederzeit wiederhergestellt werden.
