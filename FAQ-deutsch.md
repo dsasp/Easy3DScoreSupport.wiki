@@ -138,7 +138,7 @@ Du kannst während einer Runde jederzeit Zwischenergebnisse anzeigen lassen.
 </p>
 <ul>
 <li>tippe auf 'Statistik' um Zwischenergebnisse anzuzeigen</li>
-</ulY
+</ul>
 <p>
 Allgemeine Informationen und die Schützen mit absteigender Gesamtpunktzahl
 werden angezeigt.
