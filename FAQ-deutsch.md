@@ -125,7 +125,7 @@ Tippe auf die Zeile eines Schützen für Details zu diesem Schützen.
 </p>
 
 
-<h2>Wie beende ich eine Runde</h2>
+<h2>Wie beende ich die Runde?</h2>
 <p>
 Du kannst eine Runde jederzeit beenden.
 Tippe auf 'Beenden' um die Runde zu verlassen.
