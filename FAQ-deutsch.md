@@ -109,8 +109,23 @@ Wechsel zum vorheriges Ziel
 <li>tippe auf '< < <' links von der aktuellen Ziel Nummer</li>
 </ul>
 
-<h2>Wie beende ich eine 3D Runde</h2>
 
+<h2>Kann ich Zwischenergebnisse während der Runde anschauen?</h2>
+<p>
+Du kannst während einer Runde jederzeit Zwischenergebnisse anzeigen lassen.
+</p>
+<ul>
+<li>tippe auf 'Statistik' um Zwischenergebnisse anzuzeigen</li>
+</ul>
+<p>
+Allgemeine Informationen und die Schützen mit absteigender Gesamtpunktzahl
+werden angezeigt.
+<br>
+Tippe auf die Zeile eines Schützen für Details zu diesem Schützen.
+</p>
+
+
+<h2>Wie beende ich eine 3D Runde</h2>
 <p>
 Du kannst eine Runde jederzeit beenden.
 Tippe auf 'Beenden' um die Runde zu verlassen.
@@ -134,19 +149,7 @@ Zusammenfassung der Ergebnisse in eine PDF Datei auf deinem Gerät exportieren.
 <li>die exportierte Datei befindet sich im Ordner 'Easy3DScore'</li> 
 </ul>
 
-<h2>Kann ich Zwischenergebnisse während der Runde anschauen?</h2>
-<p>
-Du kannst während einer Runde jederzeit Zwischenergebnisse anzeigen lassen.
-</p>
-<ul>
-<li>tippe auf 'Statistik' um Zwischenergebnisse anzuzeigen</li>
-</ul>
-<p>
-Allgemeine Informationen und die Schützen mit absteigender Gesamtpunktzahl
-werden angezeigt.
-<br>
-Tippe auf die Zeile eines Schützen für Details zu diesem Schützen.
-</p>
+
 
 <h2>Wie passe ich eine Wertungsart an?</h2>
 <p>
