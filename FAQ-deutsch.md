@@ -1,8 +1,10 @@
 <h1>Häufig gestellte Fragen</h1>
 
 <h2>Wo gibt es Hilfe zur App?</h2>
+<p>
 Die aktuelle App Dokumentation und Antworten auf häufig gestellte Fragen (FAQs) findest du
-im [Easy3DScore Wiki](https://github.com/dsasp/Easy3DScoreSupport/wiki/Deutsche-Version).
+im <a href="https://github.com/dsasp/Easy3DScoreSupport/wiki/Deutsche-Version">Easy3DScore Wiki</a>.
+</p>
 
 <h2>Wie starte ich schnell meine erste 3D Runde?</h2>
 
