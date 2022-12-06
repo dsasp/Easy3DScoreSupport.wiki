@@ -14,25 +14,12 @@ Die App läuft z.Zt nur auf iOS Geräten ab iOS 15.5, ist aber für iPhones opti
 
 in Arbeit... 
 
-# Dokumentation
+# Häufig gestellte Fragen (FAQs)
 
-Die Dokumentation in diesem Wiki wird ständig angepasst und kann deshalb von der in der App verfügbaren Dokumentation
-abweichen. 
+Fragen/Antworten in diesem Wiki werden bei Bedarf aktualisiert und können deshalb von Informationen in der App abweichen. 
 
-Für die aktuelle [Dokumentation hier klicken](https://github.com/dsasp/Easy3DScoreSupport/wiki/Deutsche-Dokumentation). 
+Für [Häufig gestellte Fragen hier klicken](https://github.com/dsasp/Easy3DScoreSupport/wiki/FAQ-deutsch). 
 
-# Hilfe bei Fragen
-
-Bemerkung in eigener Sache: 
-
-Ich arbeite weiter an Verbesserungen von Easy3DScore. Die Erstellung und Unterstützung der App findet in meiner Freizeit
-statt. Antworten oder Fehlerbehebungen können deshalb manchmal etwas länger dauern.
-
-Danke für deine Geduld, DS
-
-## Häufig gestellte Fragen (FAQs)
-
-in Arbeit ....
 
 ## Technische Informationen
 - verfügbar in deutsch und englisch.
@@ -42,6 +29,12 @@ in Arbeit ....
 ### Versionen
 - v0.9.9 erster Release Kandidat, im Beta Test
 
+### Wie geht's weiter mit der App?
+
+Ich arbeite weiter an Verbesserungen von Easy3DScore. Die Erstellung und Unterstützung der App findet in meiner Freizeit
+statt. Antworten, Verbesserungen oder Fehlerbehebungen können deshalb manchmal etwas länger dauern.
+
+Danke für deine Geduld
 
 # Hinweise zum Datenschutz
 Alle Daten werden lokal auf dem Gerät gespeichert. Diese können vom Nutzer jederzeit gelöscht werden. 
