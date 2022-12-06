@@ -1,1 +1,178 @@
-FAQs english version - under construction
+<h1>Frequently Asked Questions</h1>
+
+<h2>Where do I get info about the app?</h2>
+<p>
+Information about the app and the most current FAQs are available in the
+<a href="https://github.com/dsasp/Easy3DScoreSupport/wiki/English-Version">Easy3DScore Wiki</a>.
+</p>
+
+<h2>How to start a 3D event?</h2>
+
+<p>Go to the startscreen.</p>
+<ul>
+<li>tap on 'New Event', the screen for event configuration is shown</li>
+</ul>
+<p>
+Make your event settings. Tap on a row for updates.
+</p>
+<ul>
+<li>add archer(s) to the event</li>
+<li>select a scoring system</li>
+<li>tap on 'Start event'</li>
+<li>change event name and add a course (both optional)</li>
+</ul>
+
+<h2>How to add an archer?</h2>
+<p>
+You can add new archer either from the start screen or from the archer selection list
+when starting a new event.
+
+<br>Start Screen
+tap on 'Archers'. The list of archers is shown.
+</p>
+<ul>
+<li>the list is empty when using the app for the first time
+<li>tap on '+' to add an archer</li> 
+<li>tap 'Done' to save your input</li>
+</ul>
+<p>
+Hint: you must enter a name, other fields are optional.
+<b>
+<br>You must add at least one archer prior to starting an event.</b>
+</p>
+
+<h2>How do I add a 3D course?</h2>
+You can add new course either from the start screen or from the course selection list
+when starting a new event.
+
+<br>Start Screen
+tap on 'Course'. The list of couses is shown.
+</p>
+<ul>
+<li>the list is empty when using the app for the first time
+<li>tap on '+' to add a course</li> 
+<li>tap 'Done' to save your input</li>
+</ul>
+<p>
+Hint: you must enter a name, other fields are optional.
+<br>
+Adding course is optional. No course is need to start an event.
+</p>
+
+
+
+<h2>Which scorings systems are available?</h2> 
+<p>
+To review built-in scoring systems go to the start screen and tap on 'Scoring'.
+The list of scoring systems is shown.
+
+<br>
+The list includes some famous 3D scoring systems.
+Tap on a row for mores details. 
+</p>
+<b>
+Hint: You can modify the built-in scorings systems to fit your needs.
+</b>
+
+<h2>How do I track scores for a target?</h2>
+<p>
+Once you started a new event the scoring screen for the first target is shown. 
+<br>
+The number of the current target is shown. The list of archers set for the event
+is shown below.
+<br>Every row has archer's name and score for the target.
+</p>
+<ul>
+<li>tap on a row to enter archer's score</li>
+<li>select scores, when ready tap 'Done'</li>
+</ul>
+
+<p>
+Hint:<b>you cannot move on to next target unless scores for all archers have been entered.</b> 
+<br> 
+In case an archers wants to skip a target, you need to score the target as 'miss'.
+</p>
+
+<h2>How do I move to next/previous target?</h2>
+<p>
+You can move between scored targets, i.e. scores for all archers have been set, at any time.
+You can review or update scores for previous targets. 
+</p>
+Moving forward to next target
+<ul>
+<li>tap on text 'Target # >' in top right corner, or</li>
+<li>tap on '> > >' right to current target number</li>
+</ul>
+Moving backward to previous target
+<ul>
+<li>tap on text '< Target #' in top left corner, or</li>
+<li>tap on '< < <' left to current target number</li>
+</ul>
+
+
+<h2>Can I look at intermediate results during the event?</h2>
+<p>
+You can review intermediate results at any time.
+</p>
+<ul>
+<li>tap on 'Statistics' to show intermediate results</li>
+</ul>
+<p>
+General event information and archers sorted by total score will show.
+<br>
+Tap on a row to see archer details.
+</p>
+
+
+<h2>How to exit an event?</h2>
+<p>
+You can exit an event at any time. Tap on 'Exit' to leave the event.
+General event information and archer results are shown.
+</p>
+<ul>
+<li>tap on a row for archer details</li>
+<li>tap 'Exit' again and confirm leaving the event</li>
+<li>to continue event, tap on '< Back' in top left corner</li>
+</ul>
+HinT: <b>Leaving the event will delete all event data.</b>
+
+<h2>How to export event result?</h2>
+<p>
+Before leaving an event you can choose to export event summary to a PDF file on you device .
+</p>
+<ul>
+<li>tap on 'Save' to export event summary</li>
+<li>open the 'Files' app and select 'On my iPhone'</li>
+<li>exported file is in folder 'Easy3DScore'</li> 
+<li>tap on the file to display it</li>
+</ul>
+
+
+<h2>How do I modify a scoring system?</h2>
+<p>
+The app supports modifying all built-in scorings systems. You can e.g.
+modify actual arrow scores, or change scoring area names.
+<br>
+Hint: app includes some scoring systems with prefix 'Template...'. Try modifying these, i.e. leave the standard scorings systems unchanged.
+</p> 
+
+Go to the start screen. Tap on 'Scoring'. The scoring systems are shown.
+<ul>
+<li>tap on a row to open the details/edit view, then tap 'Edit'</li>
+<li>data in all framed areas can be modified</li>
+<li>tap 'Done' to save your updates</li>
+</ul>
+
+<h2>Can I restores built-in scoring systems?</h2>
+<p>
+You can restore built-in scoring systems. <b>This resets your changes.</b>
+</p>
+<ul>
+<li>go to the start screen, tap on 'Scoring'. Available scorings systems are shown.</li>
+<li>tap on the 'Reset' icon in top right corner and confirm reset</li>
+</ul>
+
+<h2>What about privacy?</h2>
+<p>
+
+</p>
