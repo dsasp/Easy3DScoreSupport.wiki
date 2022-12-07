@@ -152,13 +152,12 @@ Zusammenfassung der Ergebnisse in eine PDF Datei auf deinem Gerät exportieren.
 
 <h2>Wie passe ich eine Wertungsart an?</h2>
 <p>
-Die App erlaubt es alle vordefinierten Wertungsarten anzupassen. Damit
-kannst du z.B. Pfeilwertungen für Trefferzonen oder die Namen der
-Trefferzonen anpassen.
-<br>
-Hinweis: Die App enthält einige Wertungsarten mit
-Namen wie 'Muster ...'. Versuche zuerst diese anzupassen. Diese 'Muster' sind für Anpassungen gedacht. Du 
-aber auch alle anderen Wertungsarten anpasse.
+Die App erlaubt es die vordefinierten Wertungsarten anzupassen. Du kannst
+den Namen der Wertungsart, Pfeilwertungen für Trefferzonen oder die Namen der Trefferzonen nach deinen Wünschen anpassen.
+</p>
+<p>
+Hinweis: Einige Wertungsarten heissen 'Muster...' . Diese 'Muster' sind für Anpassungen gedacht. Du 
+kannst aber alle Wertungsarten anpassen.
 </p> 
 
 Gehe zum Startbildschirm und tippe auf 'Wertung'. Die Liste der Wertungsarten erscheint.
@@ -170,8 +169,7 @@ Gehe zum Startbildschirm und tippe auf 'Wertung'. Die Liste der Wertungsarten er
 
 <h2>Kann ich veränderte Wertungsarten zurücksetzen?</h2>
 <p>
-Die in der App vordefinierten Wertungsarten können nach Änderungen
-jederzeit wiederhergestellt werden.
+Die bei Installation in der App vorhandenen Wertungsarten können wiederhergestellt werden.
 <br>
 <b>Hinweis: alle von dir gemachten Anpassungen gehen verloren.</b>
 </p>
