@@ -1,6 +1,6 @@
 # What is Easy3DScore app?
 
-A simple app for 3D archery.\nUse your iPhone to track scores on a 3D archery event.
+A simple app for 3D archery. Use your iPhone to track scores on a 3D archery event.
 
 App supports creating archers, creating 3D courses, and has a set of built-in 3D archery scoring systems.
 Built-in scoring systems can be modified to fit your needs. 
