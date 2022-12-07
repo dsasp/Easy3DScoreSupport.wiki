@@ -2,7 +2,7 @@
 
 <h2>Wo gibt es Info zur App?</h2>
 <p>
-Information zur App und aktuelle Antworten auf häufig gestellte Fragen (FAQs) findest du
+Informationen zur App und aktuelle Antworten auf häufig gestellte Fragen (FAQs) findest du
 im <a href="https://github.com/dsasp/Easy3DScoreSupport/wiki/Deutsche-Version">Easy3DScore Wiki</a>.
 </p>
 
