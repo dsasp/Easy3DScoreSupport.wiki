@@ -7,7 +7,8 @@ Die vordefinierten Wertungsarten können bei Bedarf angepasst werden.
 
 Am Ende deiner Runde auf dem 3D Parcours kann eine Zusammenfassung der Ergebnisse als PDF Datei exportiert werden.
 
-Die App läuft z.Zt nur auf iOS Geräten ab iOS 15.5, ist aber für iPhones optimiert (Querformat ist nicht unterstützt).
+Die App läuft auf iOS Geräten ab iOS 15.5, ist aber für iPhones optimiert (Querformat ist nicht unterstützt).
+Es wird keine Internetverbindung benötigt. Hilfe ist in die App integriert.
 
 ## Link zum App Store 
 
@@ -19,21 +20,15 @@ Fragen/Antworten in diesem Wiki werden bei Bedarf aktualisiert und können desha
 
 Für [Häufig gestellte Fragen hier klicken](https://github.com/dsasp/Easy3DScoreSupport/wiki/FAQ-deutsch). 
 
+## Versionen
+- v0.9.9 im Test, noch nicht im App Store verfügbar
 
-## Technische Informationen
-- verfügbar in deutsch und englisch.
-- keine Internetverbindung erforderlich
-- läuft auf iOS Geräten ab iOS 15.5, ist aber für iPhones optimiert
-
-### Versionen
-- v0.9.9 erster Release Kandidat, im Beta Test
-
-### Wie geht's weiter mit der App?
+## Wie geht's weiter mit der App?
 
 Ich arbeite weiter an Verbesserungen von Easy3DScore. Die Erstellung und Unterstützung der App findet in meiner Freizeit
 statt. Antworten, Verbesserungen oder Fehlerbehebungen können deshalb manchmal etwas länger dauern.
 
-Danke für deine Geduld
+Danke für deine Geduld.
 
 # Hinweise zum Datenschutz
 Alle Daten werden lokal auf dem Gerät gespeichert. Diese können vom Nutzer jederzeit gelöscht werden. 
