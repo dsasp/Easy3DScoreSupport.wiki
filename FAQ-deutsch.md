@@ -16,10 +16,11 @@ im <a href="https://github.com/dsasp/Easy3DScoreSupport/wiki/Deutsche-Version">E
 Tippe auf eine Zeile um eine Einstellung anzupassen.
 </p>
 <ul>
+<li>verwende den vorgeschlagenen Rundennamen oder passe ihn an</li> 
 <li>füge Schützen zu deiner Runde hinzu</li>
-<li>wähle die Wertungsart</li>
+<li>wähle eine Wertungsart</li>
+<li>wähle einen Parcours oder starte die Runde ohne Parcours</li>
 <li>tippe auf 'Runde starten'</li>
-<li>du kannst optional den vorgeschlagenen Rundennamen ändern und einen Parcours wählen</li>
 </ul>
 
 <h2>Wie lege ich Schützen an?</h2>
