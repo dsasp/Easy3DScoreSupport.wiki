@@ -17,9 +17,10 @@ Information about the app and the most current FAQs are available in the
 Tap on a row to change an event configuration item.
 </p>
 <ul>
+<li>change event name or accept the default</li>
 <li>add archer(s) to the event</li>
 <li>select a scoring system</li>
-<li>change event name and/or add a course (both items optional)</li>
+<li>add a course or continue w/o course</li>
 <li>tap on 'Start event'</li>
 </ul>
 
