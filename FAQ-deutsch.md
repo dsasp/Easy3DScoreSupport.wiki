@@ -58,13 +58,19 @@ Der Parcoursname muß eingetragen werden. Die anderen Felder sind optional.
 
 <h2>Welche Wertungsarten gibt es?</h2> 
 <p>
-Du erreichst die vordefinierten Wertungsarten vom Startbildschirm.
-Tippe auf 'Wertung'. Die Liste der Wertungsarten wird angezeigt.
-Die Liste enthält eine Reihe bekannter 3D Wertungsarten.
-Tippe auf eine Zeile um Details einer Wertungsart anzuzeigen. 
+Eine Übersicht der Wertungsarten siehst du in der Auswahlliste beim Starten einer neuen Runde.
+In der Auswahlliste wird nur der Name und eine Kurzbeschreibung angezeigt. 
 </p>
 <p>
-<b>Die vordefinierten Wertungsarten können von dir angepasst werden.</b>
+Um alle Details zu den Wertungsarten zu sehen
+<ul>
+<li>gehe zum Startbildschirm und tippe auf 'Wertung', die Liste der Wertungsarten erscheint</li>
+<li>tippe auf eine Zeile um die Details einer Wertungsart anzuzeigen</li>
+</ul>
+
+<p>
+Die Liste enthält eine Reihe bekannter 3D Wertungsarten.
+<b>Diese Wertungsarten können von dir angepasst werden.</b>
 </p>
 
 
@@ -72,10 +78,10 @@ Tippe auf eine Zeile um Details einer Wertungsart anzuzeigen.
 <p>
 Nach Beginn einer neuen Runde erscheint der Bildschirm für die
 Treffereingabe des ersten Ziels.
-<br>
+</p>
+<p>
 Die Nummer des aktuellen Ziels wird angezeigt. Die Liste der Schützen
-in der Runde erscheint darunter. 
-<br>Die Liste zeigt den Namen und die Punktzahl des Schützen für das Ziel.
+in der Runde erscheint darunter. Die Liste zeigt den Namen und die Punktzahl des Schützen für das Ziel.
 </p>
 <ul>
 <li>tippe auf die Zeile eines Schützen um Treffer einzugeben</li>
@@ -91,7 +97,6 @@ Falls eine Schütze ein Ziel nicht schiesst musst du das Ziel als Fehlschuss wer
 <h2>Wie komme ich zum nächsten/vorherigen Ziel?</h2>
 <p>
 Du kannst jederzeit zwischen Zielen mit vollständiger Wertung, d.h. Treffer für alle Schützen sind eingegeben, wechseln.
-<br>
 Damit kannst du Ergebnisse von vorherigen Zielen kontrollieren bzw. korrigieren.
 </p>
 Wechsel zum nächstes Ziel
@@ -112,10 +117,11 @@ Du kannst dir während einer Runde jederzeit Zwischenergebnisse anzeigen lassen.
 </p>
 <ul>
 <li>tippe auf 'Statistik' um Zwischenergebnisse anzuzeigen</li>
+<li>tippe auf '<' um zum vorherig Bildschirm zurückzukehren</li>
 </ul>
 <p>
-Allgemeine Informationen und die Schützen mit absteigender Gesamtpunktzahl
-werden angezeigt. Tippe auf die Zeile eines Schützen für Details zum Schützen.
+Einige Informationen der Runde und die Schützen mit absteigender Gesamtpunktzahl
+werden angezeigt. Tippe auf eine Zeile für Details zum Schützen.
 </p>
 
 
@@ -130,7 +136,9 @@ Informationen über die Runde und Ergebnisse der Schützen werden angezeigt.
 <li>zum endgültigen beenden der Runde auf 'Beenden' tippen und bestätigen</li>
 <li>um mit der Runde fortzufahren links oben auf '< Zurück' tippen</li>
 </ul>
+<p>
 <b>Beim beenden der Runde gehen alle Daten der Runde verloren.</b>
+</p>
 
 <h2>Kann ich Rundenergebnisse exportieren?</h2>
 <p>
@@ -138,7 +146,7 @@ Wenn du eine Runde beendest kannst du vor dem endgültigen Verlassen der Runde e
 Zusammenfassung der Ergebnisse in eine PDF Datei auf deinem Gerät exportieren.
 </p>
 <ul>
-<li>tippe auf 'Speichern' um die Zusammenfassung der Ergebnisse zu exportieren</li>
+<li>tippe auf 'Speichern' um die Zusammenfassung zu exportieren</li>
 <li>öffne die 'Dateien' App und wähle 'Auf meinem iPhone'</li>
 <li>die exportierte Datei findest du im Ordner 'Easy3DScore'</li> 
 <li>tippe auf die Datei um sie anzuzeigen</li>
