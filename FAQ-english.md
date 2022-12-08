@@ -8,12 +8,13 @@ Information about the app and the most current FAQs are available in the
 
 <h2>How to start a 3D event?</h2>
 
-<p>Go to the start screen.</p>
+
 <ul>
+<li>go to the start screen</li>
 <li>tap on 'New Event', the screen for event configuration is shown</li>
 </ul>
 <p>
-Make your event settings. Tap on a row for updates.
+Tap on a row to change an event configuration item.
 </p>
 <ul>
 <li>add archer(s) to the event</li>
@@ -27,17 +28,19 @@ Make your event settings. Tap on a row for updates.
 You can add new archer either from the start screen or from the archer selection list
 when starting a new event.
 </p>
-From the start screen
+
 <ul>
-<li>tap on 'Archers'. The list of archers is shown</li>
+<li>go to the start screen</li>
+<li>tap on 'Archers', the list of archers is shown</li>
 <li>the list is empty when using the app for the first time
 <li>tap on '+' to add an archer</li> 
 <li>tap 'Done' to save your input</li>
 </ul>
+
 <p>
-Hint: you must enter a name, other fields are optional.
+You must enter archer's name, other fields are optional.
 <b>
-<br>You must add at least one archer prior to starting an event.</b>
+You must add at least one archer prior to starting an event.</b>
 </p>
 
 <h2>How do I add a 3D course?</h2>
@@ -45,39 +48,45 @@ Hint: you must enter a name, other fields are optional.
 You can add new course either from the start screen or from the course selection list
 when starting a new event.
 </p>
-From the start screen
-</p>
+
 <ul>
+<li>go to the start screen</li>
 <li>tap on 'Course'. The list of couses is shown</li>
 <li>the list is empty when using the app for the first time
 <li>tap on '+' to add a course</li> 
 <li>tap 'Done' to save your input</li>
 </ul>
 <p>
-Hint: you must enter a name, other fields are optional.
-<br>
+You must enter course name, other fields are optional.
+<b>
 Adding course is optional. No course is need to start an event.
+</b>
 </p>
 
 
 
 <h2>Which scorings systems are available?</h2> 
 <p>
-To review built-in scoring systems go to the start screen and tap on 'Scoring'.
-The list of scoring systems is shown.
+You can checkout scoring systems from the selection screen when starting a new event.
+The selection screen does show scoring system name and a short description.
+To review details of the scoring systems .
 
-<br>
+
+<ul>
+<li>go to the start screen and tap on 'Scoring', the list of scoring systems is shown</li>
+<li>tap on a row for full details</li> 
+</ul>
+<p>
 The list includes some famous 3D scoring systems.
-Tap on a row for mores details. 
-</p>
 <b>
-Hint: You can modify the built-in scorings systems to fit your needs.
+You can modify the scorings systems to fit your needs.
 </b>
+</p>
+
 
 <h2>How do I track scores for a target?</h2>
 <p>
 Once you started a new event the scoring screen for the first target is shown. 
-<br>
 Screen shows the number of the current target and the list of archers set for the event.
 Every row has archer's name and archer's score for the target.
 </p>
@@ -87,8 +96,7 @@ Every row has archer's name and archer's score for the target.
 </ul>
 
 <p>
-Hint:<b>you cannot move on to next target unless scores for all archers have been entered.</b> 
-<br> 
+<b>You cannot move on to next target unless scores for all archers have been entered.</b> 
 In case an archers wants to skip a target, you need to score the target as 'miss'.
 </p>
 
@@ -118,8 +126,7 @@ You can review intermediate results at any time.
 </ul>
 <p>
 General event information and archers sorted by total score will show.
-<br>
-Tap on a row to see archer details.
+Tap on a row for full archer details.
 </p>
 
 
@@ -133,7 +140,9 @@ General event information and archer results are shown.
 <li>tap 'Exit' again and confirm leaving the event</li>
 <li>to continue event, tap on '< Back' in top left corner</li>
 </ul>
-Hint: <b>Leaving the event will delete all event data.</b>
+<p>
+<b>Leaving the event will delete all event data.</b>
+</p>
 
 <h2>How to export event result?</h2>
 <p>
@@ -153,11 +162,12 @@ The app supports modifying all built-in scorings systems. You can e.g.
 modify arrow scores by scoring area, or change scoring area names.
 </p> 
 <p>
-Hint: app includes some scoring systems with prefix 'Template...' these are intended to be modified. Try modifying these before adapting one of the standard scorings systems.
+App includes some scoring systems with prefix 'Template...' these are intended to be modified. Try modifying these before adapting one of the standard scorings systems.
 </p>
 
-Go to the start screen, and tap on 'Scoring'. The scoring systems are shown.
+
 <ul>
+<li>go to the start screen, and tap on 'Scoring', scoring systems are shown</li>
 <li>tap on a row to open the details/edit view, then tap 'Edit'</li>
 <li>data in framed areas can be modified</li>
 <li>tap 'Done' to save your updates</li>
