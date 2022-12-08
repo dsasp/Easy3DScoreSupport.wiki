@@ -51,7 +51,7 @@ when starting a new event.
 
 <ul>
 <li>go to the start screen</li>
-<li>tap on 'Course'. The list of couses is shown</li>
+<li>tap on 'Course', the list of couses is shown</li>
 <li>the list is empty when using the app for the first time
 <li>tap on '+' to add a course</li> 
 <li>tap 'Done' to save your input</li>
