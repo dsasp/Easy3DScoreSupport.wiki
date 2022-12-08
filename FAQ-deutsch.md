@@ -137,10 +137,10 @@ Informationen über die Runde und Ergebnisse der Schützen werden angezeigt.
 <li>um mit der Runde fortzufahren links oben auf '< Zurück' tippen</li>
 </ul>
 <p>
-<b>Beim beenden der Runde gehen alle Daten der Runde verloren.</b>
+<b>Beenden der Runde löscht alle Daten der Runde.</b>
 </p>
 
-<h2>Kann ich Rundenergebnisse exportieren?</h2>
+<h2>Kann ich Ergebnisse einer Runde exportieren?</h2>
 <p>
 Wenn du eine Runde beendest kannst du vor dem endgültigen Verlassen der Runde eine
 Zusammenfassung der Ergebnisse in eine PDF Datei auf deinem Gerät exportieren.
