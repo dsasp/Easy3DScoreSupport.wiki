@@ -10,7 +10,7 @@ im <a href="https://github.com/dsasp/Easy3DScoreSupport/wiki/Deutsche-Version">E
 
 <ul>
 <li>gehe zum Startbildschirm</li>
-<li>tippe auf 'Neue Runde', der Bildschirm für die Einstellungen der Runde erscheint.</li>
+<li>tippe auf 'Neue Runde', der Bildschirm für die Einstellungen der Runde erscheint</li>
 </ul>
 <p>
 Tippe auf eine Zeile um eine Einstellung anzupassen.
