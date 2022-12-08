@@ -164,7 +164,7 @@ kannst aber alle Wertungsarten anpassen.
 </p> 
 
 <ul>
-<li>Gehe zum Startbildschirm und tippe auf 'Wertung', die Liste der Wertungsarten erscheint</li>
+<li>gehe zum Startbildschirm und tippe auf 'Wertung', die Liste der Wertungsarten erscheint</li>
 <li>tippe auf eine Zeile um Details anzuzeigen, dann 'Bearbeiten'</li>
 <li>die umrahmten Felder können geändert werden</li>
 <li>tippe auf 'Fertig' um deine Änderungen zu übernehmen</li>
