@@ -1,13 +1,12 @@
 # What is Easy3DScore app?
 
-A simple app for 3D archery. Use your iPhone to track scores on a 3D archery event.
+A simple app for 3D archery. Use your iPhone as scoresheet for a 3D archery event.
 
-App supports creating archers, creating 3D courses, and has a set of built-in 3D archery scoring systems.
-Built-in scoring systems can be modified to fit your needs. 
-
-A summary of your 3D archery event can be exported to PDF file.
+App supports defining archers and 3D courses for an event, and has a set of built-in 3D archery scoring systems.
+Built-in scoring systems can be modified to fit your needs. A summary an event can be exported to PDF file.
 
 App is available for iOS devices with iOS 15.5 or higher, but is optimized for use on iPhones (landscape mode is not supported).
+No internet connection is needed. FAQs are built-into the app.
 
 ## Link to App Store
 coming soon
@@ -19,14 +18,9 @@ app might be different.
 
 Click here for [Frequently Asked Questions](https://github.com/dsasp/Easy3DScoreSupport/wiki/FAQ-english).
 
-## Technical information
-- available for english and german locale
-- no internet connection needed
-- runs on iOS devices with iOS 15.5 or higher, but is optimized for use on iPhones.
+## Versions
 
-## Change history
-
-- v0.9.9 release candidate 1, in beta test
+- v0.9.9 under testing, not yet available in App Store
 
 ## Outlook
 
@@ -34,7 +28,7 @@ I am continually improving Easy3DScore on a best-can-do basis.
 App development and support is taking place in my spare time, i.e. 
 responses or bug fixes may take some time.
 
-Thank you for your patience,
+Thank you for your patience
 
 # Privacy Information
 
