@@ -69,8 +69,7 @@ Adding course is optional. No course is need to start an event.
 <p>
 You can checkout scoring systems from the selection screen when starting a new event.
 The selection screen does show scoring system name and a short description.
-To review details of the scoring systems .
-
+To review full details of the scoring systems
 
 <ul>
 <li>go to the start screen and tap on 'Scoring', the list of scoring systems is shown</li>
