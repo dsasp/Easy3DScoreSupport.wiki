@@ -8,13 +8,12 @@ im <a href="https://github.com/dsasp/Easy3DScoreSupport/wiki/Deutsche-Version">E
 
 <h2>Wie starte ich eine 3D Runde?</h2>
 
-
 <ul>
 <li>gehe zum Startbildschirm</li>
-<li>tippe auf 'Neue Runde', der Bildschirm für die Rundeneinstellungen erscheint.</li>
+<li>tippe auf 'Neue Runde', der Bildschirm für die Einstellungen der Runde erscheint.</li>
 </ul>
 <p>
-Mache die Rundeneinstellungen. Tippe auf die jeweilige Zeile für Änderungen.
+Tippe auf eine Zeile um eine Einstellung anzupassen.
 </p>
 <ul>
 <li>füge Schützen zu deiner Runde hinzu</li>
