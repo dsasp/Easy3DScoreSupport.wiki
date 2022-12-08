@@ -19,8 +19,8 @@ Tap on a row to change an event configuration item.
 <ul>
 <li>add archer(s) to the event</li>
 <li>select a scoring system</li>
+<li>change event name and/or add a course (both items optional)</li>
 <li>tap on 'Start event'</li>
-<li>change event name and add a course (both optional)</li>
 </ul>
 
 <h2>How to add an archer?</h2>
