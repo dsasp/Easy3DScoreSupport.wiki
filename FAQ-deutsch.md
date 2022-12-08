@@ -2,14 +2,15 @@
 
 <h2>Wo gibt es Info zur App?</h2>
 <p>
-Informationen zur App und aktuelle Antworten auf häufig gestellte Fragen (FAQs) findest du
+Information zur App und aktuelle Antworten auf häufig gestellte Fragen (FAQs) findest du
 im <a href="https://github.com/dsasp/Easy3DScoreSupport/wiki/Deutsche-Version">Easy3DScore Wiki</a>.
 </p>
 
 <h2>Wie starte ich eine 3D Runde?</h2>
 
-<p>Gehe zum Startbildschirm.</p>
+
 <ul>
+<li>gehe zum Startbildschirm</li>
 <li>tippe auf 'Neue Runde', der Bildschirm für die Rundeneinstellungen erscheint.</li>
 </ul>
 <p>
@@ -26,35 +27,32 @@ Mache die Rundeneinstellungen. Tippe auf die jeweilige Zeile für Änderungen.
 <p>
 Schützen können entweder vom Startbildschirm oder in der Auswahlliste
 beim Start einer neuen Runde angelegt werden. 
-<br>Auf dem Startbildschirm
-auf 'Schützen' tippen. Die Liste der Schützen erscheint.
 </p>
 <ul>
-<li>wenn du die App das erste Mal verwendest ist die Liste leer.
-<li>tippe auf das + Zeichen um einen Schützen hinzuzufügen.</li> 
+<li>gehe zum Startbildschirm und tippe auf 'Schützen', die Liste der Schützen erscheint</li>
+<li>beim ersten Aufruf ist die Liste leer</li>
+<li>tippe auf das + Zeichen um einen Schützen hinzuzufügen</li> 
 <li>tippe auf 'Fertig' um deine Eingaben zu speichern</li>
 </ul>
 <p>
-Hinweis: der Schützenname muß eingetragen werden. Die anderen Felder sind optional.
-<b>
-<br>Mindestens ein Schütze ist erforderlich um eine Runde zu starten.</b>
+Der Schützenname muß eingetragen werden, die anderen Felder sind optional.
+<b>Mindestens ein Schütze ist erforderlich um eine Runde zu starten.</b>
 </p>
 
 <h2>Wie lege ich einen Parcours an?</h2>
 <p>
 Parcours können entweder vom Startbildschirm oder in der Auswahlliste
 beim Start einer neuen Runde angelegt werden. 
-<br>Auf dem Startbildschirm
-auf 'Parcours' tippen. Die Liste der Parcours erscheint.
+
 </p>
 <ul>
-<li>wenn du die App das erste Mal verwendest ist die Liste leer.
+<li>gehe zum Startbildschirm und tippe auf 'Parcours', die Liste der Parcours erscheint</li>
+<li>beim ersten Aufruf ist die Liste leer</li>
 <li>tippe auf das + Zeichen um einen Parcours hinzuzufügen.</li> 
 <li>tippe auf 'Fertig' um deine Eingaben zu speichern</li>
 </ul>
 <p>
-Hinweis: der Parcoursname muß eingetragen werden. Die anderen Felder sind optional.
-<br>
+Der Parcoursname muß eingetragen werden. Die anderen Felder sind optional.
 <b>Ein Parcours ist nicht erforderlich um eine Runde zu beginnen.</b>
 </p>
 
@@ -66,9 +64,10 @@ Tippe auf 'Wertung'. Die Liste der Wertungsarten wird angezeigt.
 Die Liste enthält eine Reihe bekannter 3D Wertungsarten.
 Tippe auf eine Zeile um Details einer Wertungsart anzuzeigen. 
 </p>
-<b>
-Hinweis: Die vordefinierten Wertungsarten können von dir angepasst werden.
-</b>
+<p>
+<b>Die vordefinierten Wertungsarten können von dir angepasst werden.</b>
+</p>
+
 
 <h2>Wie erfasse ich Treffer für ein Ziel?</h2>
 <p>
@@ -77,8 +76,7 @@ Treffereingabe des ersten Ziels.
 <br>
 Die Nummer des aktuellen Ziels wird angezeigt. Die Liste der Schützen
 in der Runde erscheint darunter. 
-<br>Die Liste zeigt den Namen und die Punktzahl
-des Schützen für das Ziel.
+<br>Die Liste zeigt den Namen und die Punktzahl des Schützen für das Ziel.
 </p>
 <ul>
 <li>tippe auf die Zeile eines Schützen um Treffer einzugeben</li>
@@ -86,10 +84,10 @@ des Schützen für das Ziel.
 </ul>
 
 <p>
-Hinweis:<b>Du kannst nicht zum nächsten Ziel wechseln solange nicht alle Schützen gewertet wurden.</b> 
-<br> 
+<b>Du kannst nicht zum nächsten Ziel wechseln solange nicht alle Schützen gewertet wurden.</b> 
 Falls eine Schütze ein Ziel nicht schiesst musst du das Ziel als Fehlschuss werten.
 </p>
+
 
 <h2>Wie komme ich zum nächsten/vorherigen Ziel?</h2>
 <p>
@@ -118,9 +116,7 @@ Du kannst dir während einer Runde jederzeit Zwischenergebnisse anzeigen lassen.
 </ul>
 <p>
 Allgemeine Informationen und die Schützen mit absteigender Gesamtpunktzahl
-werden angezeigt.
-<br>
-Tippe auf die Zeile eines Schützen für Details zu diesem Schützen.
+werden angezeigt. Tippe auf die Zeile eines Schützen für Details zum Schützen.
 </p>
 
 
@@ -131,11 +127,11 @@ Tippe auf 'Beenden' um die Runde zu verlassen.
 Informationen über die Runde und Ergebnisse der Schützen werden angezeigt.
 </p>
 <ul>
-<li>tippe auf eine Zeile um detaillierte Ergebnisse für den Schützen anzuzeigen</li>
+<li>tippe auf eine Zeile um detaillierte Ergebnisse für einen Schützen anzuzeigen</li>
 <li>zum endgültigen beenden der Runde auf 'Beenden' tippen und bestätigen</li>
 <li>um mit der Runde fortzufahren links oben auf '< Zurück' tippen</li>
 </ul>
-Hinweis: <b>Beim beenden der Runde gehen alle Daten der Runde verloren.</b>
+<b>Beim beenden der Runde gehen alle Daten der Runde verloren.</b>
 
 <h2>Kann ich Rundenergebnisse exportieren?</h2>
 <p>
@@ -156,12 +152,12 @@ Die App erlaubt es die vordefinierten Wertungsarten anzupassen. Du kannst
 den Namen der Wertungsart, Pfeilwertungen für Trefferzonen oder die Namen der Trefferzonen nach deinen Wünschen anpassen.
 </p>
 <p>
-Hinweis: Einige Wertungsarten heissen 'Muster...' . Diese 'Muster' sind für Anpassungen gedacht. Du 
+Einige Wertungsarten heissen 'Muster...' . Diese 'Muster' sind für Anpassungen gedacht. Du 
 kannst aber alle Wertungsarten anpassen.
 </p> 
 
-Gehe zum Startbildschirm und tippe auf 'Wertung'. Die Liste der Wertungsarten erscheint.
 <ul>
+<li>Gehe zum Startbildschirm und tippe auf 'Wertung', die Liste der Wertungsarten erscheint</li>
 <li>tippe auf eine Zeile um Details anzuzeigen, dann 'Bearbeiten'</li>
 <li>die umrahmten Felder können geändert werden</li>
 <li>tippe auf 'Fertig' um deine Änderungen zu übernehmen</li>
@@ -170,11 +166,11 @@ Gehe zum Startbildschirm und tippe auf 'Wertung'. Die Liste der Wertungsarten er
 <h2>Kann ich veränderte Wertungsarten zurücksetzen?</h2>
 <p>
 Die bei Installation in der App vorhandenen Wertungsarten können wiederhergestellt werden.
-<br>
-<b>Hinweis: alle von dir gemachten Anpassungen gehen verloren.</b>
+<b>Alle von dir gemachten Anpassungen gehen dabei verloren.</b>
 </p>
+
 <ul>
-<li>gehe zum Startbildschirm und tippe auf 'Wertung'. Die Liste der Wertungsarten wird angezeigt.</li>
+<li>gehe zum Startbildschirm und tippe auf 'Wertung', die Liste der Wertungsarten wird angezeigt</li>
 <li>tippe auf das 'Zurücksetzen' Symbol rechts oben und bestätige den Vorgang</li>
 </ul>
 
