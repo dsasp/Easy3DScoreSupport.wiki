@@ -182,6 +182,13 @@ You can restore built-in scoring systems. <b>This resets your changes.</b>
 <li>tap on the 'Reset' icon in top right corner and confirm reset</li>
 </ul>
 
+<h2>More questions?</h2>
+<p>
+Use the contact information in the app for further questions or feedback.
+go to the start screen and tap on the i-symbol (letter i in a circle),
+contact information (including an email address) is shown.
+</p>
+
 <h2>What about privacy?</h2>
 <p>
 All data is stored locally on the device. User can delete data at any time. Removing the app does erase all user data. There is no automated transfer of data to other devices, but user can manually transfer selected data to other devices. App does not access the internet and stores all data on the device.
