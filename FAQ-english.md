@@ -184,9 +184,9 @@ You can restore built-in scoring systems. <b>This resets your changes.</b>
 
 <h2>More questions?</h2>
 <p>
-Use the contact information in the app for further questions or feedback.
-go to the start screen and tap on the i-symbol (letter i in a circle),
-contact information (including an email address) is shown.
+Use the contact email in the app for app related questions or feedback.
+Go to the start screen and tap on the i-symbol (letter i in a circle),
+contact information is shown.
 </p>
 
 <h2>What about privacy?</h2>
