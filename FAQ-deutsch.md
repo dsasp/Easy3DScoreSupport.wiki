@@ -182,6 +182,13 @@ Die bei Installation in der App vorhandenen Wertungsarten können wiederhergeste
 <li>tippe auf das 'Zurücksetzen' Symbol rechts oben und bestätige den Vorgang</li>
 </ul>
 
+<h2>Ich habe noch Fragen, was jetzt?</h2>
+<p>
+Benutze die Kontakt E-Mail Adresse in der App für Fragen oder Kommentare zur App. 
+Gehe zum Startbildschirm und tippe auf Information-Symbol (Buchstabe i in einem Kreis).
+Dort findest du die Kontakt E-Mail. 
+</p>
+
 <h2>Was ist mit Datenschutz?</h2>
 <p>
 Alle Daten werden lokal auf dem Gerät gespeichert. Diese können vom Nutzer jederzeit gelöscht werden. Mit der Deinstallation der App werden alle Nutzerdaten gelöscht. Es gibt keinen automatisierten Austausch von Daten mit anderen Geräten. Ausgewählte Daten können aber vom Nutzer manuell auf andere Geräte übertragen werden. Die App greift nicht auf das Internet zu und legt Daten nur lokal ab.
