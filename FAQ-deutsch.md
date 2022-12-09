@@ -184,8 +184,8 @@ Die bei Installation in der App vorhandenen Wertungsarten können wiederhergeste
 
 <h2>Ich habe noch Fragen, was jetzt?</h2>
 <p>
-Benutze die Kontakt E-Mail Adresse in der App für Fragen oder Kommentare zur App. 
-Gehe zum Startbildschirm und tippe auf Information-Symbol (Buchstabe i in einem Kreis).
+Verwende die Kontakt E-Mail in der App für deine Fragen oder Kommentare zur App. 
+Gehe zum Startbildschirm und tippe auf das i-Symbol (Buchstabe i in einem Kreis).
 Dort findest du die Kontakt E-Mail. 
 </p>
 
