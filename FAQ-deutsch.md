@@ -182,7 +182,7 @@ Die bei Installation in der App vorhandenen Wertungsarten können wiederhergeste
 <li>tippe auf das 'Zurücksetzen' Symbol rechts oben und bestätige den Vorgang</li>
 </ul>
 
-<h2>Ich habe noch Fragen, was jetzt?</h2>
+<h2>Ich habe noch Fragen zur App. Wo bekomme ich Antworten?</h2>
 <p>
 Verwende die Kontakt E-Mail in der App für deine Fragen oder Kommentare zur App. 
 Gehe zum Startbildschirm und tippe auf das i-Symbol (Buchstabe i in einem Kreis).
