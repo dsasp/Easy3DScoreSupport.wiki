@@ -169,14 +169,36 @@ kannst aber alle Wertungsarten anpassen.
 <ul>
 <li>gehe zum Startbildschirm und tippe auf 'Wertung', die Liste der Wertungsarten erscheint</li>
 <li>tippe auf eine Zeile um Details anzuzeigen, dann 'Bearbeiten'</li>
-<li>die umrahmten Felder können geändert werden</li>
+<li>mache deine Änderungen</li>
 <li>tippe auf 'Fertig' um deine Änderungen zu übernehmen</li>
 </ul>
 
-<h2>Kann ich veränderte Wertungsarten zurücksetzen?</h2>
+<h2>Wie lege ich eine neue Wertungsart an?</h2>
+<p>
+Die App erlaubt es neue Wertungsarten hinzuzufügen. Dabei kannst du alle Parameter der Wertungsart selbst festlegen.
+</p>
+
+<ul>
+<li>gehe zum Startbildschirm und tippe auf 'Wertung', die Liste der Wertungsarten erscheint</li>
+<li>tippe auf das + Zeichen, der Bildschirm für das Anlegen einer neuen Wertungsart erscheint</li>
+<li>fülle zuerst folgende Felder im oberen Teil des Bildschirms aus</li>
+<ul>
+<li>Name: der Name der Wertungsart, dieses Feld muss ausgefüllt werden</li>
+<li>Beschreibung: eine Kurzbeschreibung der Wertungsart. Dieses Feld ist optional</li>
+<li>Anzahl Trefferzonen: gibt an wieviel Wertungszonen ein Ziel hat. Voreinstellung ist 2</li>
+<li>Anzahl Pfeile pro Ziel: gibt an wieviele Pfeile (maximal) auf eine Ziel geschossen werden. Voreinstellung ist 1</li>
+<li>Stopp nach dem erstem Treffer: legt fest ob alle Pfeile oder nur bis zum ersten Treffer geschossen wird. Die Voreinstellung ist alle Pfeile werden geschossen</li>
+</ul>
+<li>überprüfe deine bisherigen Eingaben vor dem nächsten Schritt</li>
+<li>tippe auf 'Pfeilwertungen hinzufügen'<li>
+<li>gib die Namen der Trefferzonen und deren Wertung (abhängig von der Pfeilnummer) ein</li>
+<li>tippe auf 'Fertig' in der rechten oberen Ecke um die neue Wertungsart anzulegen</li>
+</ul>
+
+<h2>Kann die Wertungsarten zurücksetzen?</h2>
 <p>
 Die bei Installation in der App vorhandenen Wertungsarten können wiederhergestellt werden.
-<b>Alle von dir gemachten Anpassungen gehen dabei verloren.</b>
+<b>Alle von dir gemachten Anpassungen und von dir neu erstellte Wertungsarten gehen dabei verloren.</b>
 </p>
 
 <ul>
