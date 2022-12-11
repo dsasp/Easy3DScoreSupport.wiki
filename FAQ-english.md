@@ -78,8 +78,10 @@ To review full details of the scoring systems
 </ul>
 <p>
 The list includes some famous 3D scoring systems.
+</p>
+<p>
 <b>
-You can modify the scorings systems to fit your needs.
+You can modify existing scorings systems to fit your needs or add new scoring systems.
 </b>
 </p>
 
@@ -173,9 +175,32 @@ App includes some scoring systems with prefix 'Template...' these are intended t
 <li>tap 'Done' to save your updates</li>
 </ul>
 
+<h2>How do I create a new scoring system?</h2>
+<p>
+App supports adding new scoring systems. These can be configured to your needs.
+</p>
+
+<ul>
+<li>go to the start screen, and tap on 'Scoring', scoring systems are shown</li>
+<li>tap on the + symbol, the screen to configure new scoring system is shown</li>
+<li>start with filling-in the following fields in the upper part of the screen</li>
+<ul>
+<li>Name: name of the scoring system, field is required</li>
+<li>Description: short description of scoring system, field is optional</li>
+<li>No. scoring areas: sets the no. of scoring areas on a target, default is 2</li>
+<li>No. arrows per end: sets the (maximun) no. of arrows consecutively shot on target, default is 1</li>
+<li>Stop on first hit: stop shooting after first hit, or shoot all arrows, default is to shoot all arrows'</li>
+</ul>
+<li>ensure to check above settings before moving on to next step (some values cannot be changed later on).</li>
+<li>tap on 'Add scores', the screen to set arrow scores is shown</li>
+<li>enter names of the scoring areas and their scores (repeat step for all arrows)</li>
+<li>tap on 'Done' in top right corner to save the new scoring system</li>
+</ul>
+
+
 <h2>Can I restores built-in scoring systems?</h2>
 <p>
-You can restore built-in scoring systems. <b>This resets your changes.</b>
+You can restore built-in scoring systems. <b>This resets your changes and removes new scoring systems you might have added.</b>
 </p>
 <ul>
 <li>go to the start screen, tap on 'Scoring'. Available scorings systems are shown.</li>
