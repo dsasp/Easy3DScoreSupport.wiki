@@ -71,7 +71,9 @@ Um alle Details zu den Wertungsarten zu sehen
 
 <p>
 Die Liste enthält eine Reihe bekannter 3D Wertungsarten.
-<b>Diese Wertungsarten können von dir angepasst werden.</b>
+</p>
+<p>
+<b>Die vordefinierten Wertungsarten können von dir angepasst werden. Du kannst auch neue, von dir definierte, Wertungsarten hinzufügen.</b>
 </p>
 
 
