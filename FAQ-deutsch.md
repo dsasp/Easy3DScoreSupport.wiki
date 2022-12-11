@@ -191,7 +191,7 @@ Die App erlaubt es neue Wertungsarten hinzuzufügen. Dabei kannst du alle Parame
 </ul>
 <li>überprüfe deine bisherigen Eingaben vor dem nächsten Schritt (einige Werte können später nicht mehr geändert werden).</li>
 <li>tippe auf 'Pfeilwertungen hinzufügen', der Bereich für die Eingabe der Pfeilwertungen erscheint</li>
-<li>gib die Namen der Trefferzonen und deren Wertung (abhängig von der Pfeilnummer) ein</li>
+<li>gib die Namen der Trefferzonen und deren Wertung für alle Pfeile ein</li>
 <li>tippe auf 'Fertig' in der rechten oberen Ecke um die neue Wertungsart anzulegen</li>
 </ul>
 
