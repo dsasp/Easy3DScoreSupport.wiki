@@ -3,7 +3,9 @@
 A simple app for 3D archery. Use your iPhone as scoresheet for a 3D archery event.
 
 App supports defining archers and 3D courses for an event, and has a set of built-in 3D archery scoring systems.
-Built-in scoring systems can be modified to fit your needs. Event summary can be exported to a PDF file on your device.
+Built-in scoring systems can be modified to fit your needs. New scoring systems can be added as needed.
+
+Event summary can be exported to a PDF file on your device.
 
 App is available for iOS devices with iOS 15.5 or higher, but is optimized for use on iPhones (landscape mode is not supported).
 No internet connection is needed. FAQs are built-into the app.
