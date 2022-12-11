@@ -181,9 +181,9 @@ App supports adding new scoring systems. These can be configured to your needs.
 </p>
 
 <ul>
-<li>go to the start screen, and tap on 'Scoring', scoring systems are shown</li>
-<li>tap on the + symbol, the screen to configure new scoring system is shown</li>
-<li>start with filling-in the following fields in the upper part of the screen</li>
+<li>go to the start screen, tap on 'Scoring', scoring systems are shown</li>
+<li>tap on the + symbol, screen to configure new scoring system is shown</li>
+<li>fill-in the following fields in the upper part of the screen</li>
 <ul>
 <li>Name: name of the scoring system, field is required</li>
 <li>Description: short description of scoring system, field is optional</li>
