@@ -187,10 +187,10 @@ Die App erlaubt es neue Wertungsarten hinzuzufügen. Dabei kannst du alle Parame
 <li>Beschreibung: eine Kurzbeschreibung der Wertungsart. Dieses Feld ist optional</li>
 <li>Anzahl Trefferzonen: gibt an wieviel Wertungszonen ein Ziel hat. Voreinstellung ist 2</li>
 <li>Anzahl Pfeile pro Ziel: gibt an wieviele Pfeile (maximal) auf eine Ziel geschossen werden. Voreinstellung ist 1</li>
-<li>Stopp nach dem erstem Treffer: legt fest ob alle Pfeile oder nur bis zum ersten Treffer geschossen wird. Die Voreinstellung ist alle Pfeile werden geschossen</li>
+<li>Stopp nach dem erstem Treffer: legt fest ob alle Pfeile oder nur bis zum ersten Treffer geschossen wird. Die Voreinstellung ist 'alle Pfeile werden geschossen'</li>
 </ul>
-<li>überprüfe deine bisherigen Eingaben vor dem nächsten Schritt</li>
-<li>tippe auf 'Pfeilwertungen hinzufügen'<li>
+<li>überprüfe deine bisherigen Eingaben vor dem nächsten Schritt (manche könne später nicht mehr geändert werden).</li>
+<li>tippe auf 'Pfeilwertungen hinzufügen', der Bereich für die Eingabe der Pfeilwertungen erscheint</li>
 <li>gib die Namen der Trefferzonen und deren Wertung (abhängig von der Pfeilnummer) ein</li>
 <li>tippe auf 'Fertig' in der rechten oberen Ecke um die neue Wertungsart anzulegen</li>
 </ul>
