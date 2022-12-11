@@ -73,7 +73,7 @@ Um alle Details zu den Wertungsarten zu sehen
 Die Liste enthält eine Reihe bekannter 3D Wertungsarten.
 </p>
 <p>
-<b>Alle Wertungsarten können von dir angepasst werden. Neue Wertungsarten können von dir in der App erstellt werden.</b>
+<b>Alle Wertungsarten können von dir angepasst werden. Neue Wertungsarten können hinzugefügt werden.</b>
 </p>
 
 
