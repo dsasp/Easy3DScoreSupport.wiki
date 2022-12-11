@@ -189,7 +189,7 @@ App supports adding new scoring systems. These can be configured to your needs.
 <li>Description: short description of scoring system, field is optional</li>
 <li>No. scoring areas: sets the no. of scoring areas on a target, default is 2</li>
 <li>No. arrows per end: sets the (maximun) no. of arrows consecutively shot on target, default is 1</li>
-<li>Stop on first hit: stop shooting after first hit, or shoot all arrows, default is to shoot all arrows'</li>
+<li>Stop on first hit: stop shooting after first hit, or always shoot no. of arrows set above. Default is to shoot all arrows</li>
 </ul>
 <li>ensure to check above settings before moving on to next step (some values cannot be changed later on).</li>
 <li>tap on 'Add scores', the screen to set arrow scores is shown</li>
