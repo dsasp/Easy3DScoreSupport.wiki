@@ -151,27 +151,27 @@ General event information and archer results are shown.
 Before leaving an event you can choose to export event summary to a PDF file on you device .
 </p>
 <ul>
-<li>tap on 'Save' to export event summary</li>
+<li>tap on 'Save' to export event summary, the name of the exported file is shown</li>
 <li>open the 'Files' app and select 'On my iPhone'</li>
-<li>exported file is in folder 'Easy3DScore'</li> 
-<li>tap on the file to display it</li>
+<li>exported file is located in folder 'Easy3DScore'</li> 
+<li>tap on the file to open it</li>
 </ul>
 
 
 <h2>How do I modify a scoring system?</h2>
 <p>
 The app supports modifying all built-in scorings systems. You can 
-modify scoring system name and description, arrow scores by scoring area, and adapt scoring area name.
+modify scoring system name and description, arrow scores by scoring area, and adapt scoring area names.
 </p> 
 <p>
-App includes some scoring systems with prefix 'Template...' these are intended to be modified. Try modifying these before adapting one of the standard scorings systems.
+App includes some scoring systems with prefix 'Template...' these are intended to be modified. Try modifying these before adapting one of the standard scorings systems. 
 </p>
 
 
 <ul>
 <li>go to the start screen, and tap on 'Scoring', scoring systems are shown</li>
 <li>tap on a row to open the details/edit view, then tap 'Edit'</li>
-<li>data in framed areas can be modified</li>
+<li>make your updates</li>
 <li>tap 'Done' to save your updates</li>
 </ul>
 
@@ -181,19 +181,19 @@ App supports adding new scoring systems. These can be configured to your needs.
 </p>
 
 <ul>
-<li>go to the start screen, tap on 'Scoring', scoring systems are shown</li>
-<li>tap on the + symbol, screen to configure new scoring system is shown</li>
+<li>go to the start screen, tap on 'Scoring', existing scoring systems are shown</li>
+<li>tap on the + symbol, the screen to configure a new scoring system is shown</li>
 <li>fill-in the following fields in the upper part of the screen</li>
 <ul>
-<li>Name: name of the scoring system, field is required</li>
-<li>Description: short description of scoring system, field is optional</li>
+<li>Name: name of the scoring system, name is required</li>
+<li>Description: short description of scoring system, description is optional</li>
 <li>No. scoring areas: sets the no. of scoring areas on a target, default is 2</li>
-<li>No. arrows per end: sets the (maximun) no. of arrows consecutively shot on target, default is 1</li>
-<li>Stop on first hit: stop shooting after first hit, or always shoot no. of arrows set above. Default is to shoot all arrows</li>
+<li>No. arrows per end: sets the no. of arrows consecutively shot on a target, default is 1</li>
+<li>Stop on first hit: stop shooting after first hit, or shoot full no. of arrows set above. Default is 'shoot all arrows'</li>
 </ul>
-<li>ensure to check above settings before moving on to next step (some values cannot be changed later on).</li>
-<li>tap on 'Add scores', the screen to set arrow scores is shown</li>
-<li>enter names of the scoring areas and their scores (repeat step for all arrows)</li>
+<li>ensure to check above settings before moving on to next step (no. of arrows/scoring areas cannot be changed later on)</li>
+<li>tap on 'Add scores', the screen to set scores for arrows by scoring areas is shown</li>
+<li>enter names of the scoring areas and respective scores</li>
 <li>tap on 'Done' in top right corner to save the new scoring system</li>
 </ul>
 
