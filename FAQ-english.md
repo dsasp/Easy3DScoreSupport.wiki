@@ -205,7 +205,7 @@ App supports adding new scoring systems. These can be configured to your needs.
 
 <ul>
 <li>go to the start screen, tap on 'Scoring', existing scoring systems are shown</li>
-<li>tap on the + symbol, the screen to configure a new scoring system is shown</li>
+<li>tap on 'New', the screen to configure a new scoring system is shown</li>
 <li>fill-in the following fields in the upper part of the screen</li>
 <ul>
 <li>Name: name of the scoring system, name is required</li>
