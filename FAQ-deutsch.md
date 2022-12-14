@@ -75,7 +75,15 @@ Die Liste enthält eine Reihe bekannter 3D Wertungsarten.
 <p>
 <b>Alle Wertungsarten können von dir angepasst werden. Neue Wertungsarten können hinzugefügt werden.</b>
 </p>
-
+<p>
+Tippe auf 'Bearbeiten' um 
+<ul>
+<li>nicht benötigte Wertungsarten zu löschen</li>
+<li>die Reihenfolge der Wertungsarten zu ändern, die erste Wertungsart ist die Voreinstellung für eine neue Runde</li>
+<li>die vordefinierten Wertungsarten wiederherzustellen</li>
+</ul>
+Siehe Fragen/Antworten unten für weitergehende Information.
+</p>
 
 <h2>Wie erfasse ich Treffer für ein Ziel?</h2>
 <p>
