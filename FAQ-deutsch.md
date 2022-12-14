@@ -23,9 +23,8 @@ Tippe auf eine Zeile um eine Einstellung anzupassen.
 <li>tippe auf 'Runde starten'</li>
 </ul>
 <p>
-(*) Die voreingestellte Wertungsart für eine neue Runde ist die erste Wertungsart der Liste. 
-Du kannst die Reihenfolge der Wertungsarten in der Liste anpassen (tippe auf 'Bearbeiten', dann 'Reihenfolge ändern/Löschen'. 
-Bewege die gewünschte Voreinstellung für eine neue Runde an den Anfang der Liste. 
+(*) Die voreingestellte Wertungsart für eine neue Runde ist der erste Eintrag in der Liste der Wertungsarten. 
+Du kannst die Reihenfolge der Wertungsarten in der Liste, und damit auch die Voreinstellung, anpassen (s.u). 
 </p>
 
 <h2>Wie lege ich Schützen an?</h2>
@@ -217,7 +216,22 @@ Du kannst nicht verwendete Wertungsarten löschen.
 <ul>
 <li>gehe zum Startbildschirm und tippe auf 'Wertung', die Liste der Wertungsarten wird angezeigt</li>
 <li>tippe auf 'Bearbeiten', dann 'Reihenfolge ändern/Löschen'</li>
-<li>tippe auf das - Zeichen um eine Wertungsart zu löschen
+<li>tippe auf das - Zeichen um eine Wertungsart zu löschen</li>
+<li>tippe auf 'Fertig'</li>
+</ul>
+
+<h2>Kann ich die Reihenfolge der Wertungsarten ändern?</h2>
+<p>
+Du kannst die Reihenfolge in der Liste von Wertungsarten anpassen. Damit kannst du
+auch die Voreinstellung für eine neue Runde ändern. Der erste Eintrag in der Liste
+ist die Voreinstellung für neue Runden.
+</p>
+
+<ul>
+<li>gehe zum Startbildschirm und tippe auf 'Wertung', die Liste der Wertungsarten wird angezeigt</li>
+<li>tippe auf 'Bearbeiten', dann 'Reihenfolge ändern/Löschen'</li>
+<li>bewege die Einträge an die gewünschte Position (3-Linien Symbol rechts)</li>
+<li>tippe auf 'Fertig'</li> 
 </ul>
 
 
