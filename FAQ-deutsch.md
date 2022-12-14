@@ -62,15 +62,22 @@ Die Liste enthält eine Reihe bekannter 3D Wertungsarten.
 <b>Alle Wertungsarten können von dir angepasst werden. Neue Wertungsarten können hinzugefügt werden.</b>
 </p>
 <p>
+Tippe auf 'Neu' um 
+<ul>
+<li>eine neue Wertungsart hinzuzufügen</li>
+</ul>
+</p>
+<p>
 Tippe auf 'Bearbeiten' um 
 <ul>
 <li>nicht benötigte Wertungsarten zu löschen</li>
 <li>die Reihenfolge der Wertungsarten zu ändern,<b>die erste Wertungsart ist die Voreinstellung für eine neue Runde</b></li>
 <li>die vordefinierten Wertungsarten wiederherzustellen</li>
 </ul>
-Siehe Fragen/Antworten unten für weitergehende Information.
 </p>
-
+<p>
+Siehe Fragen/Antworten unten für weitergehende Information zu 'Neu' / 'Bearbeiten'.
+</p>
 
 <h2>Wie lege ich einen Parcours an?</h2>
 <p>
