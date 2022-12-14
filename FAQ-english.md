@@ -24,7 +24,7 @@ Tap on a row to change an event configuration item.
 <li>tap on 'Start event'</li>
 </ul>
 <p>
-(*) The default scoring system is the 1st entry in the list of scoring systems. You can change order of
+(*) The default scoring system is the first entry in the list of scoring systems. You can change order of
 scoring systems in the list. Move you preferred scoring system to the top of the list to make it the
  new default.
 </p>
