@@ -18,10 +18,15 @@ Tippe auf eine Zeile um eine Einstellung anzupassen.
 <ul>
 <li>verwende den vorgeschlagenen Rundennamen oder passe ihn an</li> 
 <li>füge Schützen zu deiner Runde hinzu</li>
-<li>wähle eine Wertungsart</li>
+<li>wähle eine Wertungsart oder verwende die voreingestellte Wertungsart (*)</li>
 <li>wähle einen Parcours oder starte die Runde ohne Parcours</li>
 <li>tippe auf 'Runde starten'</li>
 </ul>
+<p>
+(*) Die voreingestellte Wertungsart für eine neue Runde ist die erste Wertungsart der Liste. 
+Du kannst die Reihenfolge der Wertungsarten in der Liste anpassen (tippe auf 'Bearbeiten', dann 'Reihenfolge ändern/Löschen'. 
+Bewege die gewünschte Voreinstellung für eine neue Runde an den Anfang der Liste. 
+</p>
 
 <h2>Wie lege ich Schützen an?</h2>
 <p>
@@ -38,24 +43,6 @@ beim Start einer neuen Runde angelegt werden.
 Der Schützenname muß eingetragen werden, die anderen Felder sind optional.
 <b>Mindestens ein Schütze ist erforderlich um eine Runde zu starten.</b>
 </p>
-
-<h2>Wie lege ich einen Parcours an?</h2>
-<p>
-Parcours können entweder vom Startbildschirm oder in der Auswahlliste
-beim Start einer neuen Runde angelegt werden. 
-
-</p>
-<ul>
-<li>gehe zum Startbildschirm und tippe auf 'Parcours', die Liste der Parcours erscheint</li>
-<li>beim ersten Aufruf ist die Liste leer</li>
-<li>tippe auf das + Zeichen um einen Parcours hinzuzufügen.</li> 
-<li>tippe auf 'Fertig' um deine Eingaben zu speichern</li>
-</ul>
-<p>
-Der Parcoursname muß eingetragen werden. Die anderen Felder sind optional.
-<b>Ein Parcours ist nicht erforderlich um eine Runde zu beginnen.</b>
-</p>
-
 
 <h2>Welche Wertungsarten gibt es?</h2> 
 <p>
@@ -79,11 +66,30 @@ Die Liste enthält eine Reihe bekannter 3D Wertungsarten.
 Tippe auf 'Bearbeiten' um 
 <ul>
 <li>nicht benötigte Wertungsarten zu löschen</li>
-<li>die Reihenfolge der Wertungsarten zu ändern, <b>die erste Wertungsart ist die Voreinstellung für eine neue Runde</b></li>
+<li>die Reihenfolge der Wertungsarten zu ändern,<b>die erste Wertungsart ist die Voreinstellung für eine neue Runde</b></li>
 <li>die vordefinierten Wertungsarten wiederherzustellen</li>
 </ul>
 Siehe Fragen/Antworten unten für weitergehende Information.
 </p>
+
+
+<h2>Wie lege ich einen Parcours an?</h2>
+<p>
+Parcours können entweder vom Startbildschirm oder in der Auswahlliste
+beim Start einer neuen Runde angelegt werden. 
+
+</p>
+<ul>
+<li>gehe zum Startbildschirm und tippe auf 'Parcours', die Liste der Parcours erscheint</li>
+<li>beim ersten Aufruf ist die Liste leer</li>
+<li>tippe auf das + Zeichen um einen Parcours hinzuzufügen.</li> 
+<li>tippe auf 'Fertig' um deine Eingaben zu speichern</li>
+</ul>
+<p>
+Der Parcoursname muß eingetragen werden. Die anderen Felder sind optional.
+<b>Ein Parcours ist nicht erforderlich um eine Runde zu beginnen.</b>
+</p>
+
 
 <h2>Wie erfasse ich Treffer für ein Ziel?</h2>
 <p>
@@ -203,7 +209,19 @@ Die App erlaubt es neue Wertungsarten hinzuzufügen. Dabei kannst du alle Parame
 <li>tippe auf 'Fertig' um die neue Wertungsart zu speichern</li>
 </ul>
 
-<h2>Kann die Wertungsarten zurücksetzen?</h2>
+<h2>Kann ich Wertungsarten löschen?</h2>
+<p>
+Du kannst nicht verwendete Wertungsarten löschen.
+</p>
+
+<ul>
+<li>gehe zum Startbildschirm und tippe auf 'Wertung', die Liste der Wertungsarten wird angezeigt</li>
+<li>tippe auf 'Bearbeiten', dann 'Reihenfolge ändern/Löschen'</li>
+<li>tippe auf das - Zeichen um eine Wertungsart zu löschen
+</ul>
+
+
+<h2>Kann ich die Wertungsarten zurücksetzen?</h2>
 <p>
 Die bei Installation in der App vorhandenen Wertungsarten können wiederhergestellt werden.
 <b>Alle von dir gemachten Anpassungen und von dir neu erstellte Wertungsarten gehen dabei verloren.</b>
