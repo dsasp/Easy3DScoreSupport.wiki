@@ -79,7 +79,7 @@ Die Liste enthält eine Reihe bekannter 3D Wertungsarten.
 Tippe auf 'Bearbeiten' um 
 <ul>
 <li>nicht benötigte Wertungsarten zu löschen</li>
-<li>die Reihenfolge der Wertungsarten zu ändern, die erste Wertungsart ist die Voreinstellung für eine neue Runde</li>
+<li>die Reihenfolge der Wertungsarten zu ändern, <b>die erste Wertungsart ist die Voreinstellung für eine neue Runde</b></li>
 <li>die vordefinierten Wertungsarten wiederherzustellen</li>
 </ul>
 Siehe Fragen/Antworten unten für weitergehende Information.
