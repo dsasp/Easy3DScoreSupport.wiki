@@ -90,6 +90,23 @@ The list includes some famous 3D scoring systems.
 You can modify existing scorings systems to fit your needs or add new scoring systems.
 </b>
 </p>
+<p>
+Tap on 'New' to
+<ul>
+<li>add a new scoring system</li>
+</ul>
+</p>
+<p>
+Tap on 'Edit' to 
+<ul>
+<li>delete scoring systems</li>
+<li>change order of scoring systems,<b>first scoring system in list is the default setting for new event</b></li>
+<li>restore built-in scoring systems</li>
+</ul>
+</p>
+<p>
+see FAQs below for details on 'New' / 'Edit'.
+</p>
 
 
 <h2>How do I track scores for a target?</h2>
