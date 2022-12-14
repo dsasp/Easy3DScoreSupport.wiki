@@ -220,6 +220,33 @@ App supports adding new scoring systems. These can be configured to your needs.
 <li>tap on 'Done' in top right corner to save the new scoring system</li>
 </ul>
 
+<h2>Can I delete unused scoring systems?</h2>
+<p>
+You can delete scoring systems.
+</p>
+
+<ul>
+<li>go to the start screen, tap on 'Scoring', the list of scoring systems is shown</li>
+<li>tap on 'Edit', then 'Move/Delete'</li>
+<li>tap on - to delete a scoring system</li>
+<li>tap 'Done' when ready</li>
+</ul>
+<p>
+Note: built-in scoring systems will be automatically restored when deleting all entries from the list.
+</p>
+
+<h2>How to change order of scoring systems?</h2>
+<p>
+You can change order of scoring systems. This allows to implicitly set the default scoring system for new event.
+The first entry in the list of scorings systems is preset for new event.
+</p>
+
+<ul>
+<li>go to the start screen, tap on 'Scoring', the list of scoring systems is shown</li>
+<li>tap on 'Edit', then 'Move/Delete'</li>
+<li>move entries as needed (3-lines icon on the right)</li>
+<li>tap 'Done'</li> 
+</ul>
 
 <h2>Can I restores built-in scoring systems?</h2>
 <p>
