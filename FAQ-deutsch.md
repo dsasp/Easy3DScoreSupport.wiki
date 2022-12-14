@@ -188,19 +188,19 @@ Die App erlaubt es neue Wertungsarten hinzuzufügen. Dabei kannst du alle Parame
 
 <ul>
 <li>gehe zum Startbildschirm und tippe auf 'Wertung', die Liste der vorhandenen Wertungsarten erscheint</li>
-<li>tippe auf das + Zeichen, der Bildschirm für das Anlegen einer neuen Wertungsart erscheint</li>
+<li>tippe auf 'Neu', der Bildschirm für das Anlegen einer neuen Wertungsart erscheint</li>
 <li>fülle zuerst folgende Felder im oberen Teil des Bildschirms aus</li>
 <ul>
 <li>Name: Name der Wertungsart, ein Name muss eingegeben werden</li>
 <li>Beschreibung: Kurzbeschreibung der Wertungsart, dieses Feld ist optional</li>
-<li>Anzahl Trefferzonen: gibt an wieviele Wertungszonen ein Ziel hat, die Voreinstellung ist 2</li>
-<li>Anzahl Pfeile pro Ziel: gibt an wieviele Pfeile auf eine Ziel geschossen werden, die Voreinstellung ist 1</li>
+<li>Anzahl Trefferzonen: gibt an wieviele Wertungszonen die Ziele haben, die Voreinstellung ist 2</li>
+<li>Anzahl Pfeile pro Ziel: gibt an wieviele Pfeile auf jedes Ziel geschossen werden, die Voreinstellung ist 1</li>
 <li>Stopp nach erstem Treffer: legt fest ob alle Pfeile oder nur bis zum ersten Treffer geschossen wird. Die Voreinstellung ist 'alle Pfeile werden geschossen'</li>
 </ul>
 <li>überprüfe deine bisherigen Eingaben vor dem nächsten Schritt. Anzahl Pfeile/Wertungszonen können später nicht mehr geändert werden.</li>
 <li>tippe auf 'Pfeilwertungen hinzufügen', der Bereich für die Eingabe der Pfeilwertungen erscheint</li>
-<li>gib die Namen der Trefferzonen und deren Wertung für alle Pfeile ein. Namen der Wertungszonen müssen nur für den ersten Pfeil eingegeben werden. Die Punktzahl muss für alle Pfeile eingegeben werden.</li>
-<li>tippe rechts oben auf 'Fertig' um die neue Wertungsart zu speichern</li>
+<li>gib die Namen der Trefferzonen und deren Wertung für alle Pfeile ein. Namen der Wertungszonen müssen nur für den ersten Pfeil eingegeben werden. Die Punktzahl muss für alle Pfeile festgelegt werden.</li>
+<li>tippe auf 'Fertig' um die neue Wertungsart zu speichern</li>
 </ul>
 
 <h2>Kann die Wertungsarten zurücksetzen?</h2>
@@ -211,7 +211,7 @@ Die bei Installation in der App vorhandenen Wertungsarten können wiederhergeste
 
 <ul>
 <li>gehe zum Startbildschirm und tippe auf 'Wertung', die Liste der Wertungsarten wird angezeigt</li>
-<li>tippe auf das 'Zurücksetzen' Symbol rechts oben und bestätige den Vorgang</li>
+<li>tippe auf 'Bearbeiten', dann 'Zurücksetzen' und bestätige den Vorgang</li>
 </ul>
 
 <h2>Ich habe noch Fragen zur App. Wo bekomme ich Antworten?</h2>
