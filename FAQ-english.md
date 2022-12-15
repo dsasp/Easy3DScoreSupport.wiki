@@ -40,7 +40,7 @@ when starting a new event.
 <li>go to the start screen</li>
 <li>tap on 'Archers', the list of archers is shown</li>
 <li>the list is empty when using the app for the first time
-<li>tap on '+' to add an archer</li> 
+<li>tap on 'New' to add an archer, enter data</li> 
 <li>tap 'Done' to save your input</li>
 </ul>
 
@@ -60,7 +60,7 @@ when starting a new event.
 <li>go to the start screen</li>
 <li>tap on 'Course', the list of couses is shown</li>
 <li>the list is empty when using the app for the first time
-<li>tap on '+' to add a course</li> 
+<li>tap on 'New' to add a course, enter data</li> 
 <li>tap 'Done' to save your input</li>
 </ul>
 <p>
