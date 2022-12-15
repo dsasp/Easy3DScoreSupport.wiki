@@ -35,7 +35,7 @@ beim Start einer neuen Runde angelegt werden.
 <ul>
 <li>gehe zum Startbildschirm und tippe auf 'Schützen', die Liste der Schützen erscheint</li>
 <li>beim ersten Aufruf ist die Liste leer</li>
-<li>tippe auf das + Zeichen um einen Schützen hinzuzufügen</li> 
+<li>tippe auf 'Neu' um einen Schützen hinzuzufügen</li> 
 <li>tippe auf 'Fertig' um deine Eingaben zu speichern</li>
 </ul>
 <p>
@@ -88,7 +88,7 @@ beim Start einer neuen Runde angelegt werden.
 <ul>
 <li>gehe zum Startbildschirm und tippe auf 'Parcours', die Liste der Parcours erscheint</li>
 <li>beim ersten Aufruf ist die Liste leer</li>
-<li>tippe auf das + Zeichen um einen Parcours hinzuzufügen.</li> 
+<li>tippe auf 'Neu' um einen Parcours hinzuzufügen.</li> 
 <li>tippe auf 'Fertig' um deine Eingaben zu speichern</li>
 </ul>
 <p>
