@@ -17,13 +17,17 @@ Tippe auf eine Zeile um eine Einstellung anzupassen.
 </p>
 <ul>
 <li>verwende den vorgeschlagenen Rundennamen oder passe ihn an</li> 
-<li>füge Schützen zu deiner Runde hinzu</li>
-<li>wähle eine Wertungsart oder verwende die voreingestellte Wertungsart (*)</li>
+<li>füge Schützen zu deiner Runde hinzu (*)</li>
+<li>wähle eine Wertungsart oder verwende die voreingestellte Wertungsart (**)</li>
 <li>wähle einen Parcours oder starte die Runde ohne Parcours</li>
 <li>tippe auf 'Runde starten'</li>
 </ul>
 <p>
-(*) Die voreingestellte Wertungsart für eine neue Runde ist der erste Eintrag in der Liste der Wertungsarten. 
+(*) Der erste Schütze in der Schützenliste ist automatisch für eine Runde vorgewählt. 
+Tipp: Schiebe dich an die erste Stelle der Liste damit du immer automatisch ausgewählt bist.
+</p>
+<p>
+(**) Die voreingestellte Wertungsart für eine neue Runde ist der erste Eintrag in der Liste der Wertungsarten. 
 Du kannst die Reihenfolge der Wertungsarten in der Liste, und damit auch die Voreinstellung, anpassen (s.u). 
 </p>
 
