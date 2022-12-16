@@ -18,13 +18,18 @@ Tap on a row to change an event configuration item.
 </p>
 <ul>
 <li>change event name or accept the default</li>
-<li>add archer(s) to the event</li>
-<li>select a scoring system or use the default (*)</li>
+<li>add archer(s) to the event (*)</li>
+<li>select a scoring system or use the default (**)</li>
 <li>add a course or continue w/o course</li>
 <li>tap on 'Start event'</li>
 </ul>
 <p>
-(*) The default scoring system is the first entry in the list of scoring systems. You can change order of
+(*) First archer in list of archers is always preselected for a new event. 
+Tip: Ensure you are top of the list to get you added to every new event by default. 
+</p>
+
+<p>
+(**) The default scoring system is the first entry in the list of scoring systems. You can change order of
 scoring systems in the list. Move you preferred scoring system to the top of the list to make it the
  new default.
 </p>
