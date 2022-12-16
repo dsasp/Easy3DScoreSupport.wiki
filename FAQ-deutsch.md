@@ -236,7 +236,7 @@ ist die Voreinstellung für neue Runden.
 
 <ul>
 <li>gehe zum Startbildschirm und tippe auf 'Wertung', die Liste der Wertungsarten wird angezeigt</li>
-<li>tippe auf 'Bearbeiten', dann 'Reihenfolge ändern/Löschen'</li>
+<li>tippe auf 'Bearbeiten', dann 'Anordnen/Löschen'</li>
 <li>bewege die Einträge an die gewünschte Position (3-Linien Symbol rechts)</li>
 <li>tippe auf 'Fertig'</li> 
 </ul>
