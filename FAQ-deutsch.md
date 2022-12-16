@@ -46,6 +46,11 @@ beim Start einer neuen Runde angelegt werden.
 Der Schützenname muß eingetragen werden, die anderen Felder sind optional.
 <b>Mindestens ein Schütze ist erforderlich um eine Runde zu starten.</b>
 </p>
+<p>
+Tippe auf 'Bearbeiten' um Schützen zu löschen oder die Position eines Schützen in der Schützenliste anzupassen. 
+Der erste Schütze in der Liste wird automatisch für jede neue Runde vorausgewählt. Schiebe dich an Position eins,
+dann bist du bei jeder Runde automatisch dabei.
+</p>
 
 <h2>Welche Wertungsarten gibt es?</h2> 
 <p>
