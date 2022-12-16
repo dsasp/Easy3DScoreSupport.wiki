@@ -24,7 +24,7 @@ Tap on a row to change an event configuration item.
 <li>tap on 'Start event'</li>
 </ul>
 <p>
-(*) First archer in list of archers is always preselected for a new event. 
+(*) First archer in list of archers is automatically added to new event. 
 Tip: Ensure you are top of the list to get you added to every new event by default. 
 </p>
 
@@ -53,6 +53,10 @@ when starting a new event.
 You must enter archer's name, other fields are optional.
 <b>
 You must add at least one archer prior to starting an event.</b>
+</p>
+<p>
+Use 'Edit' to delete archers or change order of archers in the list. Please note that first archer
+in the list is automatically added to a new event.
 </p>
 
 <h2>How do I add a 3D course?</h2>
