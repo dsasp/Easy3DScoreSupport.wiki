@@ -22,7 +22,7 @@ Click here for [Frequently Asked Questions](https://github.com/dsasp/Easy3DScore
 
 ## Versions
 
-- v0.9.9 under testing, not yet available in App Store
+- v1.0.0 initial version, published in App Store on 2022/12/17
 
 ## Outlook
 
