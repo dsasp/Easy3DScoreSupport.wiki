@@ -12,7 +12,7 @@ Es wird keine Internetverbindung benötigt. Hilfe ist in die App integriert.
 
 ## Link zum App Store 
 
-in Arbeit... 
+[Easy3DScore im App Store](https://apps.apple.com/de/app/easy3dscore/id6444725362)
 
 # Häufig gestellte Fragen (FAQs)
 
@@ -21,7 +21,7 @@ Fragen/Antworten in diesem Wiki werden bei Bedarf aktualisiert und können desha
 Für [Häufig gestellte Fragen hier klicken](https://github.com/dsasp/Easy3DScoreSupport/wiki/FAQ-deutsch). 
 
 ## Versionen
-- v0.9.9 im Test, noch nicht im App Store verfügbar
+- v1.0.0 erste Version, verfügbar im App Store
 
 ## Wie geht's weiter mit der App?
 
