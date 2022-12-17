@@ -11,7 +11,7 @@ App is available for iOS devices with iOS 15.5 or higher, but is optimized for u
 No internet connection is needed. FAQs are built-into the app.
 
 ## Link to App Store
-coming soon
+[Easy3DScore in App Store](https://apps.apple.com/de/app/easy3dscore/id6444725362)
 
 # Frequently Asked Questions (FAQs)
 
