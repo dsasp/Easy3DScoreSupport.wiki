@@ -22,6 +22,9 @@ Für [Häufig gestellte Fragen hier klicken](https://github.com/dsasp/Easy3DScor
 
 ## Versionen
 - v1.0.0 erste Version, verfügbar im App Store
+- v1.0.1 Fehler korrigiert
+- v1.0.2 Fehler korrigiert
+- v1.0.3 Fehler korrigiert, Runden können dauerhaft gesichert und später analysiert werden
 
 ## Wie geht's weiter mit der App?
 
