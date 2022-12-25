@@ -9,7 +9,7 @@ auch zur Dokumentation beim Schiessen auf Scheiben verwendet werden.
 
 Ergebnisse einer Runde können dauerhaft gespeichert werden. Eine Zusammenfassung der Ergebnisse einer Runde kann als PDF Datei exportiert werden.
 
-Anm: die App wurde mit Schwerpunkt 3D Bogenschiessen entwickelt, kann aber auch für schiessen auf Scheiben verwendet werden. Lege dir
+Anmerkung: die App wurde mit Schwerpunkt 3D Bogenschiessen entwickelt, kann aber auch für schiessen auf Scheiben verwendet werden. Lege dir
 einfach in der App die passende Wertungsart für deine Ziele an.
 
 Die App läuft auf iOS Geräten ab iOS 15.5, ist aber für iPhones optimiert (Querformat ist nicht unterstützt).
