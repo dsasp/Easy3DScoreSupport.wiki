@@ -177,16 +177,30 @@ General event information and archer results are shown.
 <li>to continue event, tap on '< Back' in top left corner</li>
 </ul>
 <p>
-<b>Leaving the event will delete all event data.</b>
+<b>Leaving the event will delete all event data.</b> Use 'Save' button to store event in event history for later review.
 </p>
 
-<h2>How to export event result?</h2>
+<h2>Can I save an event?</h2>
 <p>
-Before leaving an event you can choose to export event summary to a PDF file on you device .
+You can save an event to the event history. Event history is a persistent store for your event data which is kept on your device.
+Saving an event is done on the 'Event Exit' screen. Tap on 'Save' button to add current event to event history.
+</p>
+
+<h2>Can I export an event?</h2>
+<p>
+You can export a summary report of an event from the event history. The report is written to a PDF file on your device.
+Only events stored in history can be exported.
 </p>
 <ul>
-<li>tap on 'Save' to export event summary, the name of the exported file is shown</li>
-<li>open the 'Files' app and select 'On my iPhone'</li>
+<li>go to the start screen</li>
+<li>tap on 'Event History', a list of previously saved events is show. List is sorted by date, newest event is at the top of the list.
+<li>tap on a row to show event details</li>
+<li>tap on 'Export' to export an event summary report</li>
+</ul>
+To view the report 
+<ul>
+<li>open the 'Files' app </li>
+<li>select 'On my iPhone'</li>
 <li>exported file is located in folder 'Easy3DScore'</li> 
 <li>tap on the file to open it</li>
 </ul>
