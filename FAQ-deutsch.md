@@ -169,7 +169,12 @@ Informationen über die Runde und Ergebnisse der Schützen werden angezeigt.
 <li>um mit der Runde fortzufahren links oben auf '< Zurück' tippen</li>
 </ul>
 <p>
-<b>Beenden der Runde löscht alle Daten der Runde.</b>
+<b>Beenden der Runde löscht alle Daten der Runde.</b> Tippe auf 'Speichern' um die Runde zu sichern.
+</p>
+
+<h2>Kann ich eine Runde speichern?</h2>
+<p>
+Du kannst eine Runde vor dem Verlassen sichern. Die Daten der Runde werden dann lokal auf deinem Gerät gespeichert und können später analysiert werden. Zum Speichern der Runde tippe vor dem Verlassen der Runde auf 'Sichern'.
 </p>
 
 <h2>Kann ich Ergebnisse einer Runde exportieren?</h2>
@@ -178,7 +183,6 @@ Wenn du eine Runde beendest kannst du vor dem endgültigen Verlassen der Runde e
 Zusammenfassung der Ergebnisse in eine PDF Datei auf deinem Gerät exportieren.
 </p>
 <ul>
-<li>tippe auf 'Speichern' um die Zusammenfassung zu exportieren</li>
 <li>öffne die 'Dateien' App und wähle 'Auf meinem iPhone'</li>
 <li>die exportierte Datei findest du im Ordner 'Easy3DScore'</li> 
 <li>tippe auf die Datei um sie anzuzeigen</li>
