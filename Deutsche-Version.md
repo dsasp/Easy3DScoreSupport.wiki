@@ -3,16 +3,18 @@
 Eine einfache App für Bogenschützen. Verwende dein iPhone zur Dokumentation von Ergebnissen auf einem 3D Parcours oder
 beim Schiessen auf Scheiben.
 
-Die App erlaubt das Anlegen von Schützen und 3D Parcours, und enthält eine Reihe bekannter Wertungsarten für den 3D Bogensport.
-Enthaltene Wertungsarten können bei Bedarf angepasst werden. Neue Wertungsarten können hinzugefügt werden. Damit kann die App
-auch zur Dokumentation beim Schiessen auf Scheiben verwendet werden.
+Die App enthält einige vordefinierter Wertungsarten für 3D Bogenschützen (IFAA,DFBV,IBO,ASA) sowie Wertungsarten für das Schiessen auf Scheiben (WA,FITA).
+
+Enthaltene Wertungsarten können angepasst werden. Neue Wertungsarten können bei Bedarf hinzugefügt werden. Damit kann die App
+für die Dokumentation von Ergebnissen mit nahezu beliebigen Wertungsarten eingesetzt werden.
 
 Ergebnisse einer Runde können dauerhaft gespeichert werden. Eine Zusammenfassung der Ergebnisse einer Runde kann als PDF Datei exportiert werden.
 
 Anmerkung: die App wurde mit Schwerpunkt 3D Bogenschiessen entwickelt, kann aber auch für schiessen auf Scheiben verwendet werden. Lege dir
 einfach in der App die passende Wertungsart für deine Ziele an.
 
-Die App läuft auf iOS Geräten ab iOS 15.5, ist aber für iPhones optimiert (Querformat ist nicht unterstützt).
+Die App läuft auf iOS Geräten ab iOS 15.5 (und Macs mit Apple M1/M2 Prozessor ab MacOS 13.0), ist aber für iPhones optimiert. Querformat ist nicht unterstützt und der Bildschirm auf iPads/Macs wird nicht voll ausgenützt.
+
 Es wird keine Internetverbindung benötigt. Hilfe ist in die App integriert.
 
 ## Link zum App Store 
@@ -29,7 +31,10 @@ Für [Häufig gestellte Fragen hier klicken](https://github.com/dsasp/Easy3DScor
 - v1.0.0 erste Version, verfügbar im App Store
 - v1.0.1 Fehler korrigiert
 - v1.0.2 Fehler korrigiert
-- v1.0.3 Fehler korrigiert, Runden können dauerhaft gesichert und später analysiert werden
+- v1.0.3 
+  - Fehler korrigiert
+  - Runden können dauerhaft gesichert und später analysiert werden
+  - WA/FITA Wertung hinzugefügt
 
 ## Wie geht's weiter mit der App?
 
