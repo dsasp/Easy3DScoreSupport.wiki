@@ -27,7 +27,10 @@ Click here for [Frequently Asked Questions](https://github.com/dsasp/Easy3DScore
 - v1.0.0 initial version, published in App Store on 2022/12/17
 - v1.0.1 bug fixes
 - v1.0.2 bug fixes
-- v1.0.3 event history added, bug fixes
+- v1.0.3 
+   - event history added
+   - WA/FITA scoring systems added
+   - bug fixes
 
 ## Outlook
 
