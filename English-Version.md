@@ -22,7 +22,7 @@ app might be different.
 
 Click here for [Frequently Asked Questions](https://github.com/dsasp/Easy3DScoreSupport/wiki/FAQ-english).
 
-## Versions
+## Change History
 
 - v1.0.0 initial version, published in App Store on 2022/12/17
 - v1.0.1 bug fixes
