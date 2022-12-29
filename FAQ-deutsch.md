@@ -1,4 +1,5 @@
 <h1>Häufig gestellte Fragen</h1>
+Version 1.0.4
 
 <h2>Wo gibt es Info zur App?</h2>
 <p>
@@ -134,12 +135,12 @@ Damit kannst du Ergebnisse von vorherigen Zielen kontrollieren bzw. korrigieren.
 Wechsel zum nächstes Ziel
 <ul>
 <li>tippe auf den Text 'Ziel # >' in der rechten oberen Ecke</li>
-<li>tippe auf '> > >' rechts von der aktuellen Ziel Nummer</li>
+<li>tippe auf den blauen Pfeil mit der Nummer des nächsten Ziels</li>
 </ul>
 Wechsel zum vorheriges Ziel
 <ul>
 <li>tippe auf den Text '< Ziel #' in der linken oberen Ecke</li>
-<li>tippe auf '< < <' links von der aktuellen Ziel Nummer</li>
+<li>tippe auf den blauen Pfeil mit der Nummer des vorherigen Ziels</li>
 </ul>
 
 
