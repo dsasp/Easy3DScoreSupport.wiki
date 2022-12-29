@@ -35,6 +35,10 @@ Für [Häufig gestellte Fragen hier klicken](https://github.com/dsasp/Easy3DScor
   - Fehler korrigiert
   - Runden können dauerhaft gesichert und später analysiert werden
   - WA/FITA Wertung hinzugefügt
+- v1.0.4
+  - Anpassung der Navigation zw. Zielen
+  - Fehler bei der Trefferauswahl auf Geräten mit iOS 15 behoben.
+
 
 ## Wie geht's weiter mit der App?
 
