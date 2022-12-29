@@ -31,6 +31,9 @@ Click here for [Frequently Asked Questions](https://github.com/dsasp/Easy3DScore
    - event history added
    - WA/FITA scoring systems added
    - bug fixes
+- v1.0.4
+  - User interface for target navigation improved
+  - Issue on devices running iOS 15 fixed (target score selection do not work).
 
 ## Outlook
 
