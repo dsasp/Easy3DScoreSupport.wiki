@@ -1,4 +1,5 @@
 <h1>Frequently Asked Questions</h1>
+Version 1.0.4
 
 <h2>Where do I get info about the app?</h2>
 <p>
@@ -144,12 +145,12 @@ You can review or update scores for previous targets.
 Moving forward to next target
 <ul>
 <li>tap on text 'Target # >' in top right corner, or</li>
-<li>tap on '> > >' right to current target number</li>
+<li>tap on the blue arrow showing the number of next target</li>
 </ul>
 Moving backward to previous target
 <ul>
 <li>tap on text '< Target #' in top left corner, or</li>
-<li>tap on '< < <' left to current target number</li>
+<li>tap on the blue arrow showing the number of previous target</li>
 </ul>
 
 
