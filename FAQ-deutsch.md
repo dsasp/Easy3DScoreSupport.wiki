@@ -1,5 +1,4 @@
 <h1>Häufig gestellte Fragen</h1>
-Version 1.0.5
 
 <h2>Wo gibt es Info zur App?</h2>
 <p>
