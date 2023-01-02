@@ -207,7 +207,7 @@ Die Einstellungen werden permanent gespeichert.
 <p>
 Diese Option betrifft nur Wertungen mit mehreren Pfeilen pro Ziel/Passe. Sie hat keinen Einfluss auf Wertungen bei denen nur ein Pfeil geschossen wird.
 <br>
-Aktivierung der Option bewirkt dass nicht gewertete Pfeile automatisch als Fehlschuss gewertet werden. Die Anzahl der erforderlichen 'Clicks' um eine Wertung abzuschliessen wird dadurch minimiert, du musst dann aber selbst sicherstellen das alle Treffer markiert wurden. 
+Aktivierung der Option bewirkt dass nicht gewertete Pfeile automatisch als Fehlschuss gewertet werden. Die Anzahl der erforderlichen Eingaben wird dadurch minimiert, die App warnt dich aber nicht mehr bei vergessenen Trefferwertungen (da diese jetzt automatisch als Fehlschuss gewertet werden). 
 <br>
 <b>Bitte beachten:</b> es muss trotzdem weiterhin mindestens ein Pfeil pro Ziel/Passe gewertet werden.
 <br>
