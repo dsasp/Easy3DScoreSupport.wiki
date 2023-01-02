@@ -211,7 +211,7 @@ Diese Option betrifft nur Wertungen mit mehreren Pfeilen pro Ziel/Passe. Sie hat
 Aktivierung der Option bewirkt dass nicht gewertete Pfeile automatisch als Fehlschuss gewertet werden. Die Anzahl der erforderlichen 'Clicks' um eine Wertung abzuschliessen wird dadurch minimiert, du musst dann aber selbst sicherstellen das alle Treffer markiert wurden. 
 <br>
 <b>Bitte beachten:</b> es muss trotzdem weiterhin mindestens ein Pfeil pro Ziel/Passe gewertet werden.
-<br><br>
+<br>
 Die Voreinstellung für diese Option ist 'nicht aktiviert'.
 </p>
 
