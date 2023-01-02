@@ -218,7 +218,7 @@ tap 'Done'. Settings are persistent.
 <p>
 Option affects scoring systems w/ multiple arrows per target/end only.  
 <br>
-If enabled, open scores are automatically scored as 'miss'. Option can help minimize no. of taps required to complete scoring, but also disables most score checks. 
+If enabled, open scores are automatically scored as 'miss'. Option can help minimize no. of taps required to complete scoring, but also disables most score checks. No will no longer get warnings for missing scores (because these will be set to 'miss').
 <br>
 Please note that you still need to score at least one arrow per target/end. 
 <br>
