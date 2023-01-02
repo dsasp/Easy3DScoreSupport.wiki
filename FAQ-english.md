@@ -1,5 +1,4 @@
 <h1>Frequently Asked Questions</h1>
-Version 1.0.5
 
 <h2>Where do I get info about the app?</h2>
 <p>
