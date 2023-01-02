@@ -22,6 +22,7 @@ Tap on a row to change an event configuration item.
 <li>add archer(s) to the event (*)</li>
 <li>select a scoring system or use the default (**)</li>
 <li>add a course or continue w/o course</li>
+<li>adjust Extended Settings or used defaults</li>
 <li>tap on 'Start event'</li>
 </ul>
 <p>
@@ -205,6 +206,25 @@ To view the report
 <li>exported file is located in folder 'Easy3DScore'</li> 
 <li>tap on the file to open it</li>
 </ul>
+
+<h2>What are Extended Settings?</h2>
+<p>
+Extended settings allow to configure certain aspects of app behavior.
+You can change extended settings on the 'New Event' screen. Tap on the
+pencil icon to open the Extended Settings screen. Make you changes, then
+tap 'Done'. Settings are persistent.
+</p>
+
+<h3>Accelerated Scoring</h3>
+<p>
+Option affects scoring systems w/ multiple arrows per target/end only.  
+<br>
+If enabled, open scores are automatically scored as 'miss'. Option can help minimize no. of taps required to complete scoring, but also disables most score checks. 
+<br>
+Please note that you still need to score at least one arrow per target/end. 
+<br>
+Default setting for this options is 'off'."
+</p>
 
 
 <h2>How do I modify a scoring system?</h2>
