@@ -34,6 +34,10 @@ Click here for [Frequently Asked Questions](https://github.com/dsasp/Easy3DScore
 - v1.0.4
   - User interface for target navigation improved
   - Issue on devices running iOS 15 fixed (target score selection do not work).
+- v1.1.0
+  - Extended Settings  
+  - New setting 'Accelerate Scoring', optimize scoring for scoring systems with more than one arrow per end 
+  - improved score checks, minor user interface updates
 
 ## Outlook
 
