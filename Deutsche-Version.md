@@ -38,6 +38,10 @@ Für [Häufig gestellte Fragen hier klicken](https://github.com/dsasp/Easy3DScor
 - v1.0.4
   - Anpassung der Navigation zw. Zielen
   - Fehler bei der Trefferauswahl auf Geräten mit iOS 15 behoben.
+- v1.1.0
+  - Einführung von 'Erweiterte Einstellungen' 
+  - Einstellung 'Vereinfachte Wertung' für Wertungen mit mehr all einem Pfeil pro Ziel eingeführt 
+  - Wertungschecks verbessert, kleinere Anpassungen der Benutzeroberfläche
 
 
 ## Wie geht's weiter mit der App?
