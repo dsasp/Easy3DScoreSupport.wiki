@@ -187,6 +187,20 @@ You can save an event to the event history. Event history is a persistent store 
 Saving an event is done on the 'Event Exit' screen. Tap on 'Save' button to add current event to event history.
 </p>
 
+<h2>How do I share an event with friends?</h2>
+<p>
+You can share a summary report of an event from the event history. Only events stored in event history can be shared.
+Sharing means you send an PDF file with a summary of the event to friends. The content of the PDF file is identical
+to what you get when exporting an event (see below).
+</p>
+<ul>
+<li>go to the start screen</li>
+<li>tap on 'Event History', a list of saved events is show. List is sorted by date, newest event is at the top of the list.
+<li>tap on a row to show event details</li>
+<li>tap on 'Share' to share the event summary report</li>
+</ul>
+
+
 <h2>Can I export an event?</h2>
 <p>
 You can export a summary report of an event from the event history. The report is written to a PDF file on your device.
