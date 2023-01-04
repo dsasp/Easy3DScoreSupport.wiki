@@ -178,6 +178,19 @@ Informationen über die Runde und Ergebnisse der Schützen werden angezeigt.
 Du kannst eine Runde vor dem Verlassen sichern. Die Daten der Runde werden dann lokal auf deinem Gerät gespeichert und können später analysiert werden. Zum Sichern der aktuellen Runde musst du vor dem Verlassen der Runde auf 'Sichern' tippen.
 </p>
 
+<h2>Wie teile ich Ergebnisse einer Runde mit Freunden?</h2>
+<p>
+Du kannst eine gesicherten Runde mit Freunden teilen. Nur Runden die zuvor gesichert wurden können geteilt werden.
+Beim 'teilen' wird eine PDF Datei mit der Zusammenfassung der Ergebnisse der Runde verschickt. Die Datei
+entspricht der beim exportieren einer Runde erzeugten Datei (s.u).  
+</p>
+<ul>
+<li>gehe zum Startbildschirm</li>
+<li>tippe auf 'Gesicherte Runden', eine Liste der gesicherten Runden wird angezeigt. Die Einträge sind nach Datum sortiert, die neuesten Einträge stehen oben.
+<li>tippe auf eine Zeile um Details einer Runde anzuzeigen</li>
+<li>tippe auf 'Teilen' um die Runde zu teilen</li>
+</ul>
+
 <h2>Kann ich Ergebnisse einer Runde exportieren?</h2>
 <p>
 Du kannst eine Zusammenfassung einer zuvor gesicherten Runde exportieren. Die Zusammenfassung wird in eine PDF Datei auf deinem Gerät gespeichert. Nur Runden die zuvor gesichert wurden können exportiert werden. 
