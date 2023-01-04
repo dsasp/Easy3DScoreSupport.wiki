@@ -38,6 +38,9 @@ Click here for [Frequently Asked Questions](https://github.com/dsasp/Easy3DScore
   - Extended Settings  
   - New setting 'Accelerate Scoring', optimize scoring for scoring systems with more than one arrow per end 
   - improved score checks, minor user interface updates
+- v1.1.1
+  - Added means to share event summary from event history 
+
 
 ## Outlook
 
