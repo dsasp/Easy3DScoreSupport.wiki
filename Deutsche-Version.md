@@ -42,6 +42,8 @@ Für [Häufig gestellte Fragen hier klicken](https://github.com/dsasp/Easy3DScor
   - Einführung von 'Erweiterte Einstellungen' 
   - Einstellung 'Vereinfachte Wertung' für Wertungen mit mehr all einem Pfeil pro Ziel eingeführt 
   - Wertungschecks verbessert, kleinere Anpassungen der Benutzeroberfläche
+- v1.1.1
+  - Teilen einer Zusammenfassung von gesicherten Runden aus der App 
 
 
 ## Wie geht's weiter mit der App?
