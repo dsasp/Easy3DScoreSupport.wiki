@@ -9,7 +9,7 @@ Events can be saved to event history for later review/analysis. Event summary ca
 
 Note: app was built with focus on 3D archery but you can use it to track scores for almost any kinds of targets. Just built the scoring system you need for your targets in the app.
 
-App is available for iOS devices with iOS 15.5 or higher (and Macs with Apple M1/M2 processor running MacOS 13 or higher). The app is optimized for use on iPhones (landscape mode is not supported, app does not use larger screen sizes on iPad/Mac).
+App is available for iOS devices with iOS 15.5 or higher. The app is optimized for use on iPhones (landscape mode is not supported, app does not use larger screen sizes on iPad/Mac).
 No internet connection is needed. FAQs are built-into the app.
 
 ## Link to App Store
