@@ -215,6 +215,11 @@ Einstellungen vor dem Start einer neuen Runde anpassen indem du auf das Stiftsym
 Bildschirm für Erweiterte Einstellungen öffnet sich. Zum Schliessen auf 'Fertig' tippen.
 Die Einstellungen werden permanent gespeichert.
 </p>
+Folgende Einstellungen gibts es
+<ul>
+<li>Vereinfachte Wertung</li>
+<li>Automatisch zum nächsten Ziel wechseln</li>
+</ul>
 <p>
 <h3>Vereinfachte Wertung</h3>
 <p>
@@ -224,7 +229,14 @@ Aktivierung der Option bewirkt dass nicht gewertete Pfeile automatisch als Fehls
 <br>
 <b>Bitte beachten:</b> es muss trotzdem weiterhin mindestens ein Pfeil pro Ziel/Passe gewertet werden.
 <br>
-Die Voreinstellung für diese Option ist 'nicht aktiviert'.
+Die Standardeinstellung für diese Option ist 'nicht aktiviert'.
+</p>
+
+<h3>Automatisch zum nächsten Ziel wechseln</h3>
+<p>
+Die Einstellung verändert das Verhalten der App wenn die Wertung des aktuellen Ziels abgeschlossen ist, d.h. Wertungen für alle Schützen eingegeben wurden. Bei Aktivierung wechselt die App automatisch zum nächsten Ziel sobald alle Schützen gewertet wurden. Du sparst einmal tippen um zum nächsten Ziel zu wechseln, kannst dafür aber die Wertungen vor dem Wechsel zum nächsten Ziel nicht mehr überprüfen. 
+<br>
+Standardeinstellung für diese Option ist 'nicht aktiviert'.
 </p>
 
 <h2>Wie passe ich eine Wertungsart an?</h2>
