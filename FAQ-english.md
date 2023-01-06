@@ -239,21 +239,19 @@ The following extended settings are available
 <p>
 Option affects scoring systems w/ multiple arrows per target/end only.  
 <br>
-If enabled, open scores are automatically scored as 'miss'. Option can help minimize no. of taps required to complete scoring, but also disables score completeness checks. Warnings for missing scores are disabled (because these will be set to 'miss').
+If enabled, open scores are automatically scored as 'miss'. Option can help minimize no. of taps required to complete scoring, but also disables score completeness checks. Warnings for missing scores are disabled (because these are considered 'miss').
 <br>
 Please note that you still need to score at least one arrow per target/end. 
 <br>
-Default setting for this options is 'off'."
+Default for this setting is 'off'.
 </p>
 
 <h3>Automatic target switch</h3>
 <p>
 Setting changes app behaviour when scoring of current target is completed, i.e. scores for all archers have been set. If enabled, the app will automatically switch to next target when scoring is completed. You save one tap. The disadvantage is you cannot review scores before moving on. 
 <br>
-Default is 'off'.
+Default for this setting is 'off'.
 </p>
-
-
 
 
 <h2>How do I modify a scoring system?</h2>
