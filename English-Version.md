@@ -40,7 +40,8 @@ Click here for [Frequently Asked Questions](https://github.com/dsasp/Easy3DScore
   - improved score checks, minor user interface updates
 - v1.1.1
   - Added means to share event summary from event history 
-
+- v1.1.2
+ - New setting to enable automatic move to next target when scoring is completed.
 
 ## Outlook
 
