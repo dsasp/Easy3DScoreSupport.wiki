@@ -229,6 +229,11 @@ You can change extended settings on the 'New Event' screen. Tap on the
 pencil icon to open the Extended Settings screen. Make you changes, then
 tap 'Done'. Settings are persistent.
 </p>
+The following extended settings are available
+<ul>
+<li>Accelerated Scoring</li>
+<li>Automatic target switch</li>
+</ul>
 
 <h3>Accelerated Scoring</h3>
 <p>
@@ -240,6 +245,15 @@ Please note that you still need to score at least one arrow per target/end.
 <br>
 Default setting for this options is 'off'."
 </p>
+
+<h3>Automatic target switch</h3>
+<p>
+Setting changes app behaviour when scoring of current target is completed, i.e. scores for all archers have been set. If enabled, the app will automatically switch to next target when scoring is completed. You save one tap. The disadvantage is you cannot review scores before moving on. 
+<br>
+Default is 'off'.
+</p>
+
+
 
 
 <h2>How do I modify a scoring system?</h2>
