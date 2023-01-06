@@ -215,7 +215,7 @@ Einstellungen vor dem Start einer neuen Runde anpassen indem du auf das Stiftsym
 Bildschirm für Erweiterte Einstellungen öffnet sich. Zum Schliessen auf 'Fertig' tippen.
 Die Einstellungen werden permanent gespeichert.
 </p>
-Folgende Einstellungen gibts es
+Folgende Einstellungen gibt es
 <ul>
 <li>Vereinfachte Wertung</li>
 <li>Automatisch zum nächsten Ziel wechseln</li>
