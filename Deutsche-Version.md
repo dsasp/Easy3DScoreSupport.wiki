@@ -44,7 +44,8 @@ Für [Häufig gestellte Fragen hier klicken](https://github.com/dsasp/Easy3DScor
   - Wertungschecks verbessert, kleinere Anpassungen der Benutzeroberfläche
 - v1.1.1
   - Teilen einer Zusammenfassung von gesicherten Runden aus der App 
-
+- v1.1.2
+  - Neue Einstellung um bei abgeschlossener Wertung eines Ziel automatisch zum nächsten Ziel zu wechseln.
 
 ## Wie geht's weiter mit der App?
 
