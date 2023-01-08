@@ -219,6 +219,7 @@ Folgende Einstellungen gibt es
 <ul>
 <li>Vereinfachte Wertung</li>
 <li>Automatisch zum nächsten Ziel wechseln</li>
+<li>Sprachansagen</li>
 </ul>
 <p>
 <h3>Vereinfachte Wertung</h3>
@@ -238,6 +239,15 @@ Die Einstellung verändert das Verhalten der App wenn die Wertung des aktuellen 
 <br>
 Standardeinstellung für diese Option ist 'nicht aktiviert'.
 </p>
+
+<h3>Sprachansagen</h3>
+<p>
+Die Einstellung aktiviert/deaktiviert die Sprachansage für Wertungen während einer Runde. Du kannst jederzeit während einer Runde die Ansage wieder abschalten. Tippe dazu auf das Lautsprechersymbol (unten in der Mitte) wenn du auf dem Bildschirm bist auf dem das aktuelle Ziel mit den Schützen angezeigt wird. Durch nochmaliges tippen kannst du dort die Sprachansage auch wieder aktivieren.
+Das Lautsprechersymbol erscheint nur wenn du Sprachansagen in den erweiterten Einstallungen aktiviert hast.
+<br>
+Standardeinstellung für diese Option ist 'nicht aktiviert'.
+</p>
+
 
 <h2>Wie passe ich eine Wertungsart an?</h2>
 <p>
