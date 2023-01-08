@@ -233,6 +233,7 @@ The following extended settings are available
 <ul>
 <li>Accelerated Scoring</li>
 <li>Automatic target switch</li>
+<li>Voice announcements</li>
 </ul>
 
 <h3>Accelerated Scoring</h3>
@@ -252,6 +253,18 @@ Setting changes app behaviour when scoring of current target is completed, i.e. 
 <br>
 Default for this setting is 'off'.
 </p>
+
+<h3>Voice announcements</h3>
+<p>
+Setting enables voice announcements of scores.
+Your can switch off voice announcements at any time during an event. Tap on the speaker icon (bottom center of screen) while on the
+screen showing current target and archers with scores. Tap again to switch it on. The speaker symbol does only show if
+'Voice announcement' is enabled in Extended Settings.
+<br>
+Default for this setting is 'off'.
+</p>
+
+
 
 
 <h2>How do I modify a scoring system?</h2>
