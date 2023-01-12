@@ -242,12 +242,14 @@ Die Standardeinstellung für diese Option ist 'nicht aktiviert'.
 
 <h3>Sprachansagen</h3>
 <p>
-Die Einstellung aktiviert/deaktiviert die Sprachansage für Wertungen während einer Runde. Du kannst jederzeit während einer Runde die Ansage wieder abschalten. Tippe dazu auf das Lautsprechersymbol (unten in der Mitte) wenn du auf dem Bildschirm bist auf dem das aktuelle Ziel mit den Schützen/Wertungen angezeigt wird. Durch nochmaliges tippen kannst du die Sprachansage wieder aktivieren.
-Das Lautsprechersymbol erscheint nur wenn du Sprachansagen in den 'Erweiterte Einstellungen' aktiviert hast.
+Die Einstellung aktiviert/deaktiviert die Sprachansage für Wertungen während einer Runde. Bei aktivierter Sprachansage kannst du bei Bedarf während einer Runde die Ansage wieder abschalten. Tippe dazu auf das Lautsprechersymbol unten in der Mitte wenn du auf dem Bildschirm bist auf dem das aktuelle Ziel mit den Schützen/Wertungen angezeigt wird. Durch nochmaliges tippen kannst du die Sprachansage wieder aktivieren.
+Die Schaltfläche mit dem Lautsprechersymbol erscheint nur Sprachansagen in den 'Erweiterte Einstellungen' aktiviert wurden.
 <br>
 Die Standardeinstellung für diese Option ist 'nicht aktiviert'.
 </p>
-
+<p>
+<b>Wichtig: </b>Sprachansage erfordert dass der Schalter "Klingeln/Lautlos" auf der linken Seite des iPhones auf "Klingeln" steht, d.h. die rote Markierung ist nicht zu sehen. Bitte die Position des Schalters überprüfen und sicherstellen dass die Lautstärke so einstellen das die Ansage zu hören ist. Bei zu geringer Lautstärke und/oder falscher Schalterposition ist die Sprachansage nicht hörbar.
+</p>
 
 <h2>Wie passe ich eine Wertungsart an?</h2>
 <p>
