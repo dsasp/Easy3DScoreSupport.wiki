@@ -257,14 +257,17 @@ Default for this setting is 'off'.
 <h3>Voice announcement</h3>
 <p>
 Setting enables voice announcement of scores.
-Your can switch off voice announcements at any time during an event. Tap on the speaker icon (bottom center of screen) while on the
-screen showing current target and archers with scores. Tap again to switch it on. The speaker symbol does only show if
-'Voice announcement' is enabled in Extended Settings.
+</p>
+<p>
+You can switch off voice announcements at any time during an event. Tap on the button with the speaker icon (bottom center of screen) while on the screen showing current target and archers with scores. Tap again to switch it on. 
+The button does only show if voice announcement has been enabled in Extended Settings. 
 <br>
 Default for this setting is 'off'.
 </p>
-
-
+<p>
+<b>Important: </b>Voice announcement requires 'Ring'/'Silent' switch on the iPhone set to 'Ring', i.e. read marker on the switch not visible.
+Check position of the switch and adjust audio volume settings. If switch position is 'Silent' and/or volume is too low you cannot hear voice announcements. 
+</p>
 
 
 <h2>How do I modify a scoring system?</h2>
@@ -275,7 +278,6 @@ modify scoring system name and description, arrow scores by scoring area, and ad
 <p>
 App includes some scoring systems with prefix 'Template...' these are intended to be modified. Try modifying these before adapting one of the standard scorings systems. 
 </p>
-
 
 <ul>
 <li>go to the start screen, and tap on 'Scoring', scoring systems are shown</li>
