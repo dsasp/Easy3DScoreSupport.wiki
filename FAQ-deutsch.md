@@ -236,9 +236,8 @@ Die Standardeinstellung für diese Option ist 'nicht aktiviert'.
 <h3>Automatisch zum nächsten Ziel wechseln</h3>
 <p>
 Die Einstellung verändert das Verhalten der App wenn die Wertung des aktuellen Ziels abgeschlossen ist, d.h. Wertungen für alle Schützen eingegeben wurden. Bei Aktivierung wechselt die App automatisch zum nächsten Ziel sobald alle Schützen gewertet wurden. Du sparst einmal tippen um zum nächsten Ziel zu wechseln, kannst dafür aber die Wertungen vor dem Wechsel zum nächsten Ziel nicht mehr überprüfen. 
-<br>
 Die Standardeinstellung für diese Option ist 'nicht aktiviert'.
-</p>
+
 
 <h3>Sprachansagen</h3>
 <p>
@@ -246,7 +245,7 @@ Die Einstellung aktiviert/deaktiviert die Sprachansage für Wertungen während e
 </p>
 <p>
 Bei Bedarf kann während einer Runde die Ansage zeitweise oder für den Rest der Runde deaktiviert werden. Tippe dazu auf die Fläche mit dem Lautsprechersymbol unten in der Mitte (auf dem Bildschirm auf dem das aktuelle Ziel mit den Schützen/Wertungen angezeigt wird). Durch nochmaliges tippen kannst du die Sprachansage wieder aktivieren. 
-Die Schaltfläche mit dem Lautsprechersymbol erscheint nur wenn Sprachansagen in den 'Erweiterte Einstellungen' aktiviert wurden.
+Die Schaltfläche mit dem Lautsprechersymbol erscheint nur wenn Sprachansagen in den 'Erweiterte Einstellungen' zuvor aktiviert wurden.
 <br>
 Die Standardeinstellung für diese Option ist 'nicht aktiviert'.
 </p>
