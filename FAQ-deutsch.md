@@ -242,7 +242,11 @@ Die Standardeinstellung für diese Option ist 'nicht aktiviert'.
 
 <h3>Sprachansagen</h3>
 <p>
-Die Einstellung aktiviert/deaktiviert die Sprachansage für Wertungen während einer Runde. Bei Bedarf kann aber während einer Runde die Ansage zeitweise oder für den Rest der Runde deaktiviert werden. Tippe dazu auf das Lautsprechersymbol unten in der Mitte wenn du auf dem Bildschirm bist auf dem das aktuelle Ziel mit den Schützen/Wertungen angezeigt wird. Durch nochmaliges tippen kannst du die Sprachansage wieder aktivieren. Die Schaltfläche mit dem Lautsprechersymbol erscheint nur Sprachansagen in den 'Erweiterte Einstellungen' aktiviert wurden.
+Die Einstellung aktiviert/deaktiviert die Sprachansage für Wertungen während einer Runde. 
+</p>
+<p>
+Bei Bedarf kann während einer Runde die Ansage zeitweise oder für den Rest der Runde deaktiviert werden. Tippe dazu auf die Fläche mit dem Lautsprechersymbol unten in der Mitte (auf dem Bildschirm auf dem das aktuelle Ziel mit den Schützen/Wertungen angezeigt wird). Durch nochmaliges tippen kannst du die Sprachansage wieder aktivieren. 
+Die Schaltfläche mit dem Lautsprechersymbol erscheint nur wenn Sprachansagen in den 'Erweiterte Einstellungen' aktiviert wurden.
 <br>
 Die Standardeinstellung für diese Option ist 'nicht aktiviert'.
 </p>
