@@ -26,13 +26,13 @@ Tap on a row to change an event configuration item.
 </ul>
 <p>
 (*) First archer in list of archers is automatically added to new event. 
-Tip: Ensure you are top of the list to get you added to every new event by default. 
+<b>Tip: Ensure you are top of the list to get you added to every new event by default.</b>
 </p>
 
 <p>
 (**) The default scoring system is the first entry in the list of scoring systems. You can change order of
-scoring systems in the list. Move you preferred scoring system to the top of the list to make it the
- new default.
+scoring systems in the list. <b>Move you preferred scoring system to the top of the list to make it the
+ new default.</b>
 </p>
 
 
@@ -45,20 +45,36 @@ when starting a new event.
 <ul>
 <li>go to the start screen</li>
 <li>tap on 'Archers', the list of archers is shown</li>
-<li>the list is empty when using the app for the first time
+<li>the list is empty when using the app for the first time</li>
 <li>tap on 'New' to add an archer, enter data</li> 
 <li>tap 'Done' to save your input</li>
 </ul>
 
 <p>
 You must enter archer's name, other fields are optional.
-<b>
-You must add at least one archer prior to starting an event.</b>
+<b>You must add at least one archer prior to starting an event.</b>
 </p>
 <p>
-Use 'Edit' to delete archers or change order of archers in the list. Please note that first archer
-in the list is automatically added to a new event.
+Use 'Edit' to delete archers or change order of archers in the list. Please note that <b>first archer
+in the list is automatically pre-selected for new event.</b>
 </p>
+
+
+<h2>Can I change the default archer for new event?</h2>
+<p>
+The first archer in the list of archers is automatically pre-selected for new event. You can change the order.
+</p>
+<ul>
+<li>go to the start screen</li>
+<li>tap on 'Archers', the list of archers is shown</li>
+<li>tap on 'Edit' to change order or delete archer</li> 
+<li>put your finger on the three horizontal lines right to archer's name then shift entry</li>
+<li>tap 'Done' to save your updates</li>
+</ul>
+<p>
+Hint: The default scoring system for new event can be changed as well (see below).
+</p>
+
 
 <h2>How do I add a 3D course?</h2>
 <p>
