@@ -53,6 +53,20 @@ Tippe auf 'Bearbeiten' um Schützen zu löschen oder die Position eines Schütze
 dann bist du bei jeder Runde automatisch dabei.</b>
 </p>
 
+<h2>Wie ändere ich den Standard Schützen für eine neue Runde?</h2>
+<p>
+Der erste Schütze in der Schützenliste wird automatisch für jede neue Runde vorausgewählt. 
+Du kannst die Reihenfolge ändern.
+</p>
+<ul>
+<li>gehe zum Startbildschirm und tippe auf 'Schützen', die Liste der Schützen erscheint</li>
+<li>tippe auf 'Bearbeiten' um die Reihenfolge anzupassen oder Schützen zu löschen</li> 
+<li>tippe auf 'Fertig' um deine Änderungen zu speichern</li>
+</ul>
+<p>
+Tipp: Die voreingestellte Wertungsart lässt sich auch anpassen.
+</p>
+
 <h2>Welche Wertungsarten gibt es?</h2> 
 <p>
 Eine Übersicht der Wertungsarten siehst du in der Auswahlliste beim Starten einer neuen Runde.
