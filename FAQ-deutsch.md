@@ -61,6 +61,7 @@ Du kannst die Reihenfolge ändern.
 <ul>
 <li>gehe zum Startbildschirm und tippe auf 'Schützen', die Liste der Schützen erscheint</li>
 <li>tippe auf 'Bearbeiten' um die Reihenfolge anzupassen oder Schützen zu löschen</li> 
+<li>bewege die Einträge an die gewünschte Position (Finger auf 3-Linien Symbol rechts legen und schieben)</li>
 <li>tippe auf 'Fertig' um deine Änderungen zu speichern</li>
 </ul>
 <p>
