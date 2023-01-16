@@ -65,7 +65,7 @@ Du kannst die Reihenfolge ändern.
 <li>tippe auf 'Fertig' um deine Änderungen zu speichern</li>
 </ul>
 <p>
-Tipp: Die voreingestellte Wertungsart lässt sich auch anpassen.
+Tipp: Die voreingestellte Wertungsart für neue Runden lässt sich auch anpassen (s.u.).
 </p>
 
 <h2>Welche Wertungsarten gibt es?</h2> 
