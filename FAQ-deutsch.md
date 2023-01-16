@@ -25,11 +25,11 @@ Tippe auf eine Zeile um eine Einstellung anzupassen.
 </ul>
 <p>
 (*) Der erste Schütze in der Schützenliste ist automatisch für eine Runde vorgewählt. 
-Tipp: Schiebe dich an die erste Stelle der Liste damit du immer automatisch ausgewählt bist.
+<b>Tipp: Schiebe dich an die erste Stelle der Liste damit du immer automatisch ausgewählt bist.</b>
 </p>
 <p>
 (**) Die voreingestellte Wertungsart für eine neue Runde ist der erste Eintrag in der Liste der Wertungsarten. 
-Du kannst die Reihenfolge der Wertungsarten in der Liste, und damit auch die Voreinstellung, anpassen (s.u). 
+<b>Tipp: Schiebe die meistgenutzte Wertungsart an den Anfang der Liste. Damit wird sie die Voreinstellung.</b> 
 </p>
 
 <h2>Wie lege ich Schützen an?</h2>
@@ -49,8 +49,8 @@ Der Schützenname muß eingetragen werden, die anderen Felder sind optional.
 </p>
 <p>
 Tippe auf 'Bearbeiten' um Schützen zu löschen oder die Position eines Schützen in der Schützenliste anzupassen. 
-Der erste Schütze in der Liste wird automatisch für jede neue Runde vorausgewählt. Schiebe dich an Position eins,
-dann bist du bei jeder Runde automatisch dabei.
+<b>Der erste Schütze in der Liste wird automatisch für jede neue Runde vorausgewählt. Schiebe dich an Position eins,
+dann bist du bei jeder Runde automatisch dabei.</b>
 </p>
 
 <h2>Welche Wertungsarten gibt es?</h2> 
