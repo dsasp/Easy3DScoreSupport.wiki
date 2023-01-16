@@ -25,14 +25,14 @@ Tap on a row to change an event configuration item.
 <li>tap on 'Start event'</li>
 </ul>
 <p>
-(*) First archer in list of archers is automatically added to new event. 
-<b>Tip: Ensure you are top of the list to get you added to every new event by default.</b>
+(*) First archer in list of archers is automatically added to new event. You can change order.
+<b>Tip: Ensure you are top of the list to get you added to every new event by default (see instructions below).</b>
 </p>
 
 <p>
 (**) The default scoring system is the first entry in the list of scoring systems. You can change order of
 scoring systems in the list. <b>Move you preferred scoring system to the top of the list to make it the
- new default.</b>
+ new default (see instructions below).</b>
 </p>
 
 
