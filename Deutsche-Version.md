@@ -47,7 +47,7 @@ Für [Häufig gestellte Fragen hier klicken](https://github.com/dsasp/Easy3DScor
 - v1.1.2
   - Neue Einstellung um bei abgeschlossener Wertung eines Ziel automatisch zum nächsten Ziel zu wechseln.
 - v1.1.3
-  - Sprachansage der Wertungen (optional).
+  - Neue Einstellung für Sprachansage von Wertungen.
 
 ## Wie geht's weiter mit der App?
 
