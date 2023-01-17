@@ -48,6 +48,10 @@ Für [Häufig gestellte Fragen hier klicken](https://github.com/dsasp/Easy3DScor
   - Neue Einstellung um bei abgeschlossener Wertung eines Ziel automatisch zum nächsten Ziel zu wechseln.
 - v1.1.3
   - Neue Einstellung für Sprachansage von Wertungen.
+- v1.1.4
+  - Auswertung der Rundenergebnisse wurde um die maximal mögliche Punktzahl und den davon erreichten Prozentsatz ergänzt.
+  - Problem mit fehlenden Daten in exportierten oder geteilten Rundenergebnissen behoben.
+  - Kleinere Anpassungen um die Benutzbarkeit zu verbessern und Ergänzung der eingebaute Hilfe.
 
 ## Wie geht's weiter mit der App?
 
