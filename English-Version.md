@@ -5,11 +5,12 @@ A simple app to track archery scores. Use your iPhone as scoresheet for a 3D arc
 App includes built-in 3D archery scoring systems ( IFAA, IBO, ASA ) and scoring systems for WA/FITA target faces.
 Built-in scoring systems can be modified to fit your needs. New scoring systems can be added as needed.
 
-Events can be saved to event history for later review/analysis. Event summary can be exported to a PDF file on your device.
+Events can be saved to event history for later review/analysis. Event summary can be exported to a PDF file on your device, or be shared with friends.
 
-Note: app was built with focus on 3D archery but you can use it to track scores for almost any kinds of targets. Just built the scoring system you need for your targets in the app.
+App was built with focus on 3D archery but you can use it to track scores for almost any kind of targets. Just built the scoring system you need for your targets in the app.
 
-App is available for iOS devices with iOS 15.5 or higher. The app is optimized for use on iPhones (landscape mode is not supported, app does not use larger screen sizes on iPad/Mac).
+App is available for iOS devices with iOS 15.5 or higher. The app is optimized for use on iPhones (landscape mode is not supported, app does not use larger screen sizes on iPad).
+
 No internet connection is needed. FAQs are built-into the app.
 
 ## Link to App Store
@@ -44,6 +45,11 @@ Click here for [Frequently Asked Questions](https://github.com/dsasp/Easy3DScore
   - New setting to enable automatic move to next target when scoring is completed.
 - v1.1.3
   - New setting to enable voice announcement of scores.
+- v1.1.4
+  - Event statistics now showing max achievable score and percentage achieved by archer. 
+  - Issue in exported/shared event reports (some data was missing) fixed. 
+  - Minor updates to improve usability and updates to built-in help.
+
 
 ## Outlook
 
