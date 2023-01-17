@@ -5,8 +5,7 @@ beim Schiessen auf Scheiben.
 
 Die App enthält einige vordefinierter Wertungsarten für 3D Bogenschützen (IFAA,DFBV,IBO,ASA) sowie Wertungsarten für das Schiessen auf Scheiben (WA,FITA).
 
-Enthaltene Wertungsarten können angepasst werden. Neue Wertungsarten können bei Bedarf hinzugefügt werden. Damit kann die App
-für die Dokumentation von Ergebnissen mit nahezu beliebigen Wertungsarten eingesetzt werden.
+Enthaltene Wertungsarten können angepasst werden. Neue Wertungsarten (z.b. für DFBV Spot- oder Vollscheiben) können bei Bedarf ganz einfach hinzugefügt werden. Damit kann die App für die Dokumentation von Ergebnissen mit nahezu beliebigen Wertungsarten eingesetzt werden.
 
 Ergebnisse einer Runde können dauerhaft gespeichert werden. Eine Zusammenfassung der Ergebnisse einer Runde kann als PDF Datei exportiert werden.
 
