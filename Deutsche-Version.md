@@ -7,7 +7,7 @@ Die App enthält einige vordefinierter Wertungsarten für 3D Bogenschützen (IFA
 
 Enthaltene Wertungsarten können angepasst werden. Neue Wertungsarten (z.b. für DFBV Spot- oder Vollscheiben) können bei Bedarf ganz einfach hinzugefügt werden. Damit kann die App für die Dokumentation von Ergebnissen mit nahezu beliebigen Wertungsarten eingesetzt werden.
 
-Ergebnisse einer Runde können dauerhaft gespeichert werden. Eine Zusammenfassung der Ergebnisse einer Runde kann als PDF Datei exportiert werden.
+Ergebnisse einer Runde können dauerhaft gespeichert werden. Eine Zusammenfassung der Ergebnisse einer Runde kann als PDF Datei exportiert und/oder mit Freunden geteilt werden.
 
 Anmerkung: die App wurde mit Schwerpunkt 3D Bogenschiessen entwickelt, kann aber auch für schiessen auf Scheiben verwendet werden. Lege dir
 einfach in der App die passende Wertungsart für deine Ziele an.
