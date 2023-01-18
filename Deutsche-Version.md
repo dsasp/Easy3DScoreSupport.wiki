@@ -12,7 +12,7 @@ Ergebnisse einer Runde können dauerhaft gespeichert werden. Eine Zusammenfassun
 Anmerkung: die App wurde mit Schwerpunkt 3D Bogenschiessen entwickelt, kann aber auch für schiessen auf Scheiben verwendet werden. Lege dir
 einfach in der App die passende Wertungsart für deine Ziele an.
 
-Die App läuft auf iOS Geräten ab iOS 15.5, ist aber für iPhones optimiert. Querformat ist nicht unterstützt und der Bildschirm auf iPads/Macs wird nicht voll ausgenützt.
+Die App läuft auf iOS Geräten ab iOS 15.5, ist aber für iPhones optimiert. Querformat ist nicht unterstützt und der Bildschirm auf iPads wird nicht voll ausgenützt.
 
 Es wird keine Internetverbindung benötigt. Hilfe ist in die App integriert.
 
