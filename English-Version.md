@@ -5,7 +5,7 @@ A simple archery scoring app. Use your iPhone as scoresheet for 3D archery event
 App includes built-in 3D archery scoring systems ( IFAA, IBO, ASA ) and scoring systems for WA and FITA target faces.
 Built-in scoring systems can be modified to fit your needs. New scoring systems can be easily added (e.g. NFAA 5-spot scoring).
 
-Events can be saved to event history for later review/analysis. Event summary can be exported to a PDF file on your device, or be shared with friends.
+Events can be saved to event history for later review/analysis. Stats are provided for events. Event summary can be exported as PDF file on your device, or be shared with friends.
 
 App was built with focus on 3D archery but you can use it to track scores for almost any kind of targets. Just create your own scoring in the app.
 
