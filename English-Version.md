@@ -1,13 +1,13 @@
 # What is Easy3DScore app?
 
-A simple app to track archery scores. Use your iPhone as scoresheet for a 3D archery event or to track scores when shooting other target faces.
+A simple archery scoring app. Use your iPhone as scoresheet for 3D archery eventv or to track scores when shooting other target faces.
 
-App includes built-in 3D archery scoring systems ( IFAA, IBO, ASA ) and scoring systems for WA/FITA target faces.
+App includes built-in 3D archery scoring systems ( IFAA, IBO, ASA ) and scoring systems for WA and FITA target faces.
 Built-in scoring systems can be modified to fit your needs. New scoring systems can be easily added (e.g. NFAA 5-spot scoring).
 
 Events can be saved to event history for later review/analysis. Event summary can be exported to a PDF file on your device, or be shared with friends.
 
-App was built with focus on 3D archery but you can use it to track scores for almost any kind of targets. Just built the scoring system you need for your targets in the app.
+App was built with focus on 3D archery but you can use it to track scores for almost any kind of targets. Just create your own scoring in the app.
 
 App is available for iOS devices with iOS 15.5 or higher. The app is optimized for use on iPhones (landscape mode is not supported, app does not use larger screen sizes on iPad).
 
