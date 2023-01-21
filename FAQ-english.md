@@ -115,7 +115,7 @@ The list includes some famous 3D scoring systems.
 </p>
 <p>
 <b>
-You can modify existing scorings systems to fit your needs or add new scoring systems.
+You can modify existing scorings systems or add new scoring systems.
 </b>
 </p>
 <p>
@@ -291,9 +291,6 @@ Check position of the switch and adjust audio volume settings. If switch positio
 The app supports modifying all built-in scorings systems. You can 
 modify scoring system name and description, arrow scores by scoring area, and adapt scoring area names.
 </p> 
-<p>
-App includes some scoring systems with prefix 'Template...' these are intended to be modified. Try modifying these before adapting one of the standard scorings systems. 
-</p>
 
 <ul>
 <li>go to the start screen, and tap on 'Scoring', scoring systems are shown</li>
@@ -301,6 +298,13 @@ App includes some scoring systems with prefix 'Template...' these are intended t
 <li>make your updates</li>
 <li>tap 'Done' to save your updates</li>
 </ul>
+
+<p>
+<b>Hint:</b> In case a new version of the app includes new/updated scoring systems (see version info in App Store), you will
+not be able to use them if you updated/delete existing or created new scoring systems. The app maintains your changes and you can continue to
+use them. However, if you want to use latest scoring systems shipped, you have to reset to built-in scoring systems (see below).
+Your changes will be lost.
+</p>
 
 <h2>How do I create a new scoring system?</h2>
 <p>
@@ -323,6 +327,13 @@ App supports adding new scoring systems. These can be configured to your needs.
 <li>enter names of the scoring areas and respective scores</li>
 <li>tap on 'Done' in top right corner to save the new scoring system</li>
 </ul>
+
+<b>Hint:</b> In case a new version of the app includes new/updated scoring systems (see version info in App Store), you will
+not be able to use them if you updated/delete existing or created new scoring systems. The app maintains your changes and you can continue to
+use them. However, if you want to use latest scoring systems shipped, you have to reset to built-in scoring systems (see below).
+Your changes will be lost.
+</p>
+
 
 <h2>Can I delete unused scoring systems?</h2>
 <p>
