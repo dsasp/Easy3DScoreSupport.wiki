@@ -282,8 +282,7 @@ den Namen der Wertungsart, Pfeilwertungen für Trefferzonen oder die Namen der T
 </ul>
 
 <p>
-<b>Tipp:</b>Wenn eine neue Version der App mit angepassten/neuen Wertungsarten verfügbar ist (siehe Info zur Version im App Store) sind diese nicht sichtbar wenn du bereits Anpassungen vorgenommen, oder selbst neue Wertungsarten angelegt hast.
-Du musst zuerst die Wertungsarten zurücksetzen (s.u.). Deine Änderungen gehen dabei verloren.
+<b>Tipp:</b> Wenn eine neue Version der App mit angepassten/neuen Wertungsarten verfügbar ist (siehe Info zur Version im App Store) sind diese für dich nicht sichtbar wenn du bereits Wertungsarten angepasst, gelöscht, oder neue Wertungsarten angelegt hast. Die App verwendet weiter die von dir veränderten Wertungsarten. Falls du die neu enthaltenen Wertungsarten verwenden möchtest muss du die Wertungsarten zurücksetzen (s.u.). Deine Änderungen gehen dabei verloren.
 </p>
 
 <h2>Wie lege ich eine neue Wertungsart an?</h2>
@@ -308,8 +307,7 @@ Die App erlaubt es neue Wertungsarten hinzuzufügen. Dabei kannst du alle Parame
 <li>tippe auf 'Fertig' um die neue Wertungsart zu speichern</li>
 </ul>
 <p>
-<b>Tipp:</b>Wenn eine neue Version der App mit angepassten/neuen Wertungsarten verfügbar ist (siehe Info zur Version im App Store) sind diese nicht sichtbar wenn du bereits Anpassungen vorgenommen, oder selbst neue Wertungsarten angelegt hast.
-Du musst zuerst die Wertungsarten zurücksetzen (s.u.). Deine Änderungen gehen dabei verloren.
+<b>Tipp:</b> Wenn eine neue Version der App mit angepassten/neuen Wertungsarten verfügbar ist (siehe Info zur Version im App Store) sind diese für dich nicht sichtbar wenn du bereits Wertungsarten angepasst, gelöscht, oder neue Wertungsarten angelegt hast. Die App verwendet weiter die von dir veränderten Wertungsarten. Falls du die neu enthaltenen Wertungsarten verwenden möchtest muss du die Wertungsarten zurücksetzen (s.u.). Deine Änderungen gehen dabei verloren.
 </p>
 
 
