@@ -273,10 +273,6 @@ Die Standardeinstellung für diese Option ist 'nicht aktiviert'.
 Die App erlaubt es die vordefinierten Wertungsarten anzupassen. Du kannst
 den Namen der Wertungsart, Pfeilwertungen für Trefferzonen oder die Namen der Trefferzonen nach deinen Wünschen anpassen.
 </p>
-<p>
-Einige Wertungsarten heissen 'Muster...' . Diese 'Muster' sind für Anpassungen gedacht. Du 
-kannst aber alle Wertungsarten anpassen.
-</p> 
 
 <ul>
 <li>gehe zum Startbildschirm und tippe auf 'Wertung', die Liste der Wertungsarten erscheint</li>
@@ -284,6 +280,11 @@ kannst aber alle Wertungsarten anpassen.
 <li>mache deine Änderungen</li>
 <li>tippe auf 'Fertig' um deine Änderungen zu übernehmen</li>
 </ul>
+
+<p>
+<b>Tipp:</b>Wenn eine neue Version der App mit angepassten/neuen Wertungsarten verfügbar ist (siehe Info zur Version im App Store) sind diese nicht sichtbar wenn du bereits Anpassungen vorgenommen, oder selbst neue Wertungsarten angelegt hast.
+Du musst zuerst die Wertungsarten zurücksetzen (s.u.). Deine Änderungen gehen dabei verloren.
+</p>
 
 <h2>Wie lege ich eine neue Wertungsart an?</h2>
 <p>
@@ -306,6 +307,11 @@ Die App erlaubt es neue Wertungsarten hinzuzufügen. Dabei kannst du alle Parame
 <li>gib die Namen der Trefferzonen und deren Wertung für alle Pfeile ein. Namen der Wertungszonen müssen nur für den ersten Pfeil eingegeben werden. Die Punktzahl muss für alle Pfeile festgelegt werden.</li>
 <li>tippe auf 'Fertig' um die neue Wertungsart zu speichern</li>
 </ul>
+<p>
+<b>Tipp:</b>Wenn eine neue Version der App mit angepassten/neuen Wertungsarten verfügbar ist (siehe Info zur Version im App Store) sind diese nicht sichtbar wenn du bereits Anpassungen vorgenommen, oder selbst neue Wertungsarten angelegt hast.
+Du musst zuerst die Wertungsarten zurücksetzen (s.u.). Deine Änderungen gehen dabei verloren.
+</p>
+
 
 <h2>Kann ich Wertungsarten löschen?</h2>
 <p>
