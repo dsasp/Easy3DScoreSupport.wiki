@@ -1,11 +1,11 @@
 # Was ist die Easy3DScore App?
 
 Eine einfache App für Bogenschützen. Verwende dein iPhone zur Dokumentation von Ergebnissen auf einem 3D Parcours oder
-beim Schiessen auf Scheiben.
+beim Schiessen auf Scheiben im Freien oder in Hallen.
 
-Die App enthält einige vordefinierter Wertungsarten für 3D Bogenschützen (IFAA,DFBV,IBO,ASA) sowie Wertungsarten für das Schiessen auf Scheiben (WA,FITA).
+Die App enthält einige vordefinierter Wertungsarten für 3D Bogenschützen (IFAA,DFBV,IBO,ASA) sowie Wertungsarten für das Schiessen auf Scheiben (WA,FITA,DFBV).
 
-Enthaltene Wertungsarten können angepasst werden. Neue Wertungsarten (z.b. für DFBV Spot- oder Vollscheiben) können bei Bedarf ganz einfach hinzugefügt werden. Damit kann die App für die Dokumentation von Ergebnissen mit nahezu beliebigen Wertungsarten eingesetzt werden.
+Enthaltene Wertungsarten können angepasst werden. Neue Wertungsarten können bei Bedarf ganz einfach hinzugefügt werden. Damit kann die App für die Dokumentation von Ergebnissen mit nahezu beliebigen Wertungsarten eingesetzt werden.
 
 Ergebnisse einer Runde können dauerhaft gespeichert werden. Eine Zusammenfassung der Ergebnisse einer Runde kann als PDF Datei exportiert und/oder mit Freunden geteilt werden.
 
@@ -51,6 +51,9 @@ Für [Häufig gestellte Fragen hier klicken](https://github.com/dsasp/Easy3DScor
   - Auswertung der Rundenergebnisse wurde um die maximal mögliche Punktzahl und den davon erreichten Prozentsatz ergänzt.
   - Problem mit fehlenden Daten in exportierten oder geteilten Rundenergebnissen behoben.
   - Kleinere Anpassungen um die Benutzbarkeit zu verbessern und Ergänzung der eingebaute Hilfe.
+- v1.1.5
+  - Neue Wertungsarten für DBFV Voll/Spot Scheibenauflagen hinzugefügt.
+  - Verbesserte Darstellung der Trefferauswahl bei Wertungsarten mit vielen Zone/vielen Pfeilen (weniger scrollen).
 
 ## Wie geht's weiter mit der App?
 
