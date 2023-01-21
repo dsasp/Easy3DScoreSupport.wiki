@@ -52,7 +52,7 @@ Für [Häufig gestellte Fragen hier klicken](https://github.com/dsasp/Easy3DScor
   - Problem mit fehlenden Daten in exportierten oder geteilten Rundenergebnissen behoben.
   - Kleinere Anpassungen um die Benutzbarkeit zu verbessern und Ergänzung der eingebaute Hilfe.
 - v1.1.5
-  - Neue Wertungsarten für DBFV Voll/Spot Scheibenauflagen hinzugefügt.
+  - Neue Wertungsarten für DBFV Voll/Spot Scheibenauflagen hinzugefügt. Muster-Wertungsarten wurden entfernt.
   - Verbesserte Darstellung der Trefferauswahl bei Wertungsarten mit vielen Zone/vielen Pfeilen (weniger scrollen).
 
 ## Wie geht's weiter mit der App?
