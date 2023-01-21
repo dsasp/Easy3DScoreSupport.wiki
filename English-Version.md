@@ -49,6 +49,9 @@ Click here for [Frequently Asked Questions](https://github.com/dsasp/Easy3DScore
   - Event statistics now showing max achievable score and percentage achieved by archer. 
   - Issue in exported/shared event reports (some data was missing) fixed. 
   - Minor updates to improve usability and updates to built-in help.
+- v1.1.5
+  - NFAA 5-spot and single-spot scoring systems added. Template scoring systems removed. 
+  - Improved score selection if many scoring zones / many arrows per end. Less scrolling required.
 
 
 ## Outlook
