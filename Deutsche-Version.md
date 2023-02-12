@@ -54,6 +54,12 @@ Für [Häufig gestellte Fragen hier klicken](https://github.com/dsasp/Easy3DScor
 - v1.1.5
   - Neue Wertungsarten für DBFV Voll/Spot Scheibenauflagen hinzugefügt. Muster-Wertungsarten wurden entfernt.
   - Verbesserte Darstellung der Trefferauswahl bei Wertungsarten mit vielen Zone/vielen Pfeilen (weniger scrollen).
+- v1.2.0
+  - Fehlerbehebungen
+  - Parcoursreihenfolge kann angepasst werden
+  - Interne Optimierung
+- v1.2.1
+  - Fehlerbehebungen
 
 ## Wie geht's weiter mit der App?
 
