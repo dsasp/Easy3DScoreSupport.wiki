@@ -52,6 +52,11 @@ Click here for [Frequently Asked Questions](https://github.com/dsasp/Easy3DScore
 - v1.1.5
   - NFAA 5-spot and single-spot scoring systems added. Template scoring systems removed. 
   - Improved score selection if many scoring zones / many arrows per end. Less scrolling required.
+- v1.2.0
+  - Bug fixes
+  - Support reordering of courses
+- v1.2.1
+  - Bug fixes
 
 
 ## Outlook
