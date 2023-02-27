@@ -60,6 +60,8 @@ Für [Häufig gestellte Fragen hier klicken](https://github.com/dsasp/Easy3DScor
   - Interne Optimierung
 - v1.2.1
   - Fehlerbehebungen
+- v1.3.0
+  - Eingabe/Anzeige von Zielinformation für Parcours. 
 
 ## Wie geht's weiter mit der App?
 
