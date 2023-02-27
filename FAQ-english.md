@@ -97,6 +97,33 @@ Adding course is optional. No course is need to start an event.
 </p>
 
 
+<h2>How can I add target information to a 3D course?</h2>
+<p>
+There are multiple ways to add target information (i.e. target description/name and target distance) to a course. My recommendation is to add target info while running an event. Ensure to select the course for the event and start the event. The scoring screen for the first target is shown. Tap on 'Target 1', this will open a screen to add/edit target information. Press 'Done' when ready. Cancel to discard changes.
+The target name is show below 'Target #'. Repeat above steps for other targets.
+</p>
+<br>
+You must select a course before starting an event to allow adding/editing of target information. 
+</br>
+
+<p>
+You can also add/edit target information when creating a new course or when editing a previously created course with or w/o target information.
+</p>
+
+<ul>
+<li>go to the start screen</li>
+<li>tap on 'Course', the list of couses is shown</li>
+<li>the list is empty when using the app for the first time
+<li>tap on 'New' to add a new course, tap on a row to edit a course</li> 
+<li>tap 'Done' to save your input, 'Cancel' to discard changes</li>
+</ul>
+<p>
+You must enter course name, other fields are optional.
+<b>
+Adding course is optional. No course is need to start an event.
+</b>
+</p>
+
 
 <h2>Which scorings systems are available?</h2> 
 <p>
