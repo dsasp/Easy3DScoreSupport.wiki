@@ -130,7 +130,7 @@ Eine Möglichkeit ist die Zielinformation während einer Runde zu bearbeiten. St
 Der Name des Ziels erscheint jetzt unter 'Ziel 1'. Wiederhole den Vorgang für die anderen Ziele.
 <br><br>
 <b>
-Hinweis: Es musst ein Parcours für die Runde ausgewählt sein um Zielinformation einzugeben. Tippen auf 'Ziel #' funktioniert nicht wenn kein Parcours gewählt wurde. Der Text 'Ziel #' ist dann schwarz. Der Text ist blau falls Änderungen möglich sind.
+Hinweis: Es muss ein Parcours für die Runde ausgewählt sein um Zielinformation einzugeben. Tippen auf 'Ziel #' funktioniert nicht wenn kein Parcours gewählt wurde. Der Text 'Ziel #' ist dann schwarz. Der Text ist blau falls Änderungen möglich sind.
 </b>
 </p>
 
