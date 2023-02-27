@@ -110,7 +110,7 @@ One option is to add target information during an event. Ensure to select the co
 The target name is now show below 'Target #'. Repeat above steps for other targets.
 <br><br>
 <b>
-Note: You must add a course before starting an event to allow adding/editing of target information. Tap on 'Target #' has no effect if no course was selected. 'Target #' is blue if edit is possible, black otherwise. 
+Note: You must select a course when starting an event to allow adding/editing of target information. Tap on 'Target #' has no effect if no course was selected. 'Target #' is blue if edit is possible, black otherwise. 
 </b>
 </p>
 
