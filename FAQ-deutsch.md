@@ -125,7 +125,7 @@ Der Parcoursname muß eingetragen werden. Die anderen Felder sind optional.
 <p>
 Es gibt mehrere Möglichkeiten Zielinformation, d.h. Namen und Entfernung des Ziels, zu einem Parcours hinzuzufügen bzw. zu bearbeiten.
 <br><br>
-Eine Möglichkeit ist die Zielinformation während einer Runde zu bearbeiten. Stelle sicher dass der Parcours für die Runde gewählt wurde, dann starte die Runde. Der Bildschirm für die Treffereingabe für das erste Ziel erscheint. Tippe auf 'Ziel 1', der Bildschirm für die Eingabe der Information für Ziel 1 öffnet sich. Mache deine Eingaben. Tippe auf 'Fertig' um die Eingaben zu speicher. 'Abbrechen' verwirft deine Änderungen.
+Eine Möglichkeit ist die Zielinformation während einer Runde zu bearbeiten. Stelle sicher dass der Parcours für die Runde gewählt wurde, dann starte die Runde. Der Bildschirm für die Treffereingabe des ersten Ziels erscheint. Tippe auf 'Ziel 1', der Bildschirm für die Eingabe der Information für Ziel 1 öffnet sich. Mache deine Eingaben. Tippe auf 'Fertig' um die Eingaben zu speicher. 'Abbrechen' verwirft deine Änderungen.
 <br>
 Der Name des Ziels erscheint jetzt unter 'Ziel 1'. Wiederhole den Vorgang für die anderen Ziele.
 <br><br>
