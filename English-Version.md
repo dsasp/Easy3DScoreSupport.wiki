@@ -58,7 +58,8 @@ Click here for [Frequently Asked Questions](https://github.com/dsasp/Easy3DScore
   - Internal optimizations
 - v1.2.1
   - Bug fixes
-
+- v1.3.0
+  - Support for target information.
 
 ## Outlook
 
