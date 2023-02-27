@@ -106,6 +106,9 @@ Siehe Fragen/Antworten unten für weitergehende Information zu 'Neu' / 'Bearbeit
 
 <h2>Wie lege ich einen Parcours an?</h2>
 <p>
+Wenn du einen Parcours für eine Runde auswählst wird der Parcoursname ggfs. zusammen mit anderen Rundendaten gespeichert. Ein Parcours kann auch Zielinformation enthalten (z.B Name des Ziels) welche auf dem Bildschirm für die Treffereingabe des Ziel angezeigt wird.
+</p>
+<p>
 Parcours können entweder vom Startbildschirm oder in der Auswahlliste
 beim Start einer neuen Runde angelegt werden. 
 
