@@ -8,7 +8,6 @@ Information about the app and the most current FAQs are available in the
 
 <h2>How to start a 3D event?</h2>
 
-
 <ul>
 <li>go to the start screen</li>
 <li>tap on 'New Event', the screen for event configuration is shown</li>
@@ -102,9 +101,11 @@ Adding course is optional. No course is need to start an event.
 
 <h2>How can I add target information to a 3D course?</h2>
 <p>
-There are multiple ways to add/edit target information (i.e. target name and target distance) to a course. My recommendation is to add target info while running an event. Ensure to select the course to be updated for the event and start the event. The scoring screen for the first target is shown. Tap on 'Target 1', this will open a screen to add/edit target information. Press 'Done' to save, 'Cancel' to discard changes.
+There are multiple ways to add/edit target information (i.e. target name and target distance) to a course. 
+<br><br>
+My recommendation is to add target info while running an event. Ensure to select the course to be updated for the event and start the event. The scoring screen for the first target is shown. Tap on 'Target 1', this will open a screen to add/edit target information. Press 'Done' to save, 'Cancel' to discard changes.
 The target name is now show below 'Target #'. Repeat above steps for other targets.
-<br>
+<br><br>
 <b>
 Note: You must add a course before starting an event to allow adding/editing of target information. Tap on 'Target #' has no effect if no course was selected.
 </b>
