@@ -74,13 +74,22 @@ The first archer in the list of archers is automatically pre-selected for new ev
 Hint: The default scoring system for new event can be changed as well (see below).
 </p>
 
-
-<h2>How do I add/edit a 3D course?</h2>
+<h2>Why using a 3D course?</h2>
 <p>
-Adding a course to an event is useful as the course name will be stored as part of the event data in event history. A course may also contain target information (e.g. target name) which is shown on the target scoring screen if available. 
+You do not need a 3D course. You can start an event w/o a course.
 </p>
 <p>
-You can add new course either from the start screen or from the course selection list
+A course contains additional information which is included in your event if you select the course for the event. Some information is shown during the event, other - like course name - is stored as part of event result in event history. 
+<br>
+A course can (optionally) include target information. You can capture a description and distance for every target. Target description is shown on the scoring screen for a target, distance is only a tap away.
+<br>
+See below for instructions how to capture target information.
+</p>
+
+
+<h2>How do I create/edit a 3D course?</h2>
+<p>
+You can create a new course either from the start screen or from the course selection list
 when starting a new event. Edit is possible from start screen only.
 </p>
 
@@ -88,7 +97,7 @@ when starting a new event. Edit is possible from start screen only.
 <li>go to the start screen</li>
 <li>tap on 'Course', the list of courses is shown</li>
 <li>the list is empty when using the app for the first time</li>
-<li>tap on 'New' to add a course, tap on a row to edit existing course. Enter data.</li> 
+<li>tap on 'New' to create a new course, tap on a row to edit existing course. Enter data.</li> 
 <li>tap 'Done' to save your input, 'Cancel' to discard changes</li>
 </ul>
 <p>
@@ -99,7 +108,7 @@ Adding course is optional. No course is need to start an event.
 </p>
 
 
-<h2>How can I add target information to a 3D course?</h2>
+<h2>How to add target information to a 3D course?</h2>
 <p>
 Target information consists of target name/description and target distance. Name/description (e.g. Buffalo) is shown below 'Target #' on the target scoring screen. Distance is shown when tapping on 'Target #'.
 </p>
