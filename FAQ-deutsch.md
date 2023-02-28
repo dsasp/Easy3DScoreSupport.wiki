@@ -104,14 +104,25 @@ Tippe auf 'Bearbeiten' um
 Siehe Fragen/Antworten unten für weitergehende Information zu 'Neu' / 'Bearbeiten'.
 </p>
 
-<h2>Wie lege ich einen Parcours an?</h2>
+
+
+
+<h2>Wozu brauche ich einen Parcours?</h2>
 <p>
-Wenn du einen Parcours für eine Runde auswählst wird der Parcoursname ggfs. zusammen mit anderen Rundendaten gespeichert. Ein Parcours kann auch Zielinformation enthalten (z.B Name des Ziels) welche auf dem Bildschirm für die Treffereingabe des Ziel angezeigt wird.
+Du brauchst keinen Parcours um eine Runde zu starten. Das geht auch ohne. 
 </p>
+<p>
+Ein Parcours enthält aber zusätzliche Information die in deine Runde übernommen und teilweise während der Runde angezeigt wird. Der Name des Parcours wird zusammen mit den Ergebnissen gespeichert wenn du die Runde sicherst. Damit kannst du später nachvollziehen wo die Runde war.
+<br>
+Ein Parcours kann auch - sofern definiert - Information zu Zielen enthalten. Für jedes Ziel kann eine Beschreibung und die Entfernung festgelegt werden. Die Beschreibung wird während der Runde bei der Wertung des Ziels angezeigt. Entfernung kann durch tippen angezeigt werden.
+<br><br>
+Hilfe zum definieren von Zielinformation findest du weiter unten.
+</p>
+
+<h2>Wie lege ich einen Parcours an?</h2>
 <p>
 Parcours können entweder vom Startbildschirm oder in der Auswahlliste
 beim Start einer neuen Runde angelegt werden. 
-
 </p>
 <ul>
 <li>gehe zum Startbildschirm und tippe auf 'Parcours', die Liste der Parcours erscheint</li>
