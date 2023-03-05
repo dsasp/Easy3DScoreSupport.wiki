@@ -116,7 +116,9 @@ Target information consists of target description and target distance. Descripti
 There are multiple ways to add/edit target information. 
 <br><br>
 One option is to add/edit target information during an event. Ensure to select the course for the event and start the event. The scoring screen for the first target is shown. Tap on 'Target 1', this will open a screen to view/edit target information. Press 'Done' to save, 'Cancel' to discard changes.
-Target description is now show below 'Target 1'. Repeat above steps for other targets.
+Target description is now show below 'Target 1'. 
+<br>
+Repeat above steps for other targets.
 <br><br>
 <b>
 Note: You must select a course for an event to allow adding/editing of target information. Tap on 'Target #' has no effect if no course was selected. 'Target #' is blue if edit is possible. 
