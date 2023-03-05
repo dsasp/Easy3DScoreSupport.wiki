@@ -114,7 +114,7 @@ Du brauchst keinen Parcours um eine Runde zu starten. Das geht auch ohne.
 <p>
 Ein Parcours enthält aber zusätzliche Information die in deine Runde übernommen und teilweise während der Runde angezeigt wird. Der Name des Parcours wird zusammen mit den Ergebnissen gespeichert wenn du die Runde sicherst. Damit kannst du später nachvollziehen wo die Runde war.
 <br>
-Ein Parcours kann auch - sofern definiert - Information zu Zielen enthalten. Für jedes Ziel kann eine Beschreibung und die Entfernung festgelegt werden. Die Beschreibung wird während der Runde bei der Wertung des Ziels angezeigt. Entfernung kann durch tippen angezeigt werden.
+Ein Parcours kann auch - sofern definiert - Information zu Zielen enthalten. Für jedes Ziel kann eine Beschreibung und die Entfernung festgelegt werden. Die Beschreibung wird während der Runde bei der Wertung des Ziels angezeigt. Entfernung kann durch tippen auf 'Ziel #' angezeigt/bearbeitet werden.
 <br><br>
 Hilfe zum definieren von Zielinformation findest du weiter unten.
 </p>
@@ -137,17 +137,19 @@ Der Parcoursname muß eingetragen werden. Die anderen Felder sind optional.
 
 <h2>Wie kann ich Zielinformation zu einem Parcours hinzufügen?</h2>
 <p>
-Zielinformation besteht aus einem Namen und der Entfernung des Ziels. Der Name (z.B Hirsch) erscheint auf dem Bildschirm für die Treffereingabe unterhalb der Zielnummer. Die Entfernung wird durch öffnen der Zielinformation sichtbar (tippe auf 'Ziel #').
+Zielinformation besteht aus einer Beschreibung und der Entfernung des Ziels. Die Beschreibung (z.B Hirsch) erscheint auf dem Bildschirm für die Treffereingabe unterhalb der Zielnummer. Die Entfernung wird durch tippen auf 'Ziel #' sichtbar.
 </p>
 <p>
 Es gibt mehrere Möglichkeiten Zielinformation zu einem Parcours hinzuzufügen bzw. zu bearbeiten.
 <br><br>
-Eine Möglichkeit ist die Zielinformation während einer Runde zu bearbeiten. Stelle sicher dass der Parcours für die Runde gewählt wurde, dann starte die Runde. Der Bildschirm für die Treffereingabe des ersten Ziels erscheint. Tippe auf 'Ziel 1', der Bildschirm für die Eingabe der Information für Ziel 1 öffnet sich. Mache deine Eingaben. Tippe auf 'Fertig' um die Eingaben zu speicher. 'Abbrechen' verwirft deine Änderungen.
+Eine Möglichkeit ist die Zielinformation während einer Runde zu bearbeiten. Stelle sicher dass der Parcours für die Runde gewählt wurde, dann starte die Runde. Der Bildschirm für die Treffereingabe des ersten Ziels erscheint. Tippe auf 'Ziel 1', der Bildschirm für die Eingabe der Information für Ziel 1 öffnet sich. Mache deine Eingaben. Tippe auf 'Fertig' um die Eingaben zu speichern. 'Abbrechen' verwirft deine Änderungen.
 <br>
-Der Name des Ziels erscheint jetzt unter 'Ziel 1'. Wiederhole den Vorgang für die anderen Ziele.
+Die Beschreibung des Ziels erscheint jetzt unter 'Ziel 1'. 
+<br>
+Wiederhole den Vorgang für die anderen Ziele.
 <br><br>
 <b>
-Hinweis: Es muss ein Parcours für die Runde ausgewählt sein um Zielinformation einzugeben. Tippen auf 'Ziel #' funktioniert nicht wenn kein Parcours gewählt wurde. Der Text 'Ziel #' ist dann schwarz. Der Text ist blau falls Änderungen möglich sind.
+Hinweis: Es muss ein Parcours für die Runde ausgewählt sein um Zielinformation einzugeben. Tippen auf 'Ziel #' funktioniert nicht wenn kein Parcours gewählt wurde. Der Text 'Ziel #' ist blau falls Änderungen möglich sind.
 </b>
 </p>
 
@@ -158,7 +160,7 @@ Du kannst Zielinformation auch hinzufügen/ändern wenn du einen neuen Parcours 
 <ul>
 <li>gehe zum Startbildschirm und tippe auf 'Parcours', die Liste der Parcours erscheint</li>
 <li>beim ersten Aufruf ist die Liste leer</li>
-<li>tippe auf 'Neu' um einen Parcours hinzuzufügen, tippe auf die Zeile um einen bereits angelegten Parcours zu bearbeiten.</li> 
+<li>tippe auf 'Neu' um einen Parcours hinzuzufügen, oder tippe auf die Zeile um einen bereits angelegten Parcours zu bearbeiten.</li> 
 <li>mache deine Eingaben. Tippe auf zum Speichern auf 'Fertig', 'Abbrechen' verwirft deine Änderungen.</li>
 </ul>
 <p>
@@ -186,15 +188,15 @@ Falls eine Schütze ein Ziel nicht schiesst musst du das Ziel als Fehlschuss wer
 
 <h2>Wie komme ich zum nächsten/vorherigen Ziel?</h2>
 <p>
-Du kannst jederzeit zwischen Zielen mit vollständiger Wertung, d.h. Treffer für alle Schützen sind eingegeben, wechseln.
-Damit kannst du Ergebnisse von vorherigen Zielen kontrollieren bzw. korrigieren.
+Du kannst jederzeit zwischen Zielen wechseln.
+Damit kannst du Ergebnisse von vorherigen Zielen kontrollieren bzw. korrigieren, oder Ziele überspringen.
 </p>
-Wechsel zum nächstes Ziel
+Wechsel zum nächsten Ziel
 <ul>
 <li>tippe auf den Text 'Ziel # >' in der rechten oberen Ecke</li>
 <li>tippe auf den blauen Pfeil mit der Nummer des nächsten Ziels</li>
 </ul>
-Wechsel zum vorheriges Ziel
+Wechsel zum vorherigen Ziel
 <ul>
 <li>tippe auf den Text '< Ziel #' in der linken oberen Ecke</li>
 <li>tippe auf den blauen Pfeil mit der Nummer des vorherigen Ziels</li>
