@@ -202,7 +202,7 @@ In case an archers wants to skip a target, you need to score the target as 'miss
 
 <h2>How do I move to next/previous target?</h2>
 <p>
-You can move between targets at any time.
+You can move between targets at any time. Useful to review/update scores of previous target, or to skip targets.
 </p>
 Moving forward to next target
 <ul>
