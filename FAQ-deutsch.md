@@ -105,16 +105,14 @@ Siehe Fragen/Antworten unten für weitergehende Information zu 'Neu' / 'Bearbeit
 </p>
 
 
-
-
 <h2>Wozu brauche ich einen Parcours?</h2>
 <p>
 Du brauchst keinen Parcours um eine Runde zu starten. Das geht auch ohne. 
 </p>
 <p>
-Ein Parcours enthält aber zusätzliche Information die in deine Runde übernommen und teilweise während der Runde angezeigt wird. Der Name des Parcours wird zusammen mit den Ergebnissen gespeichert wenn du die Runde sicherst. Damit kannst du später nachvollziehen wo die Runde war.
+Ein Parcours enthält aber zusätzliche, nützliche Information die in deine Runde übernommen und teilweise während der Runde angezeigt wird. Der Name des Parcours wird zusammen mit den Ergebnissen gespeichert wenn du die Runde sicherst. Damit kannst du später nachvollziehen wo die Runde war.
 <br>
-Ein Parcours kann auch - sofern definiert - Information zu Zielen enthalten. Für jedes Ziel kann eine Beschreibung und die Entfernung festgelegt werden. Die Beschreibung wird während der Runde bei der Wertung des Ziels angezeigt. Entfernung kann durch tippen auf 'Ziel #' angezeigt/bearbeitet werden.
+Ein Parcours kann auch - sofern definiert - Information zu Zielen enthalten. Für jedes Ziel kann eine Beschreibung und die Entfernung festgelegt werden. Die Beschreibung wird während der Runde bei der Wertung des Ziels angezeigt. Entfernung kann durch tippen auf 'Ziel #' angezeigt werden.
 <br><br>
 Hilfe zum definieren von Zielinformation findest du weiter unten.
 </p>
