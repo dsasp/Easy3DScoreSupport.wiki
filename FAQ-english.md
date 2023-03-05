@@ -79,7 +79,7 @@ Hint: The default scoring system for new event can be changed as well (see below
 You do not need a 3D course. You can start an event w/o a course.
 </p>
 <p>
-A course contains additional information which is included in your event if you select the course for the event. Some information is shown during the event, other - like course name - is stored as part of event result in event history. 
+A course contains additional information which is included in your event if you select the course for the event. Some information is shown during the event, other - like course name - is also stored as part of event result in event history. 
 <br>
 A course can (optionally) include target information. You can capture a description and distance for every target. Target description is shown on the scoring screen for a target, distance is only a tap away.
 <br>
