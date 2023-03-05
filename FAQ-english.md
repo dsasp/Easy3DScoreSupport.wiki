@@ -19,7 +19,7 @@ Tap on a row to change an event configuration item.
 <li>change event name or accept the default</li>
 <li>add archer(s) to the event (*)</li>
 <li>select a scoring system or use the default (**)</li>
-<li>add a course or continue w/o course</li>
+<li>select a course or continue w/o course</li>
 <li>adjust Extended Settings or use the default settings</li>
 <li>tap on 'Start event'</li>
 </ul>
