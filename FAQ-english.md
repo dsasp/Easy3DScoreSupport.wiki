@@ -97,7 +97,7 @@ when starting a new event. Edit is possible from start screen only.
 <li>go to the start screen</li>
 <li>tap on 'Course', the list of courses is shown</li>
 <li>the list is empty when using the app for the first time</li>
-<li>tap on 'New' to create a new course, tap on a row to edit existing course. Enter data.</li> 
+<li>tap on 'New' to create a new course, or tap on a row to edit existing course. Enter data.</li> 
 <li>tap 'Done' to save your input, 'Cancel' to discard changes</li>
 </ul>
 <p>
@@ -110,16 +110,16 @@ Adding course is optional. No course is need to start an event.
 
 <h2>How to add target information to a 3D course?</h2>
 <p>
-Target information consists of target name/description and target distance. Name/description (e.g. Buffalo) is shown below 'Target #' on the target scoring screen. Distance is shown when tapping on 'Target #'.
+Target information consists of target description and target distance. Description (e.g. Buffalo) is shown below 'Target #' on the target scoring screen. Distance is shown when tapping on 'Target #'.
 </p>
 <p>
-There are multiple ways to add/edit target information (i.e. target name and target distance) to a course. 
+There are multiple ways to add/edit target information. 
 <br><br>
-One option is to add target information during an event. Ensure to select the course for the event and start the event. The scoring screen for the first target is shown. Tap on 'Target 1', this will open a screen to view/add/edit target information. Press 'Done' to save, 'Cancel' to discard changes.
-The target name is now show below 'Target #'. Repeat above steps for other targets.
+One option is to add/edit target information during an event. Ensure to select the course for the event and start the event. The scoring screen for the first target is shown. Tap on 'Target 1', this will open a screen to view/edit target information. Press 'Done' to save, 'Cancel' to discard changes.
+Target description is now show below 'Target 1'. Repeat above steps for other targets.
 <br><br>
 <b>
-Note: You must select a course when starting an event to allow adding/editing of target information. Tap on 'Target #' has no effect if no course was selected. 'Target #' is blue if edit is possible, black otherwise. 
+Note: You must select a course for an event to allow adding/editing of target information. Tap on 'Target #' has no effect if no course was selected. 'Target #' is blue if edit is possible. 
 </b>
 </p>
 
@@ -132,7 +132,7 @@ You can also add/edit target information when creating a new course or when edit
 <li>go to the start screen</li>
 <li>tap on 'Course', the list of couses is shown</li>
 <li>the list is empty when using the app for the first time
-<li>tap on 'New' to add a new course, tap on a row to edit existing course</li> 
+<li>tap on 'New' to add a new course, or tap on a row to edit existing course. Enter data.</li> 
 <li>tap 'Done' to save your input, 'Cancel' to discard changes</li>
 </ul>
 <p>
