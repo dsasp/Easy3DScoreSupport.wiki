@@ -140,40 +140,41 @@ Der Parcoursname muß eingetragen werden. Die anderen Felder sind optional.
 <h2>Wie teile/importiere ich einen Parcours?</h2>
 <p>
 Du kannst von dir erstellte Parcours mit Freunden teilen, oder Parcours importieren die jemand geteilt hat.
-Capture course data and share it with friends. Your friends can import the course thereby saving the time to capture course data.
-Ask your friends to share their courses, import them and start using the course for your event.
 </p>
-<h3>Sharing a course
 <p>
-Sharing a course means you share a file with course data in a machine readable format. This can be done via messengers, email or by any other means available for sharing information on your iPhone. Don't worry, its easy.
+Erstelle einen Parcours mit Zielinformationen und teile ihn mit Freunden. Diese können den Parcours importieren und dann für ihre Runden verwenden. Das zeitaufwendige Erfassen der Parcours Daten entfällt. Bitte Freunde ihre Parcours mit dir zu teilen.
+</p>
+<h3>Teilen eines Parcours
+<p>
+Teilen eine Parcours bedeutet eine Datei mit Parcours Daten an andere Personen zu schicken, bzw. für diese zugänglich zu machen. Das kann über Messenger, E-Mail oder über andere Möglichkeiten Daten zwischen iPhones zu verschicken passieren.
 </p>
 <ul>
-<li>go to the start screen</li>
-<li>tap on 'Courses', the list of courses is shown</li>
-<li>tap on 'Share', a course selection list is shown</li>
-<li>select a course by tapping on a row</li> 
-<li>tap 'Share', the standard iOS sharing dialog is shown</li>
-<li>select a sharing option, iOS sharing dialog closes when done</li>
+<li>gehe zum Startbildschirm</li>
+<li>tippe auf 'Parcours', die Liste der Parcours erscheint</li>
+<li>tippe auf 'Teilen', eine Auswahlliste erscheint</li>
+<li>wähle einen Parcours durch tippen auf die Zeile</li> 
+<li>tippe auf 'Teilen', die iOS App zum Teilen von Daten öffnet sich</li>
+<li>teile die Parcours Daten, die Teilen App schliesst sich</li>
 </ul>
 <p>
-The file being shared is named <b>e3ds_coursename.json</b>.
+Die Datei die geteilt wird heisst <b>e3ds_parcoursname.json</b>.
 </p>
 
-<h3>Importing a course
+<h3>Importieren eines Parcours
 <p>
-Importing a course means you import a file with course data in a machine readable format. The file needs to be on your iPhone or on your iCloud drive. You may receive a course file via messenger, email or other means. Ensure to save the file on you iPhone or on your iCloud drive. Do not change '.json' file extension when saving. Remember location and name of saved file - you'll need it later on.
+Einen Parcours zu importieren bedeutet eine Datei mit Daten eines Parcours in die App zu importieren. Die Datei muß sich auf deinem iPhone oder auf deinem iCloud Drive befinden. Du kannst die Datei über einen Messenger, E-Mail oder andere Wege erhalten. Speichere die Datei auf deinem iPhone oder deinem iCloud Drive. Die Dateiendung '.json' muß erhalten bleiben. Merke dir wo du die Datei gespeichert hast und wie sie heisst. Du benötigst diese Information im nächsten Schritt.
 </p>
 <ul>
-<li>go to the start screen</li>
-<li>tap on 'Courses', the list of courses is shown</li>
-<li>tap on 'Import', the course import screen is shown</li>
-<li>tap on the Folder icon to select a file, the standard iOS files dialog is shown</li> 
-<li>navigate to the file holding course data and tap on the file</li>
-<li>course data read from the file is shown for review</li>
-<li>tap 'Import' to import course data</li>
+<li>gehe zum Startbildschirm</li>
+<li>tippe auf 'Parcours', die Liste der Parcours erscheint</li>
+<li>tippe auf 'Importieren', der Bildschirm für den Import erscheint</li>
+<li>tippe auf das Order Symbol um eine Datei zu wählen, die iOS App zur Auswahl einer Datei erscheint</li> 
+<li>navigiere zu der Datei mit den Daten des Parcours und tippe darauf</li>
+<li>Parcours Daten aus der Datei werden angezeigt, das verschafft dir einen Überblick was importiert wird</li>
+<li>tippe auf 'Importieren' um den Parcours zu importieren</li>
 </ul>
 <p>
-Course import <b>does not</b> replace existing courses with same name. A new course is created for every import. Imported courses are marked with (*) at the end of the course name. You can edit the name after import. 
+Der Import eines Parcours ersetzt niemals einen vorhandenen Parcours. Es wird immer ein neuer Parcours angelegt. Importierte Parcours bekommen (*) an den Namen angehängt. Das kannst du später ändern. 
 </p>
 
 
