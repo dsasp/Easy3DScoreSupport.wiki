@@ -118,7 +118,7 @@ You can share a course with others, or import courses shared by others.
 Capture course data and share it with friends. Your friends can import the course thereby saving the time to capture course data.
 Ask your friends to share their courses, import them and start using the course for your event.
 </p>
-<h3>Sharing a course
+<h3>Sharing a course</h3>
 <p>
 Sharing a course means you share a file with course data in a machine readable format. This can be done via messengers, email or by any other means available for sharing information on your iPhone. Don't worry, its easy.
 </p>
