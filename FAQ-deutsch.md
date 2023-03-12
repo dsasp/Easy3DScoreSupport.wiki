@@ -137,10 +137,9 @@ Der Parcoursname muß eingetragen werden. Die anderen Felder sind optional.
 <b>Ein Parcours ist nicht erforderlich um eine Runde zu beginnen.</b>
 </p>
 
-<h2>How to share/import a 3D course?</h2>
+<h2>Wie teile/importiere ich einen Parcours?</h2>
 <p>
-You can share a course with others, or import courses shared by others. 
-</p>
+Du kannst von dir erstellte Parcours mit Freunden teilen, oder Parcours importieren die jemand geteilt hat.
 Capture course data and share it with friends. Your friends can import the course thereby saving the time to capture course data.
 Ask your friends to share their courses, import them and start using the course for your event.
 </p>
