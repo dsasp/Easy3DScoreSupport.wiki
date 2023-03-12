@@ -134,7 +134,7 @@ Sharing a course means you share a file with course data in a machine readable f
 The file being shared is named <b>e3ds_coursename.json</b>.
 </p>
 
-<h3>Importing a course
+<h3>Importing a course</h3>
 <p>
 Importing a course means you import a file with course data in a machine readable format. The file needs to be on your iPhone or on your iCloud drive. You may receive a course file via messenger, email or other means. Ensure to save the file on you iPhone or on your iCloud drive. Do not change '.json' file extension when saving. Remember location and name of saved file - you'll need it later on.
 </p>
