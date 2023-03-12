@@ -61,7 +61,7 @@ Für [Häufig gestellte Fragen hier klicken](https://github.com/dsasp/Easy3DScor
 - v1.2.1
   - Fehlerbehebungen
 - v1.3.0
-  - Erfassung/Anzeige von Zielinformation für Parcours. Export/Import von Parcours Daten.
+  - Erfassung/Anzeige von Zielinformation für Parcours. Anschrift für Parcours. Teilen/Import von Parcours.
 
 ## Wie geht's weiter mit der App?
 
