@@ -137,6 +137,49 @@ Der Parcoursname muß eingetragen werden. Die anderen Felder sind optional.
 <b>Ein Parcours ist nicht erforderlich um eine Runde zu beginnen.</b>
 </p>
 
+<h2>How to share/import a 3D course?</h2>
+<p>
+You can share a course with others, or import courses shared by others. 
+</p>
+Capture course data and share it with friends. Your friends can import the course thereby saving the time to capture course data.
+Ask your friends to share their courses, import them and start using the course for your event.
+</p>
+<h3>Sharing a course
+<p>
+Sharing a course means you share a file with course data in a machine readable format. This can be done via messengers, email or by any other means available for sharing information on your iPhone. Don't worry, its easy.
+</p>
+<ul>
+<li>go to the start screen</li>
+<li>tap on 'Courses', the list of courses is shown</li>
+<li>tap on 'Share', a course selection list is shown</li>
+<li>select a course by tapping on a row</li> 
+<li>tap 'Share', the standard iOS sharing dialog is shown</li>
+<li>select a sharing option, iOS sharing dialog closes when done</li>
+</ul>
+<p>
+The file being shared is named <b>e3ds_coursename.json</b>.
+</p>
+
+<h3>Importing a course
+<p>
+Importing a course means you import a file with course data in a machine readable format. The file needs to be on your iPhone or on your iCloud drive. You may receive a course file via messenger, email or other means. Ensure to save the file on you iPhone or on your iCloud drive. Do not change '.json' file extension when saving. Remember location and name of saved file - you'll need it later on.
+</p>
+<ul>
+<li>go to the start screen</li>
+<li>tap on 'Courses', the list of courses is shown</li>
+<li>tap on 'Import', the course import screen is shown</li>
+<li>tap on the Folder icon to select a file, the standard iOS files dialog is shown</li> 
+<li>navigate to the file holding course data and tap on the file</li>
+<li>course data read from the file is shown for review</li>
+<li>tap 'Import' to import course data</li>
+</ul>
+<p>
+Course import <b>does not</b> replace existing courses with same name. A new course is created for every import. Imported courses are marked with (*) at the end of the course name. You can edit the name after import. 
+</p>
+
+
+
+
 <h2>Wie kann ich Zielinformation zu einem Parcours hinzufügen?</h2>
 <p>
 Zielinformation besteht aus einer Beschreibung und der Entfernung des Ziels. Die Beschreibung (z.B Hirsch) erscheint auf dem Bildschirm für die Treffereingabe unterhalb der Zielnummer. Die Entfernung wird durch tippen auf 'Ziel #' sichtbar.
