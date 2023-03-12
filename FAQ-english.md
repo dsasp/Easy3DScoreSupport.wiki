@@ -83,7 +83,11 @@ A course contains additional useful information which is included in your event 
 <br>
 A course can (optionally) include target information. You can capture description and distance for every target. Target description is shown on the scoring screen for a target, distance is only a tap away.
 <br>
-See below for instructions how to capture target information.
+See below for instructions how to capture target information. 
+</p>
+<p>
+You can share a course with others, or import courses shared by others. 
+Capture course data and target information, then share the course with friends. They can import the course and use it for their events.
 </p>
 
 
