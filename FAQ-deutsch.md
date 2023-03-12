@@ -146,7 +146,7 @@ Erstelle einen Parcours mit Zielinformationen und teile ihn mit Freunden. Diese 
 </p>
 <h3>Teilen eines Parcours</h3>
 <p>
-Teilen eine Parcours bedeutet eine Datei mit Parcours Daten an andere Personen zu schicken, bzw. für diese zugänglich zu machen. Das kann über Messenger, E-Mail oder über andere Möglichkeiten Daten zwischen iPhones zu verschicken passieren.
+Teilen eines Parcours bedeutet eine Datei mit Daten des Parcours an andere Personen zu schicken, bzw. für diese zugänglich zu machen. Das kann über Messenger, E-Mail oder über andere Möglichkeiten Daten zwischen iPhones zu verschicken passieren.
 </p>
 <ul>
 <li>gehe zum Startbildschirm</li>
@@ -157,7 +157,7 @@ Teilen eine Parcours bedeutet eine Datei mit Parcours Daten an andere Personen z
 <li>teile die Parcours Daten, die Teilen App schliesst sich</li>
 </ul>
 <p>
-Die Datei die geteilt wird heisst <b>e3ds_parcoursname.json</b>.
+Die Datei die geteilt wird heisst <b>e3ds_parcoursname.json</b>. 'parcoursname' entspricht dabei dem Namen des Parcours ohne Leer- oder Sonderzeichen.
 </p>
 
 <h3>Importieren eines Parcours</h3>
