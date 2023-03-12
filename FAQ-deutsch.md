@@ -144,7 +144,7 @@ Du kannst von dir erstellte Parcours mit Freunden teilen, oder Parcours importie
 <p>
 Erstelle einen Parcours mit Zielinformationen und teile ihn mit Freunden. Diese können den Parcours importieren und dann für ihre Runden verwenden. Das zeitaufwendige Erfassen der Parcours Daten entfällt. Bitte Freunde ihre Parcours mit dir zu teilen.
 </p>
-<h3>Teilen eines Parcours
+<h3>Teilen eines Parcours</h3>
 <p>
 Teilen eine Parcours bedeutet eine Datei mit Parcours Daten an andere Personen zu schicken, bzw. für diese zugänglich zu machen. Das kann über Messenger, E-Mail oder über andere Möglichkeiten Daten zwischen iPhones zu verschicken passieren.
 </p>
@@ -160,7 +160,7 @@ Teilen eine Parcours bedeutet eine Datei mit Parcours Daten an andere Personen z
 Die Datei die geteilt wird heisst <b>e3ds_parcoursname.json</b>.
 </p>
 
-<h3>Importieren eines Parcours
+<h3>Importieren eines Parcours</h3>
 <p>
 Einen Parcours zu importieren bedeutet eine Datei mit Daten eines Parcours in die App zu importieren. Die Datei muß sich auf deinem iPhone oder auf deinem iCloud Drive befinden. Du kannst die Datei über einen Messenger, E-Mail oder andere Wege erhalten. Speichere die Datei auf deinem iPhone oder deinem iCloud Drive. Die Dateiendung '.json' muß erhalten bleiben. Merke dir wo du die Datei gespeichert hast und wie sie heisst. Du benötigst diese Information im nächsten Schritt.
 </p>
