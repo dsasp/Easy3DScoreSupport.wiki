@@ -117,8 +117,8 @@ Ein Parcours kann auch - sofern definiert - Information zu Zielen enthalten. Fü
 Hilfe zum definieren von Zielinformation findest du weiter unten.
 </p>
 <p>
-Du kannst einen von dir erstellten Parcours mit Freunden teilen, oder einen Parcours importieren den jemand geteilt hat.
-Erstelle einen Parcours mit Zielinformationen und teile ihn mit Freunden. Diese können den Parcours importieren und dann für ihre Runden verwenden.
+Du kannst einen von dir erstellte Parcours mit Freunden teilen, oder einen Parcours importieren den jemand geteilt hat.
+Erstelle einen Parcours mit Zielinformationen und teile ihn mit Freunden. Diese können den Parcours importieren und dann für ihre Runden verwenden. 
 </p>
 
 <h2>Wie lege ich einen Parcours an?</h2>
