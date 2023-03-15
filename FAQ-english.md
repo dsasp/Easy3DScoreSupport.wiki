@@ -135,7 +135,7 @@ The file being shared is named <b>e3ds_coursename.json</b>, 'coursename' is clos
 </p>
 <p>
 Do you want to make your course available to a broader community? Checkout information at 
-<a href="https://github.com/dsasp/Easy3DScoreSupport/wiki/English-Version#parcours-verzeichnis">Easy3DScore Wiki</a> .
+<a href="https://github.com/dsasp/Easy3DScoreSupport/wiki/English-Version#course-directory">Easy3DScore Wiki</a> .
 </p>
 
 <h3>Importing a course</h3>
