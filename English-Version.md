@@ -26,7 +26,7 @@ The [course directory](https://github.com/dsasp/Easy3DScoreSupport/tree/main/cou
 
 [Link to course files](https://github.com/dsasp/Easy3DScoreSupport/tree/main/coursedata) The course directory has just started and contains an example only. 
 
-**Legal notice**: by sending a course to me you agree to make the course available for public download from the parcours directory.
+**Legal notice**: by sending a course to me you agree to make the course available for public download from the course directory. I am not liable for any damages caused by files downloaded from the course directory.
 
 
 
