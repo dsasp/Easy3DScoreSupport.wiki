@@ -7,7 +7,7 @@ Built-in scoring systems can be modified to fit your needs. New scoring systems 
 
 Events can be saved to event history for later review/analysis. Event summary can be exported as PDF file on your device, or be shared with other.
 
-You can create 3D courses in the app. Course data includes course name, address and target information (description, distance). Target info is displayed when scoring a target. Share course data with others using the app. App also supports importing courses shared by others. Check the [course directory](https://github.com/dsasp/Easy3DScoreSupport) for courses available for download.
+You can create 3D courses in the app. Course data includes course name, address and target information (description, distance). Target info is displayed when scoring a target. Share course data with others using the app. App also supports importing courses shared by others. Course data sent to me can be downloaded from the [course directory](https://github.com/dsasp/Easy3DScoreSupport) (see section Course directory below).
 
 App was built with focus on 3D archery but you can use it to track scores for almost any kind of targets. Just create your own scoring in the app.
 
