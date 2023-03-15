@@ -22,7 +22,7 @@ You can create 3D courses in the app, share them with others, and import course 
 
 The [course directory](https://github.com/dsasp/Easy3DScoreSupport/tree/main/coursedata) is intended to offer a means to share your course files with the archer community. In order to use files from the directory, you need to know how to download a file from the web and save it on your iPhone/iCloud drive. Course file work with Easy3DScore app only.
 
-**Course directory depends on your contribution**. Send your courses to the e-mail address shown on the app about screen. I will upload them to the directory. **Ensure to include ZIP code and country in the course**. It will ease finding courses later on.  
+**Course directory depends on your contribution**. Send your courses to the e-mail address shown on the app about screen. Use the Share function in the app to mail the course. I will upload course to the directory. **Ensure to include ZIP code and country in the course**. It will ease finding courses later on.  
 
 [Link to course files](https://github.com/dsasp/Easy3DScoreSupport/tree/main/coursedata) The course directory has just started and contains an example only. 
 
