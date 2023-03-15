@@ -7,13 +7,19 @@ Built-in scoring systems can be modified to fit your needs. New scoring systems 
 
 Events can be saved to event history for later review/analysis. Event summary can be exported as PDF file on your device, or be shared with other.
 
-You can create 3D courses in the app. Course data includes course name, address and target information (description, distance). Target info is displayed when scoring a target. Share course data with others using the app. App also supports importing courses shared by others. Check the [course directory](https://github.com/dsasp/Easy3DScoreSupport) for courses available for download. Disclaimer: the course directory has just started and contains an example only. Send your courses to the e-mail address shown on the app about screen. I will upload them to the directory. 
+You can create 3D courses in the app. Course data includes course name, address and target information (description, distance). Target info is displayed when scoring a target. Share course data with others using the app. App also supports importing courses shared by others. Check the [course directory](https://github.com/dsasp/Easy3DScoreSupport) for courses available for download.
 
 App was built with focus on 3D archery but you can use it to track scores for almost any kind of targets. Just create your own scoring in the app.
 
 App is available for iOS devices with iOS 15.5 or higher. The app is optimized for use on iPhones (landscape mode is not supported, app does not use larger screen sizes on iPad).
 
 No internet connection is needed. FAQs are built-into the app.
+
+## Course directory
+You can create 3D courses in the app, share them with other, and import course shared by others. The [course directory](https://github.com/dsasp/Easy3DScoreSupport) offers courses for download, but needs your contribution. Send your courses to the e-mail address shown on the app about screen. I will upload them to the directory. **Ensure to include ZIP code and country of the course.**  
+
+**Disclaimer:** the course directory has just started and contains an example only. 
+
 
 ## Link to App Store
 [Easy3DScore in App Store](https://apps.apple.com/de/app/easy3dscore/id6444725362?l=en)
