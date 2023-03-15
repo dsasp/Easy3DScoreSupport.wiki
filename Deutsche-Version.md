@@ -7,7 +7,7 @@ Die App enthält einige vordefinierter Wertungsarten für 3D Bogenschützen (IFA
 
 Enthaltene Wertungsarten können angepasst werden. Neue Wertungsarten können bei Bedarf ganz einfach hinzugefügt werden. Damit kann die App für die Dokumentation von Ergebnissen mit nahezu beliebigen Wertungsarten eingesetzt werden.
 
-Erstelle dir einen Parcours in der App. Du kannst Name, Anschrift und Information zu Zielen (Beschreibung, Entfrenung) des 3D Parcours erfassen. Der Parcours kann aus der App dann geteilt werden. Die App unterstützt auch das Importieren von Parcours. Damit kannst du von Anderen erstellte Parcours in die App laden und verwenden. Parcours zum runterladen gibt es im [Parcoursverzeichnis](https://github.com/dsasp/Easy3DScoreSupport/tree/main/coursedata). Da ist allerdings z.Zt. nur ein Beispiel drin. Schicke deine Parcours an die in der App aufgeführte e-Mail Adresse, ich lade diese dann ins Parcoursverzeichnis hoch.
+Erstelle dir einen Parcours in der App. Du kannst Name, Anschrift und Information zu Zielen (Beschreibung, Entfernung) des 3D Parcours erfassen. Der Parcours kann aus der App geteilt werden. Die App unterstützt auch das Importieren von Parcours. Damit kannst du von Anderen erstellte Parcours in die App laden und verwenden. Parcours zum runterladen gibt es im [Parcoursverzeichnis](https://github.com/dsasp/Easy3DScoreSupport/tree/main/coursedata). Da ist allerdings z.Zt. nur ein Beispiel drin. Schicke deine Parcours an die in der App aufgeführte e-Mail Adresse (auf der Startseite auf das i-Symbol tippen), ich lade diese dann ins Parcoursverzeichnis hoch.
 
 Ergebnisse einer Runde können dauerhaft gespeichert werden. Eine Zusammenfassung der Ergebnisse einer Runde kann als PDF Datei exportiert und/oder mit Freunden geteilt werden.
 
@@ -63,7 +63,7 @@ Für [Häufig gestellte Fragen hier klicken](https://github.com/dsasp/Easy3DScor
 - v1.2.1
   - Fehlerbehebungen
 - v1.3.0
-  - Erfassung/Anzeige von Zielinformation für Parcours. Anschrift für Parcours. Teilen/Import von Parcours.
+  - Erfassung/Anzeige von Zielinformation und Anschrift für Parcours. Teilen/Import von Parcours.
 
 ## Wie geht's weiter mit der App?
 
