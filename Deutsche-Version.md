@@ -30,7 +30,7 @@ Das [Parcoursverzeichnis](https://github.com/dsasp/Easy3DScoreSupport/tree/main/
 
 [Link zu den Parcours Dateien](https://github.com/dsasp/Easy3DScoreSupport/tree/main/coursedata) Das Parcoursverzeichnis wurde gerade erst eingerichtet. Es ist zZt nur ein Beispiel drin.
 
-**Rechtlicher Hinweis:** Du erklärst dich damit einverstanden, dass von dir an mich geschickte Parcours für den öffentlichen Download im Parcours Verzeichnis angeboten werden. Für eventuell durch heruntergeladen Dateien verursachte Schäden bin ich nicht haftbar. 
+**Rechtlicher Hinweis:** Du erklärst dich damit einverstanden, dass von dir an mich geschickte Parcours für den öffentlichen Download im Parcours Verzeichnis angeboten werden. Für durch heruntergeladene Dateien verursachte Schäden bin ich nicht haftbar. 
 
 
 ## Link zum App Store 
