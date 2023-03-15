@@ -76,5 +76,5 @@ Danke für deine Geduld.
 Alle Daten werden lokal auf dem Gerät gespeichert. Diese können vom Nutzer jederzeit gelöscht werden. 
 Mit der Deinstallation der App werden alle Nutzerdaten gelöscht. 
 Es gibt keinen automatisierten Austausch von Daten mit anderen Geräten. 
-Ausgewählte Daten können aber vom Nutzer manuell auf andere Geräte übertragen werden. 
+Ausgewählte Daten können aber vom Nutzer manuell auf andere Geräte übertragen werden oder in die App geladen werden.
 Die App greift nicht auf das Internet zu und legt Daten nur lokal ab.
