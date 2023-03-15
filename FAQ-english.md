@@ -155,7 +155,7 @@ Importing a course means you import a file containing course data. The file need
 Course import does never replace an existing courses. A new course is created for every import. Imported courses are marked with (*) at the end of the course name. You can edit the name after import. 
 </p>
 <p>
-Courses for download are available in the course director. Checkout information at 
+Courses for download are available in the course directory. Checkout information at 
 <a href="https://github.com/dsasp/Easy3DScoreSupport/wiki/English-Version#course-directory">Easy3DScore Wiki</a> .
 </p>
 
