@@ -27,6 +27,8 @@ Die App erlaubt das Erstellen von 3D Parcours. Parcours können mit Anderen gete
 
 Hinweis: Das Parcoursverzeichnis wurde gerade erst eingerichtet. Es ist zZt nur ein Beispiel drin.
 
+**Rechtlicher Hinweis:** Du erklärst dich damit einverstanden, dass von dir an mich geschickte Parcours für den öffentlichen Download im Parcours Verzeichnis angeboten werden.
+
 
 ## Link zum App Store 
 
