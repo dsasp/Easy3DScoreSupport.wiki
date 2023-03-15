@@ -7,7 +7,7 @@ Die App enthält einige vordefinierter Wertungsarten für 3D Bogenschützen (IFA
 
 Enthaltene Wertungsarten können angepasst werden. Neue Wertungsarten können bei Bedarf ganz einfach hinzugefügt werden. Damit kann die App für die Dokumentation von Ergebnissen mit nahezu beliebigen Wertungsarten eingesetzt werden.
 
-Erstelle dir einen Parcours in der App. Du kannst Name, Anschrift und Information zu Zielen (Beschreibung, Entfernung) des 3D Parcours erfassen. Der Parcours kann aus der App geteilt werden. Die App unterstützt auch das Importieren von Parcours. Damit kannst du von Anderen erstellte Parcours in die App laden und verwenden. Parcours zum runterladen gibt es im [Parcoursverzeichnis](https://github.com/dsasp/Easy3DScoreSupport/tree/main/coursedata). Da ist allerdings z.Zt. nur ein Beispiel drin. Schicke deine Parcours an die in der App aufgeführte e-Mail Adresse (auf der Startseite auf das i-Symbol tippen), ich lade diese dann ins Parcoursverzeichnis hoch.
+Erstelle dir einen Parcours in der App. Du kannst Name, Anschrift und Information zu Zielen (Beschreibung, Entfernung) des 3D Parcours erfassen. Der Parcours kann aus der App geteilt werden. Die App unterstützt auch das Importieren von Parcours. Damit kannst du von Anderen erstellte Parcours in die App laden und verwenden. Parcours zum runterladen gibt es im [Parcoursverzeichnis](https://github.com/dsasp/Easy3DScoreSupport/tree/main/coursedata).
 
 Ergebnisse einer Runde können dauerhaft gespeichert werden. Eine Zusammenfassung der Ergebnisse einer Runde kann als PDF Datei exportiert und/oder mit Freunden geteilt werden.
 
@@ -17,6 +17,13 @@ einfach in der App die passende Wertungsart für deine Ziele an.
 Die App läuft auf iOS Geräten ab iOS 15.5, ist aber für iPhones optimiert. Querformat ist nicht unterstützt und der Bildschirm auf iPads wird nicht voll ausgenützt.
 
 Es wird keine Internetverbindung benötigt. Hilfe ist in die App integriert.
+
+## Parcours Verzeichnis
+
+Die App erlaubt das Erstellen von 3D Parcours. Parcours können mit Anderen geteilt werden, du kannst aber auch fertige Parcours importieren.  Parcours zum runterladen gibt es im [Parcoursverzeichnis](https://github.com/dsasp/Easy3DScoreSupport/tree/main/coursedata). **Das Verzeichnis ist auf deine Mithilfe angewiesen.** Schicke deine Parcours an die in der App aufgeführte e-Mail Adresse (auf der Startseite auf das i-Symbol tippen), ich lade diese dann ins Parcoursverzeichnis hoch. **Bitte PLZ und Land im Parcours angeben**, das erleichtert später das finden von Parcours im Verzeichnis.
+
+Hinweis: Das Parcoursverzeichnis wurde gerade erst eingerichtet. Es ist zZt nur ein Beispiel drin.
+
 
 ## Link zum App Store 
 
