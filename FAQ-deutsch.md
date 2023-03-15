@@ -161,7 +161,7 @@ Die Datei die geteilt wird heisst <b>e3ds_parcoursname.json</b>. 'parcoursname' 
 </p>
 <p>
 Willst du deine Parcours allgemein zur Verfügen stellen? Information wie das geht gibt es im
-<a href="https://github.com/dsasp/Easy3DScoreSupport/wiki/Deutsche-Version">Easy3DScore Wiki</a> im Abschnitt Parcours Verzeichnis.
+<a href="https://github.com/dsasp/Easy3DScoreSupport/wiki/Deutsche-Version#parcours-verzeichnis">Easy3DScore Wiki</a> .
 </p>
 
 <h3>Importieren eines Parcours</h3>
@@ -181,7 +181,7 @@ Einen Parcours zu importieren bedeutet eine Datei mit Daten eines Parcours in di
 Der Import eines Parcours ersetzt niemals einen vorhandenen Parcours. Es wird immer ein neuer Parcours angelegt. Importierte Parcours bekommen (*) an den Namen angehängt. Das kannst du später ändern. 
 </p>
 <p>
-Hinweis: Fertige Parcours zum runterladen gibt es im Parcours Verzeichnis. Das findest du im <a href="https://github.com/dsasp/Easy3DScoreSupport/wiki/Deutsche-Version">Easy3DScore Wiki</a> im Abschnitt Parcours Verzeichnis. 
+Hinweis: Fertige Parcours zum runterladen gibt es im Parcours Verzeichnis. Das findest du im <a href="https://github.com/dsasp/Easy3DScoreSupport/wiki/Deutsche-Version#parcours-verzeichnis</a> im Abschnitt Parcours Verzeichnis. 
 </p>
 
 
