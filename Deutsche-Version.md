@@ -7,7 +7,7 @@ Die App enthält einige vordefinierter Wertungsarten für 3D Bogenschützen (IFA
 
 Enthaltene Wertungsarten können angepasst werden. Neue Wertungsarten können bei Bedarf ganz einfach hinzugefügt werden. Damit kann die App für die Dokumentation von Ergebnissen mit nahezu beliebigen Wertungsarten eingesetzt werden.
 
-Erstelle dir einen Parcours in der App. Du kannst Name, Anschrift und Information zu Zielen (Beschreibung, Entfernung) des 3D Parcours erfassen. Der Parcours kann aus der App geteilt werden. Die App unterstützt auch das Importieren von Parcours. Damit kannst du von Anderen erstellte Parcours in die App laden und verwenden. Parcours zum runterladen gibt es im [Parcoursverzeichnis](https://github.com/dsasp/Easy3DScoreSupport/tree/main/coursedata).
+Erstelle dir einen Parcours in der App. Du kannst Name, Anschrift und Information zu Zielen (Beschreibung, Entfernung) des 3D Parcours erfassen. Der Parcours kann aus der App geteilt werden. Die App unterstützt auch das Importieren von Parcours. Damit kannst du von Anderen erstellte Parcours in die App laden und verwenden. Parcours die mir zugeschickt wurden gibt es zum runterladen im [Parcoursverzeichnis](https://github.com/dsasp/Easy3DScoreSupport/tree/main/coursedata) (siehe auch Abschnitt Parcours Verzeichnis unten). 
 
 Ergebnisse einer Runde können dauerhaft gespeichert werden. Eine Zusammenfassung der Ergebnisse einer Runde kann als PDF Datei exportiert und/oder mit Freunden geteilt werden.
 
