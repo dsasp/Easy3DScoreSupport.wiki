@@ -28,7 +28,8 @@ Das Parcoursverzeichnis soll eine Möglichkeit bieten Parcours Dateien auch dir 
 
 **Das Verzeichnis ist auf deine Mithilfe angewiesen.** Schicke deine Parcours an die in der App aufgeführte e-Mail Adresse (auf der Startseite auf das i-Symbol tippen). Verwende die Teilen Funktion in der App um den Parcours per E-Mail an mich zu schicken. Ich lade diesen dann ins Parcoursverzeichnis hoch. **Bitte unbedingt PLZ und Land im Parcours eintragen**, das erleichtert später das Finden von Parcours im Verzeichnis.
 
-[Link zu den Parcours Dateien](https://github.com/dsasp/Easy3DScoreSupport/blob/main/coursedata/Directory.md) Das Parcoursverzeichnis wurde gerade erst eingerichtet. Es ist zZt nur ein Beispiel drin.
+[Link zu Parcours Dateien zum runterladen](https://github.com/dsasp/Easy3DScoreSupport/blob/main/coursedata/Directory.md) 
+Das Parcoursverzeichnis wurde gerade erst eingerichtet. Es ist z.Zt. nur ein Beispiel drin.
 
 **Rechtlicher Hinweis:** Du erklärst dich damit einverstanden, dass von dir an mich geschickte Parcours für den öffentlichen Download im Parcours Verzeichnis angeboten werden. Für durch heruntergeladene Dateien verursachte Schäden bin ich nicht haftbar. 
 
