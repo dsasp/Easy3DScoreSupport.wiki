@@ -22,10 +22,11 @@ Es wird keine Internetverbindung benötigt. Hilfe ist in die App integriert.
 
 ## Parcours Verzeichnis
 
-Die App erlaubt das Erstellen von 3D Parcours. Parcours können mit Anderen geteilt werden, du kannst aber auch fertige Parcours importieren.  Parcours zum runterladen gibt es im [Parcoursverzeichnis](https://github.com/dsasp/Easy3DScoreSupport/tree/main/coursedata).
+Die App erlaubt das Erstellen von 3D Parcours. Parcours können mit Anderen geteilt werden, du kannst aber auch fertige Parcours importieren.  Parcours zum runterladen gibt es im [Parcoursverzeichnis](https://github.com/dsasp/Easy3DScoreSupport/tree/main/coursedata). Um diese zu verwenden musst du wissen wie Dateien aus dem Internet auf dein iPhone/iCloud Drive geladen werden. Von dort kannst du sie mit der App importieren. Die Dateien funktionieren nur mit der Easy3DScore App.
+
 **Das Verzeichnis ist auf deine Mithilfe angewiesen.** Schicke deine Parcours an die in der App aufgeführte e-Mail Adresse (auf der Startseite auf das i-Symbol tippen), ich lade diese dann ins Parcoursverzeichnis hoch. **Bitte unbedingt PLZ und Land im Parcours eintragen**, das erleichtert später das Finden von Parcours im Verzeichnis.
 
-Hinweis: Das Parcoursverzeichnis wurde gerade erst eingerichtet. Es ist zZt nur ein Beispiel drin.
+[Link zum den Parcours Dateien](https://github.com/dsasp/Easy3DScoreSupport/tree/main/coursedata) Das Parcoursverzeichnis wurde gerade erst eingerichtet. Es ist zZt nur ein Beispiel drin.
 
 **Rechtlicher Hinweis:** Du erklärst dich damit einverstanden, dass von dir an mich geschickte Parcours für den öffentlichen Download im Parcours Verzeichnis angeboten werden.
 
