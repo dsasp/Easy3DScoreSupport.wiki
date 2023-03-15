@@ -18,11 +18,11 @@ App is available for iOS devices with iOS 15.5 or higher. The app is optimized f
 No internet connection is needed. FAQs are built-into the app.
 
 ## Course directory
-You can create 3D courses in the app, share them with others, and import course shared by others. The [course directory](https://github.com/dsasp/Easy3DScoreSupport) offers course files provided by the archer community for download. In order to use it, you need to know how to download a file from the web and save it on your iPhone/iCloud drive. Course file work with Easy3DScore app only.
+You can create 3D courses in the app, share them with others, and import course shared by others. The [course directory](https://github.com/dsasp/Easy3DScoreSupport/tree/main/coursedata) offers course files provided by the archer community for download. In order to use it, you need to know how to download a file from the web and save it on your iPhone/iCloud drive. Course file work with Easy3DScore app only.
 
 **Course directory depends on your contribution**. Send your courses to the e-mail address shown on the app about screen. I will upload them to the directory. **Ensure to include ZIP code and country in the course**. It will ease finding courses later on.  
 
-[Link to course files](https://github.com/dsasp/Easy3DScoreSupport) The course directory has just started and contains an example only. 
+[Link to course files](https://github.com/dsasp/Easy3DScoreSupport/tree/main/coursedata) The course directory has just started and contains an example only. 
 
 **Legal notice**: by sending a course to me you agree to make the course available for public download from the parcours directory.
 
