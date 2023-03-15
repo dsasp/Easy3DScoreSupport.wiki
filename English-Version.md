@@ -7,6 +7,8 @@ Built-in scoring systems can be modified to fit your needs. New scoring systems 
 
 Events can be saved to event history for later review/analysis. Event summary can be exported as PDF file on your device, or be shared with other.
 
+You can create a 3D course in the app. Course data includes course name, address and target information (description, distance). App supportes sharing course data. Check the course directory for courses available for download. Disclaimer: the course directory has just started and contains an example only. Send your courses to the e-mail address shown on the app about screen. I will upload them to the directory. 
+
 App was built with focus on 3D archery but you can use it to track scores for almost any kind of targets. Just create your own scoring in the app.
 
 App is available for iOS devices with iOS 15.5 or higher. The app is optimized for use on iPhones (landscape mode is not supported, app does not use larger screen sizes on iPad).
