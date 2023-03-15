@@ -7,29 +7,13 @@ Built-in scoring systems can be modified to fit your needs. New scoring systems 
 
 Events can be saved to event history for later review/analysis. Event summary can be exported as PDF file on your device, or be shared with other.
 
-You can create 3D courses in the app. Course data includes course name, address and target information (description, distance). Target info is displayed when scoring a target. Share course data with others using the app. App also supports importing courses shared by others. 
-
-Note: If you want to share your course data with a broader audience checkout section Course directory below.
+You can create 3D courses in the app. Course data includes course name, address and target information (description, distance). Target info is displayed when scoring a target. Share course data with others using the app. App also supports importing courses you shared by others. 
 
 App was built with focus on 3D archery but you can use it to track scores for almost any kind of targets. Just create your own scoring in the app.
 
 App is available for iOS devices with iOS 15.5 or higher. The app is optimized for use on iPhones (landscape mode is not supported, app does not use larger screen sizes on iPad).
 
 No internet connection is needed. FAQs are built-into the app.
-
-## Course directory
-You can create 3D courses in the app, share them with others, and import course shared by others. 
-
-The course directory is intended to offer a means to share your course files with the archer community. In order to use files from the directory, you need to know how to download a file from the web and save it on your iPhone/iCloud drive. Course file work with Easy3DScore app only.
-
-**Course directory depends on your contribution**. Send your courses to the e-mail address shown on the app about screen. Use the Share function in the app to mail the course. I will upload course to the directory. **Ensure to include ZIP code and country in the course**. It will ease finding courses later on.  
-
-[Link to download course files](https://github.com/dsasp/Easy3DScoreSupport/blob/main/coursedata/Directory.md) 
-
-The course directory has just started and contains an example only. 
-
-**Legal notice**: by sending a course to me you agree to make the course available for public download from the course directory. I am not liable for any damages caused by files downloaded from the course directory.
-
 
 
 ## Link to App Store
