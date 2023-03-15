@@ -22,6 +22,10 @@ You can create 3D courses in the app, share them with others, and import course 
 
 **Disclaimer:** the course directory has just started and contains an example only. 
 
+**Legal notice**: by sending a course to me you agree to make the course available for public download from the parcours directory.
+
+
+
 
 ## Link to App Store
 [Easy3DScore in App Store](https://apps.apple.com/de/app/easy3dscore/id6444725362?l=en)
