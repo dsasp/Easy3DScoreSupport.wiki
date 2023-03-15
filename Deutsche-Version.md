@@ -9,7 +9,7 @@ Enthaltene Wertungsarten können angepasst werden. Neue Wertungsarten können be
 
 Erstelle dir einen Parcours in der App. Du kannst Name, Anschrift und Information zu Zielen (Beschreibung, Entfernung) des 3D Parcours erfassen. Der Parcours kann aus der App geteilt werden. Die App unterstützt auch das Importieren von Parcours. Damit kannst du von Anderen erstellte Parcours in die App laden und verwenden. 
 
-Hinweise: Falls du deine Parcours öffentlich zugänglich machen möchtest kannst du mir diese zuschicken. Ich werde sie dann im [Parcoursverzeichnis](https://github.com/dsasp/Easy3DScoreSupport/tree/main/coursedata) veröffentlichen (siehe auch Abschnitt Parcours Verzeichnis unten). 
+Hinweis: Falls du deine Parcours öffentlich zugänglich machen möchtest kannst du mir diese zuschicken. Ich werde sie dann im [Parcoursverzeichnis](https://github.com/dsasp/Easy3DScoreSupport/tree/main/coursedata) veröffentlichen. Von da können andere Bogenschützen den Parcours runterladen und in Easy3DScore importieren. Siehe auch Abschnitt Parcours Verzeichnis unten. 
 
 Ergebnisse einer Runde können dauerhaft gespeichert werden. Eine Zusammenfassung der Ergebnisse einer Runde kann als PDF Datei exportiert und/oder mit Freunden geteilt werden.
 
