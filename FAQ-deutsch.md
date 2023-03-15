@@ -181,7 +181,7 @@ Einen Parcours zu importieren bedeutet eine Datei mit Daten eines Parcours in di
 Der Import eines Parcours ersetzt niemals einen vorhandenen Parcours. Es wird immer ein neuer Parcours angelegt. Importierte Parcours bekommen (*) an den Namen angehängt. Das kannst du später ändern. 
 </p>
 <p>
-Hinweis: Fertige Parcours zum runterladen gibts Parcours Verzeichnis im <a href="https://github.com/dsasp/Easy3DScoreSupport/wiki/Deutsche-Version">Easy3DScore Wiki</a> im Abschnitt Parcours Verzeichnis. 
+Hinweis: Fertige Parcours zum runterladen gibt es im Parcours Verzeichnis. Das findest du im <a href="https://github.com/dsasp/Easy3DScoreSupport/wiki/Deutsche-Version">Easy3DScore Wiki</a> im Abschnitt Parcours Verzeichnis. 
 </p>
 
 
