@@ -9,7 +9,7 @@ Events can be saved to event history for later review/analysis. Event summary ca
 
 You can create 3D courses in the app. Course data includes course name, address and target information (description, distance). Target info is displayed when scoring a target. Share course data with others using the app. App also supports importing courses shared by others. 
 
-Note: If you want to share your course data with a broader audience, sent it to me. I will upload the course to the [course directory](https://github.com/dsasp/Easy3DScoreSupport) and make it available for download by others (see section Course directory below for more information).
+Note: If you want to share your course data with a broader audience checkout section Course directory below.
 
 App was built with focus on 3D archery but you can use it to track scores for almost any kind of targets. Just create your own scoring in the app.
 
