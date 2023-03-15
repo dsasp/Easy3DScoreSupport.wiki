@@ -16,7 +16,7 @@ App is available for iOS devices with iOS 15.5 or higher. The app is optimized f
 No internet connection is needed. FAQs are built-into the app.
 
 ## Course directory
-You can create 3D courses in the app, share them with others, and import course shared by others. The [course directory](https://github.com/dsasp/Easy3DScoreSupport) offers courses for download, but depends on your contribution. Send your courses to the e-mail address shown on the app about screen. I will upload them to the directory. **Ensure to include ZIP code and country of the course.**  
+You can create 3D courses in the app, share them with others, and import course shared by others. The [course directory](https://github.com/dsasp/Easy3DScoreSupport) offers courses for download, but depends on your contribution. Send your courses to the e-mail address shown on the app about screen. I will upload them to the directory. **Ensure to include ZIP code and country in the course**. It will ease finding courses later on.  
 
 **Disclaimer:** the course directory has just started and contains an example only. 
 
