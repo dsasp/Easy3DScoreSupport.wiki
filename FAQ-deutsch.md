@@ -159,6 +159,10 @@ Teilen eines Parcours bedeutet eine Datei mit Daten des Parcours an andere Perso
 <p>
 Die Datei die geteilt wird heisst <b>e3ds_parcoursname.json</b>. 'parcoursname' entspricht dabei dem Namen des Parcours ohne Leer- oder Sonderzeichen.
 </p>
+<p>
+Willst du deine Parcours allgemein zur Verfügen stellen? Information wie das geht gibt es im
+<a href="https://github.com/dsasp/Easy3DScoreSupport/wiki/Deutsche-Version">Easy3DScore Wiki</a> im Abschnitt Parcours Verzeichnis.
+</p>
 
 <h3>Importieren eines Parcours</h3>
 <p>
@@ -176,8 +180,9 @@ Einen Parcours zu importieren bedeutet eine Datei mit Daten eines Parcours in di
 <p>
 Der Import eines Parcours ersetzt niemals einen vorhandenen Parcours. Es wird immer ein neuer Parcours angelegt. Importierte Parcours bekommen (*) an den Namen angehängt. Das kannst du später ändern. 
 </p>
-
-
+<p>
+Hinweis: Fertige Parcours zum runterladen gibts Parcours Verzeichnis im <a href="https://github.com/dsasp/Easy3DScoreSupport/wiki/Deutsche-Version">Easy3DScore Wiki</a> im Abschnitt Parcours Verzeichnis. 
+</p>
 
 
 <h2>Wie kann ich Zielinformation zu einem Parcours hinzufügen?</h2>
