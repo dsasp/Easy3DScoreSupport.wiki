@@ -22,7 +22,7 @@ You can create 3D courses in the app, share them with others, and import course 
 
 **Course directory depends on your contribution**. Send your courses to the e-mail address shown on the app about screen. I will upload them to the directory. **Ensure to include ZIP code and country in the course**. It will ease finding courses later on.  
 
-[Link to course directory](https://github.com/dsasp/Easy3DScoreSupport)
+[Link to course files](https://github.com/dsasp/Easy3DScoreSupport)
 
 **Disclaimer:** the course directory has just started and contains an example only. 
 
