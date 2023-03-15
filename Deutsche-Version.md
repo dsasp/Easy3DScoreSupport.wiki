@@ -24,7 +24,7 @@ Es wird keine Internetverbindung benötigt. Hilfe ist in die App integriert.
 
 Die App erlaubt das Erstellen von 3D Parcours. Parcours können mit Anderen geteilt werden, du kannst aber auch fertige Parcours importieren.
 
-Das [Parcoursverzeichnis](https://github.com/dsasp/Easy3DScoreSupport/tree/main/coursedata) soll eine Möglichkeit bieten Parcours Dateien auch  unbekannten Bogenschützen zugänglich zu machen. Die Parcours Dateien können dann aus dem Verzeichnis heruntergeladen werden. Um diese zu verwenden musst du wissen wie Dateien aus dem Internet auf dein iPhone/iCloud Drive geladen werden. Von dort kannst du sie mit der App importieren. Die Dateien funktionieren nur mit der Easy3DScore App.
+Das Parcoursverzeichnis soll eine Möglichkeit bieten Parcours Dateien auch dir unbekannten Bogenschützen zugänglich zu machen. Die Parcours Dateien können dann aus dem Verzeichnis heruntergeladen werden. Um diese zu verwenden musst du wissen wie Dateien aus dem Internet auf dein iPhone/iCloud Drive geladen werden. Von dort kannst du sie mit der App importieren. Die Dateien funktionieren nur mit der Easy3DScore App.
 
 **Das Verzeichnis ist auf deine Mithilfe angewiesen.** Schicke deine Parcours an die in der App aufgeführte e-Mail Adresse (auf der Startseite auf das i-Symbol tippen). Verwende die Teilen Funktion in der App um den Parcours per E-Mail an mich zu schicken. Ich lade diesen dann ins Parcoursverzeichnis hoch. **Bitte unbedingt PLZ und Land im Parcours eintragen**, das erleichtert später das Finden von Parcours im Verzeichnis.
 
