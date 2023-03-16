@@ -18,7 +18,7 @@ Die App läuft auf iOS Geräten ab iOS 15.5, ist aber für iPhones optimiert. Qu
 
 Es wird keine Internetverbindung benötigt. Hilfe ist in die App integriert.
 
-## Parcours Verzeichnis
+## Parcours Verzeichnis (Test)
 
 **ACHTUNG: Das Verzeichnis ist bisher nur eine Idee, ein Experiment. Es ist in der gegenwärtigen Form schwierig zu nutzen da der Download der Parcours Dateien auf ein iPhone leider nicht ganz trivial ist.**
 
