@@ -20,7 +20,7 @@ Es wird keine Internetverbindung benötigt. Hilfe ist in die App integriert.
 
 ## Parcours Verzeichnis
 
-**ACHTUNG: Das Verzeichnis ist bisher nur eine Idee, ein Experiment. Es ist in der gegenwärtigen Form schwierig zu nutzen da der Download der Parcours Dateien mit einem iPhone leider nicht ganz trivial ist. Es ist (mir) noch nicht klar wie es damit weitergeht.**
+**ACHTUNG: Das Verzeichnis ist ein Experiment. Es ist in der gegenwärtigen Form schwierig zu nutzen da der Download der Parcours Dateien mit einem iPhone leider nicht ganz trivial ist. Es ist (mir) noch nicht klar wie es damit weitergeht.**
 
 Die App erlaubt das Erstellen von 3D Parcours. Parcours können mit Anderen geteilt werden, du kannst aber auch fertige Parcours importieren.
 
