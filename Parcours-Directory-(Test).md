@@ -3,5 +3,4 @@
 
 <a href="https://raw.githubusercontent.com/dsasp/Easy3DScoreSupport/main/coursedata/DE71543-e3ds_SCDianaOberheimbach.json" download>DE71543-SCDianaOberheimbach</a>
 
-<a href="https://github.com/dsasp/Easy3DScoreSupport/blob/main/coursedata/DE71543-e3ds_SCDianaOberheimbach.json" download>DE71543-SCDianaOberheimbach</a>
 
