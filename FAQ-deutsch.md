@@ -180,9 +180,6 @@ Einen Parcours zu importieren bedeutet eine Datei mit Daten eines Parcours in di
 <p>
 Der Import eines Parcours ersetzt niemals einen vorhandenen Parcours. Es wird immer ein neuer Parcours angelegt. Importierte Parcours bekommen (*) an den Namen angehängt. Das kannst du später ändern. 
 </p>
-<p>
-Hinweis: Fertige Parcours zum runterladen gibt es im Parcours Verzeichnis. Das findest du im <a href="https://github.com/dsasp/Easy3DScoreSupport/wiki/Deutsche-Version#parcours-verzeichnis">Easy3DScore Wiki</a> . 
-</p>
 
 
 <h2>Wie kann ich Zielinformation zu einem Parcours hinzufügen?</h2>
@@ -290,8 +287,7 @@ Du kannst eine Runde vor dem Verlassen sichern. Die Daten der Runde werden dann 
 <h2>Wie teile ich Ergebnisse einer Runde mit Freunden?</h2>
 <p>
 Du kannst eine gesicherten Runde mit Freunden teilen. Nur Runden die zuvor gesichert wurden können geteilt werden.
-Beim 'teilen' wird eine PDF Datei mit der Zusammenfassung der Ergebnisse der Runde verschickt. Die Datei
-entspricht der beim exportieren einer Runde erzeugten Datei (s.u).  
+Beim 'teilen' wird eine PDF Datei mit der Zusammenfassung der Ergebnisse der Runde verschickt. 
 </p>
 <ul>
 <li>gehe zum Startbildschirm</li>
@@ -300,22 +296,6 @@ entspricht der beim exportieren einer Runde erzeugten Datei (s.u).
 <li>tippe auf 'Teilen' um die Runde zu teilen</li>
 </ul>
 
-<h2>Kann ich Ergebnisse einer Runde exportieren?</h2>
-<p>
-Du kannst eine Zusammenfassung einer zuvor gesicherten Runde exportieren. Die Zusammenfassung wird in eine PDF Datei auf deinem Gerät gespeichert. Nur Runden die zuvor gesichert wurden können exportiert werden. 
-</p>
-<ul>
-<li>gehe zum Startbildschirm</li>
-<li>tippe auf 'Gesicherte Runden', eine Liste der zuvor gesicherten Runden wird angezeigt. Die Einträge sind nach Datum sortiert, die neuesten Einträge stehen oben.
-<li>tippe auf eine Zeile um Details einer Runde anzuzeigen</li>
-<li>tippe auf 'Exportieren' um eine Zusammenfassung der Runde zu exportieren</li>
-</ul>
-Um die Datei anzuzeigen
-<ul>
-<li>öffne die 'Dateien' App und wähle 'Auf meinem iPhone'</li>
-<li>die exportierte Datei findest du im Ordner 'Easy3DScore'</li> 
-<li>tippe auf die Datei um sie anzuzeigen</li>
-</ul>
 
 <h2>Was sind Erweiterte Einstellungen?</h2>
 <p>
