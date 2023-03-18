@@ -63,6 +63,8 @@ Click here for [Frequently Asked Questions](https://github.com/dsasp/Easy3DScore
   - Bug fixes
 - v1.3.0
   - Support to Capture/view course target information and course address. Share/import courses.
+- v1.3.1 (under construction)
+  - minor improvement in event history views
 
 ## Outlook
 
