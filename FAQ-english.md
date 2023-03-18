@@ -133,10 +133,7 @@ Sharing a course means you share a file with course data in a machine readable f
 <p>
 The file being shared is named <b>e3ds_coursename.json</b>, 'coursename' is close, but likely not identical, to name of the course.
 </p>
-<p>
-Do you want to make your course available to a broader community? Checkout information at 
-<a href="https://github.com/dsasp/Easy3DScoreSupport/wiki/English-Version#course-directory">Easy3DScore Wiki</a> .
-</p>
+
 
 <h3>Importing a course</h3>
 <p>
@@ -154,10 +151,7 @@ Importing a course means you import a file containing course data. The file need
 <p>
 Course import does never replace an existing courses. A new course is created for every import. Imported courses are marked with (*) at the end of the course name. You can edit the name after import. 
 </p>
-<p>
-Courses for download are available in the course directory. Checkout information at 
-<a href="https://github.com/dsasp/Easy3DScoreSupport/wiki/English-Version#course-directory">Easy3DScore Wiki</a> .
-</p>
+
 
 <h2>How to add target information to a 3D course?</h2>
 <p>
@@ -183,7 +177,7 @@ You can also add/edit target information when creating a new course or when edit
 
 <ul>
 <li>go to the start screen</li>
-<li>tap on 'Course', the list of couses is shown</li>
+<li>tap on 'Course', the list of courses is shown</li>
 <li>the list is empty when using the app for the first time
 <li>tap on 'New' to add a new course, or tap on a row to edit existing course. Enter data.</li> 
 <li>tap 'Done' to save your input, 'Cancel' to discard changes</li>
@@ -315,25 +309,6 @@ to what you get when exporting an event (see below).
 <li>tap on 'Share' to share the event summary report</li>
 </ul>
 
-
-<h2>Can I export an event?</h2>
-<p>
-You can export a summary report of an event from the event history. The report is written to a PDF file on your device.
-Only events stored in history can be exported.
-</p>
-<ul>
-<li>go to the start screen</li>
-<li>tap on 'Event History', a list of previously saved events is show. List is sorted by date, newest event is at the top of the list.
-<li>tap on a row to show event details</li>
-<li>tap on 'Export' to export an event summary report</li>
-</ul>
-To view the report 
-<ul>
-<li>open the 'Files' app </li>
-<li>select 'On my iPhone'</li>
-<li>exported file is located in folder 'Easy3DScore'</li> 
-<li>tap on the file to open it</li>
-</ul>
 
 <h2>What are Extended Settings?</h2>
 <p>
