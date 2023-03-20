@@ -81,8 +81,9 @@ Für [Häufig gestellte Fragen hier klicken](https://github.com/dsasp/Easy3DScor
   - Fehlerbehebungen
 - v1.3.0
   - Erfassung/Anzeige von Zielinformation und Anschrift für Parcours. Teilen/Import von Parcours.
-- v1.3.1 (in Arbeit)
-  - Kleine Verbesserungen beim Teilen von gesicherten Runden.
+- v1.3.1
+  - Verbesserungen beim Teilen/Anzeigen von gesicherten Runden
+  - Hilfe Info verbessert, Übersetzungsfehler behoben
 
 ## Wie geht's weiter mit der App?
 
