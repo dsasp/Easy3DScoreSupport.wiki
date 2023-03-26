@@ -129,7 +129,7 @@ beim Start einer neuen Runde angelegt werden.
 <ul>
 <li>gehe zum Startbildschirm und tippe auf 'Parcours', die Liste der Parcours erscheint</li>
 <li>beim ersten Aufruf ist die Liste leer</li>
-<li>tippe auf 'Neu' um einen neuen Parcours hinzuzufügen</li> 
+<li>tippe auf 'Neu' um einen Parcours hinzuzufügen, oder tippe auf eine Zeile zum anpassen eines vorhandenen Parcours</li> 
 <li>mache deine Eingaben</li> 
 <li>tippe auf 'Fertig' um deine Eingaben zu speichern</li>
 </ul>
