@@ -129,9 +129,8 @@ beim Start einer neuen Runde angelegt werden.
 <ul>
 <li>gehe zum Startbildschirm und tippe auf 'Parcours', die Liste der Parcours erscheint</li>
 <li>beim ersten Aufruf ist die Liste leer</li>
-<li>tippe auf 'Neu' um einen Parcours hinzuzufügen, oder tippe auf eine Zeile zum anpassen eines vorhandenen Parcours</li> 
-<li>mache deine Eingaben</li> 
-<li>tippe auf 'Fertig' um deine Eingaben zu speichern</li>
+<li>tippe auf 'Neu' um einen Parcours hinzuzufügen, tippe auf die Zeile um einen bereits angelegten Parcours zu bearbeiten</li>
+<li>mache deine Eingaben. Tippe auf zum Speichern auf 'Fertig', 'Abbrechen' verwirft deine Änderungen.</li>
 </ul>
 <p>
 Der Parcoursname muß eingetragen werden. Die anderen Felder sind optional.
@@ -185,6 +184,9 @@ Der Import eines Parcours ersetzt niemals einen vorhandenen Parcours. Es wird im
 Zielinformation besteht aus einer Beschreibung und der Entfernung des Ziels. Die Beschreibung (z.B Hirsch) erscheint auf dem Bildschirm für die Treffereingabe unterhalb der Zielnummer. Die Entfernung wird durch tippen auf 'Ziel #' sichtbar.
 </p>
 <p>
+<b>Tipp:</b>Vergiss nicht die Einheit für die Entfernung beim Erstellen des Parcours anzugeben. Du kannst das aber auch später hinzufügen oder ändern./</b>
+</p>
+<p>
 Es gibt mehrere Möglichkeiten Zielinformation zu einem Parcours hinzuzufügen bzw. zu bearbeiten.
 <br><br>
 Eine Möglichkeit ist die Zielinformation während einer Runde zu bearbeiten. Stelle sicher dass der Parcours für die Runde gewählt wurde, dann starte die Runde. Der Bildschirm für die Treffereingabe des ersten Ziels erscheint. Tippe auf 'Ziel 1', der Bildschirm für die Eingabe der Information für Ziel 1 öffnet sich. Mache deine Eingaben. Tippe auf 'Fertig' um die Eingaben zu speichern. 'Abbrechen' verwirft deine Änderungen.
@@ -205,7 +207,7 @@ Du kannst Zielinformation auch hinzufügen/ändern wenn du einen neuen Parcours 
 <ul>
 <li>gehe zum Startbildschirm und tippe auf 'Parcours', die Liste der Parcours erscheint</li>
 <li>beim ersten Aufruf ist die Liste leer</li>
-<li>tippe auf 'Neu' um einen Parcours hinzuzufügen, oder tippe auf die Zeile um einen bereits angelegten Parcours zu bearbeiten.</li> 
+<li>tippe auf 'Neu' um einen Parcours hinzuzufügen, tippe auf die Zeile um einen bereits angelegten Parcours zu bearbeiten.</li> 
 <li>mache deine Eingaben. Tippe auf zum Speichern auf 'Fertig', 'Abbrechen' verwirft deine Änderungen.</li>
 </ul>
 <p>
