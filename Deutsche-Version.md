@@ -84,6 +84,9 @@ Für [Häufig gestellte Fragen hier klicken](https://github.com/dsasp/Easy3DScor
 - v1.3.1
   - Verbesserungen beim Teilen/Anzeigen von gesicherten Runden
   - Hilfe Info verbessert, Übersetzungsfehler behoben
+- v1.3.2
+  - Auswertung pro Ziel zu Ergebnissen hinzugefügt
+  - Kleine Anpassungen an der Benutzeroberfläche, Fehler behoben
 
 ## Wie geht's weiter mit der App?
 
