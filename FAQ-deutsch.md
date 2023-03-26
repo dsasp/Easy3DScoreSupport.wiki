@@ -110,15 +110,15 @@ Siehe Fragen/Antworten unten für weitergehende Information zu 'Neu' / 'Bearbeit
 Du brauchst keinen Parcours um eine Runde zu starten. Das geht auch ohne. 
 </p>
 <p>
-Ein Parcours enthält aber zusätzliche, nützliche Information die in deine Runde übernommen und teilweise während der Runde angezeigt wird. Der Name des Parcours wird zusammen mit den Ergebnissen gespeichert wenn du die Runde sicherst. Damit kannst du später nachvollziehen wo die Runde war.
+Ein Parcours kann aber zusätzliche, nützliche Information welche in die Runde übernommen wird enthalten. Der Name des Parcours wird z.B. mit den Ergebnissen gespeichert wenn du die Runde sicherst. Damit kannst du später nachvollziehen wo die Runde war.
 <br>
-Ein Parcours kann auch - sofern definiert - Information zu Zielen enthalten. Für jedes Ziel kann eine Beschreibung und die Entfernung festgelegt werden. Die Beschreibung wird während der Runde bei der Wertung des Ziels angezeigt. Entfernung kann durch tippen auf 'Ziel #' angezeigt werden.
+Ein Parcours kann auch - sofern definiert - Information zu Zielen enthalten. Für jedes Ziel kann eine Beschreibung und die Entfernung festgelegt werden. Die Beschreibung wird während der Runde bei der Wertung des Ziels angezeigt. Entfernung kann durch tippen auf 'Ziel #' angezeigt werden. Die Entfernung ist auch in den Ergebnissen für die Runde enthalten. 
 <br><br>
-Hilfe zum definieren von Zielinformation findest du weiter unten.
+Hilfe zum definieren von Zielinformation findest du unten.
 </p>
 <p>
 Du kannst einen von dir erstellte Parcours mit Freunden teilen, oder einen Parcours importieren den jemand geteilt hat.
-Erstelle einen Parcours mit Zielinformationen und teile ihn mit Freunden. Diese können den Parcours importieren und dann für ihre Runden verwenden. 
+Erstelle einen Parcours mit Zielinformation und teile ihn mit Freunden. Diese können den Parcours importieren und dann für ihre Runden verwenden. 
 </p>
 
 <h2>Wie lege ich einen Parcours an?</h2>
@@ -129,7 +129,8 @@ beim Start einer neuen Runde angelegt werden.
 <ul>
 <li>gehe zum Startbildschirm und tippe auf 'Parcours', die Liste der Parcours erscheint</li>
 <li>beim ersten Aufruf ist die Liste leer</li>
-<li>tippe auf 'Neu' um einen Parcours hinzuzufügen.</li> 
+<li>tippe auf 'Neu' um einen neuen Parcours hinzuzufügen</li> 
+<li>mache deine Eingaben</li> 
 <li>tippe auf 'Fertig' um deine Eingaben zu speichern</li>
 </ul>
 <p>
@@ -159,10 +160,7 @@ Teilen eines Parcours bedeutet eine Datei mit Daten des Parcours an andere Perso
 <p>
 Die Datei die geteilt wird heisst <b>e3ds_parcoursname.json</b>. 'parcoursname' entspricht dabei dem Namen des Parcours ohne Leer- oder Sonderzeichen.
 </p>
-<p>
-Willst du deine Parcours allgemein zur Verfügen stellen? Information wie das geht gibt es im
-<a href="https://github.com/dsasp/Easy3DScoreSupport/wiki/Deutsche-Version#parcours-verzeichnis">Easy3DScore Wiki</a> .
-</p>
+
 
 <h3>Importieren eines Parcours</h3>
 <p>
