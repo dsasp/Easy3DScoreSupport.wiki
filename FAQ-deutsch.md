@@ -184,7 +184,7 @@ Der Import eines Parcours ersetzt niemals einen vorhandenen Parcours. Es wird im
 Zielinformation besteht aus einer Beschreibung und der Entfernung des Ziels. Die Beschreibung (z.B Hirsch) erscheint auf dem Bildschirm für die Treffereingabe unterhalb der Zielnummer. Die Entfernung wird durch tippen auf 'Ziel #' sichtbar.
 </p>
 <p>
-<b>Tipp:</b>Vergiss nicht die Einheit für die Entfernung beim Erstellen des Parcours anzugeben. Du kannst das aber auch später hinzufügen oder ändern./</b>
+<b>Tipp:</b>Vergiss nicht eine Einheit für die Entfernung beim Erstellen des Parcours anzugeben. Du kannst die Einheit auch später hinzufügen/ändern.</b>
 </p>
 <p>
 Es gibt mehrere Möglichkeiten Zielinformation zu einem Parcours hinzuzufügen bzw. zu bearbeiten.
