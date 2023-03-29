@@ -87,6 +87,9 @@ Für [Häufig gestellte Fragen hier klicken](https://github.com/dsasp/Easy3DScor
 - v1.3.2
   - Auswertung pro Ziel zu Ergebnissen hinzugefügt
   - Kleine Anpassungen an der Benutzeroberfläche, Fehler behoben
+- v1.3.3
+  - Fehler in der englischen Übersetzung von geteilten Rundenergebnissen (pdf) behoben
+  - Verbessert Zielinformation, neues Textfeld für Notizen zum Ziel hinzugefügt
 
 ## Wie geht's weiter mit der App?
 
