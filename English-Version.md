@@ -72,6 +72,8 @@ Click here for [Frequently Asked Questions](https://github.com/dsasp/Easy3DScore
 - v1.3.3
   - fix bug in english translation of shared event result (pdf)
   - enhance target information, new text field to add notes for target
+- v1.3.4
+  - autosave event state, support restore/resume event if app was terminated by iOS
 
 ## Outlook
 
