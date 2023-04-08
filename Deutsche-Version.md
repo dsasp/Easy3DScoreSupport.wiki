@@ -90,6 +90,8 @@ Für [Häufig gestellte Fragen hier klicken](https://github.com/dsasp/Easy3DScor
 - v1.3.3
   - Fehler in der englischen Übersetzung von geteilten Rundenergebnissen (pdf) behoben
   - Verbessert Zielinformation, neues Textfeld für Notizen zum Ziel hinzugefügt
+- v1.3.4
+  - automatisches sichern einer Runde, wiederherstellen einer Runde falls App durch iOS beendet wurde 
 
 ## Wie geht's weiter mit der App?
 
