@@ -116,7 +116,7 @@ Ein Parcours kann aber zusätzliche, nützliche Information welche in die Runde 
 Ein Parcours kann - sofern definiert - Information zu Zielen enthalten. Für jedes Ziel kann eine Beschreibung, die Entfernung und eine Notiz eingegeben werden. 
 </p>
 <p>
-Die Beschreibung wird während der Runde bei der Wertung des Ziels angezeigt. Beschreibung, Entfernung und die Notiz können durch tippen auf 'Ziel #' angezeigt und bearbeitet werden. Damit kannst du Zielinformation auch während der Runde erfassen/bearbeiten. Voraussetzung ist dass der Parcours für die Runde ausgewählt wurde.
+Die Beschreibung (z.B. Hirsch) wird während der Runde bei der Wertung des Ziels angezeigt. Beschreibung, Entfernung und die Notiz können durch tippen auf 'Ziel #' angezeigt und bearbeitet werden. Damit kannst du Zielinformation auch während der Runde erfassen/bearbeiten. Voraussetzung ist dass der Parcours für die Runde ausgewählt wurde.
 </p>
 <p>
 Die Zielentfernung ist auch in den Ergebnissen für die Runde enthalten. Sofern Entfernungen angegeben wurden enthalten die Ergebnisse der Runde auch eine Auswertung nach Entfernung.
