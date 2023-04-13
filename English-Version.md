@@ -74,6 +74,8 @@ Click here for [Frequently Asked Questions](https://github.com/dsasp/Easy3DScore
   - enhance target information, new text field to add notes for target
 - v1.3.4
   - autosave event state, support restore/resume event if app was terminated by iOS
+- v1.3.5
+  - improved event stats, distance-based stats added 
 
 ## Outlook
 
