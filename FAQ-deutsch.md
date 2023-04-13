@@ -111,8 +111,15 @@ Du brauchst keinen Parcours um eine Runde zu starten. Das geht auch ohne.
 </p>
 <p>
 Ein Parcours kann aber zusätzliche, nützliche Information welche in die Runde übernommen wird enthalten. Der Name des Parcours wird z.B. mit den Ergebnissen gespeichert wenn du die Runde sicherst. Damit kannst du später nachvollziehen wo die Runde war.
-<br>
-Ein Parcours kann auch - sofern definiert - Information zu Zielen enthalten. Für jedes Ziel kann eine Beschreibung und die Entfernung festgelegt werden. Die Beschreibung wird während der Runde bei der Wertung des Ziels angezeigt. Entfernung kann durch tippen auf 'Ziel #' angezeigt werden. Die Entfernung ist auch in den Ergebnissen für die Runde enthalten. 
+</p>
+<p>
+Ein Parcours kann - sofern definiert - Information zu Zielen enthalten. Für jedes Ziel kann eine Beschreibung, die Entfernung und eine Notiz eingegeben werden. 
+</p>
+<p>
+Die Beschreibung wird während der Runde bei der Wertung des Ziels angezeigt. Beschreibung, Entfernung und die Notiz können durch tippen auf 'Ziel #' angezeigt und bearbeitet werden. Damit kannst du Zielinformation auch während der Runde erfassen/bearbeiten. Voraussetzung ist dass der Parcours für die Runde ausgewählt wurde.
+</p>
+<p>
+Die Zielentfernung ist auch in den Ergebnissen für die Runde enthalten. Sofern Entfernungen angegeben wurden enthalten die Ergebnisse der Runde auch eine Auswertung nach Entfernung.
 <br><br>
 Hilfe zum definieren von Zielinformation findest du unten.
 </p>
@@ -181,7 +188,7 @@ Der Import eines Parcours ersetzt niemals einen vorhandenen Parcours. Es wird im
 
 <h2>Wie kann ich Zielinformation zu einem Parcours hinzufügen?</h2>
 <p>
-Zielinformation besteht aus einer Beschreibung und der Entfernung des Ziels. Die Beschreibung (z.B Hirsch) erscheint auf dem Bildschirm für die Treffereingabe unterhalb der Zielnummer. Die Entfernung wird durch tippen auf 'Ziel #' sichtbar.
+Zielinformation besteht aus einer Beschreibung, der Entfernung und Notizen. Die Beschreibung (z.B Hirsch) erscheint auf dem Bildschirm für die Treffereingabe unterhalb der Zielnummer. Die Entfernung und Notizen werden dort durch tippen auf 'Ziel #' sichtbar.
 </p>
 <p>
 <b>Tipp:</b>Vergiss nicht eine Einheit für die Entfernung beim Erstellen des Parcours anzugeben. Du kannst die Einheit auch später hinzufügen/ändern.</b>
