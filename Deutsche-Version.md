@@ -92,6 +92,9 @@ Für [Häufig gestellte Fragen hier klicken](https://github.com/dsasp/Easy3DScor
   - Verbessert Zielinformation, neues Textfeld für Notizen zum Ziel hinzugefügt
 - v1.3.4
   - automatisches sichern einer Runde, wiederherstellen einer Runde falls App durch iOS beendet wurde 
+- v1.3.5
+  - verbesserte statistische Auswertung, Auswertung nach Zielentfernung hinzugefügt
+
 
 ## Wie geht's weiter mit der App?
 
