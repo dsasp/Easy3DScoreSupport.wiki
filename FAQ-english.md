@@ -80,9 +80,13 @@ You do not need a 3D course. You can start an event w/o a course.
 </p>
 <p>
 A course contains additional useful information which is included in your event if you select the course for the event. Some information is shown during the event, other - like course name and target distance - is also stored as part of event result in event history. 
-<br>
-A course can include target information. You can capture description and distance for every target. If provided, target description is shown on the target scoring screen, distance is only a tap away. Target distance is also included in event statistics. 
-<br>
+</p>
+<p>
+A course can include target information. Target information consists of a description (e.g. Grizzly), a distance, and notes for every target. If provided, target description is shown on the target scoring screen, distance and notes are only a tap away. Tap on 'Target #' to view/edit target information. This allows to capture/edit target information during an event (if a course was selected for the event).
+</p>
+<p>
+Target distance is included in event statistics, and is used to compile distance-based statistics. 
+<br><br>
 See below for instructions how to capture target information. 
 </p>
 <p>
