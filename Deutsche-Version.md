@@ -29,7 +29,7 @@ Fragen/Antworten in diesem Wiki werden bei Bedarf aktualisiert und können desha
 
 Für [Häufig gestellte Fragen hier klicken](https://github.com/dsasp/Easy3DScoreSupport/wiki/FAQ-deutsch). 
 
-## Versionen
+# Versionen
 - v1.0.0 erste Version, verfügbar im App Store
 - v1.0.1 Fehler korrigiert
 - v1.0.2 Fehler korrigiert
@@ -80,7 +80,7 @@ Für [Häufig gestellte Fragen hier klicken](https://github.com/dsasp/Easy3DScor
   - verbesserte statistische Auswertung, Auswertung nach Zielentfernung hinzugefügt
 
 
-## Wie geht's weiter mit der App?
+# Wie geht's weiter mit der App?
 
 Ich arbeite weiter an Verbesserungen von Easy3DScore. Die Erstellung und Unterstützung der App findet in meiner Freizeit
 statt. Antworten, Verbesserungen oder Fehlerbehebungen können deshalb manchmal etwas länger dauern.
