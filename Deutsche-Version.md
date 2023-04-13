@@ -18,22 +18,6 @@ Die App läuft auf iOS Geräten ab iOS 15.5, ist aber für iPhones optimiert. Qu
 
 Es wird keine Internetverbindung benötigt. Hilfe ist in die App integriert.
 
-## Parcours Verzeichnis
-
-**ACHTUNG: Das Verzeichnis ist ein Experiment. Es ist in der gegenwärtigen Form schwierig zu nutzen da der Download der Parcours Dateien mit einem iPhone leider nicht ganz trivial ist. Es ist (mir) noch nicht klar wie es damit weitergeht.**
-
-Die App erlaubt das Erstellen von 3D Parcours. Parcours können mit Anderen geteilt werden, du kannst aber auch fertige Parcours importieren.
-
-Das Parcoursverzeichnis soll eine Möglichkeit bieten Parcours Dateien auch dir unbekannten Bogenschützen zugänglich zu machen. Die Parcours Dateien können dann aus dem Verzeichnis heruntergeladen werden. Um diese zu verwenden musst du wissen wie Dateien aus dem Internet auf dein iPhone/iCloud Drive geladen werden. Von dort kannst du sie mit der App importieren. Die Dateien funktionieren nur mit der Easy3DScore App.
-
-**Das Verzeichnis ist auf deine Mithilfe angewiesen.** Schicke deine Parcours an die in der App aufgeführte e-Mail Adresse (auf der Startseite auf das i-Symbol tippen). Verwende die Teilen Funktion in der App um den Parcours per E-Mail an mich zu schicken. Ich lade diesen dann ins Parcoursverzeichnis hoch. **Bitte unbedingt PLZ und Land im Parcours eintragen**, das erleichtert später das Finden von Parcours im Verzeichnis.
-
-[Hier gehts zum Download der Parcours Dateien](https://github.com/dsasp/Easy3DScoreSupport/wiki/Parcours-Directory-(Test)) 
-
-Das Parcoursverzeichnis wurde gerade erst eingerichtet. Es ist z.Zt. nur ein Beispiel drin.
-
-**Rechtlicher Hinweis:** Du erklärst dich damit einverstanden, dass von dir an mich geschickte Parcours für den öffentlichen Download im Parcours Verzeichnis angeboten werden. Für durch heruntergeladene Dateien verursachte Schäden bin ich nicht haftbar. 
-
 
 ## Link zum App Store 
 
