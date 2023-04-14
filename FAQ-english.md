@@ -85,7 +85,7 @@ A course contains additional useful information which is associated with an even
 A course can include target information. Target information consists of a description (e.g. Grizzly), a distance, and notes for every target. If provided, target description is shown on the target scoring screen, distance and notes are only a tap away. Tap on 'Target #' to view/edit target information. This allows to capture/edit target information during an event (if a course was selected for the event). Target distance, if provided, is included in event statistics and used to create distance-based statistics. 
 </p>
 <p>
-<b>Hint:</b> Courses are not only useful for 3D archery, but are also useful when shooting indoor targets. Create a course, add a target for every end and include target distance information. Use the course for your indoor shots to get additional statistics by target distance.
+<b>Hint:</b> Courses are not only useful for 3D archery, but are also useful when shooting targets. Create a course, add a target for every end and include target distance information. Use the course for your indoor/outdoor target shots to get additional statistics by target distance.
 </p>
 <br>
 See below for instructions how to capture target information. 
@@ -158,7 +158,7 @@ Course import does never replace an existing courses. A new course is created fo
 </p>
 
 
-<h2>How to add target information to a 3D course?</h2>
+<h2>How to add target information to a course?</h2>
 <p>
 Target information consists of target description and target distance. Description (e.g. Buffalo) is shown below 'Target #' on the target scoring screen. Distance is shown when tapping on 'Target #'.
 </p>
