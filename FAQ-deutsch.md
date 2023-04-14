@@ -119,9 +119,9 @@ Die Beschreibung wird während der Runde bei der Wertung des Ziels angezeigt. Be
 <p>
 <b>Tipp:</b> Ein Parcours ist nicht nur für eine 3D Runde nützlich. Du kannst einen Parcours auch beim Schiessen auf Scheiben einsetzen. Lege eine Parcours an und füge ein Ziel pro Pfeilgruppe hinzu. Gibt die Entfernung des Ziel ein. Wenn du den Parcours jetzt für eine Indoor Runde verwendest bekommst du zusätzlich eine Auswertung der Treffer nach Entfernung.
 </p>
-<br><br>
+<p>
 Hilfe zum definieren von Zielinformation findest du unten.
-
+</p>
 <p>
 Du kannst einen von dir erstellte Parcours mit Freunden teilen, oder einen Parcours importieren den jemand geteilt hat.
 Erstelle einen Parcours mit Zielinformation und teile ihn mit Freunden. Diese können den Parcours importieren und dann für ihre Runden verwenden. 
