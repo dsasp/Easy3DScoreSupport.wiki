@@ -94,7 +94,7 @@ Capture course data and target information, then share the course with friends. 
 </p>
 
 
-<h2>How do I create/edit a 3D course?</h2>
+<h2>How do I create/edit a course?</h2>
 <p>
 You can create a new course either from the start screen or from the course selection list
 when starting a new event. Edit is possible from start screen only.
@@ -114,7 +114,7 @@ Adding course is optional. No course is need to start an event.
 </b>
 </p>
 
-<h2>How to share/import a 3D course?</h2>
+<h2>How to share/import a course?</h2>
 <p>
 You can share a course with others, or import courses shared by others. 
 </p>
