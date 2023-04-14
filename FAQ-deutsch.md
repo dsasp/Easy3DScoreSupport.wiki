@@ -6,7 +6,7 @@ Information zur App und aktuelle Antworten auf häufig gestellte Fragen (FAQs) f
 im <a href="https://github.com/dsasp/Easy3DScoreSupport/wiki/Deutsche-Version">Easy3DScore Wiki</a>.
 </p>
 
-<h2>Wie starte ich eine 3D Runde?</h2>
+<h2>Wie starte ich eine Runde?</h2>
 
 <ul>
 <li>gehe zum Startbildschirm</li>
@@ -81,7 +81,7 @@ Um alle Details zu den Wertungsarten zu sehen
 </ul>
 
 <p>
-Die Liste enthält eine Reihe bekannter 3D Wertungsarten.
+Die Liste enthält eine Reihe bekannter Wertungsarten.
 </p>
 <p>
 <b>Alle Wertungsarten können von dir angepasst werden. Neue Wertungsarten können hinzugefügt werden.</b>
