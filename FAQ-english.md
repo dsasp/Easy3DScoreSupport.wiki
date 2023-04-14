@@ -87,9 +87,9 @@ A course can include target information. Target information consists of a descri
 <p>
 <b>Hint:</b> Courses are not only useful for 3D archery, but are also useful when shooting targets. Create a course, add a target for every end and include target distance information. Use the course for your indoor/outdoor target shots to get additional statistics by target distance.
 </p>
-<br>
+<p>
 See below for instructions how to capture target information. 
-<br>
+</p>
 <p>
 You can share a course with others, or import courses shared by others. 
 Capture course data and target information, then share the course with friends. They can import the course and use it for their events.
