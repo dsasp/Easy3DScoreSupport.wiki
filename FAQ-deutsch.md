@@ -20,7 +20,7 @@ Tippe auf eine Zeile um eine Einstellung anzupassen.
 <li>füge Schützen zu deiner Runde hinzu (*)</li>
 <li>wähle eine Wertungsart oder verwende die voreingestellte Wertungsart (**)</li>
 <li>wähle einen Parcours oder starte die Runde ohne Parcours</li>
-<li>du kannst ggfs. die Erweiterten Einstellungen anpassen, die Standardeinstellung ist aber OK</li>
+<li>passe die Erweiterten Einstellungen an oder verwende die Standardeinstellungen</li>
 <li>tippe auf 'Runde starten'</li>
 </ul>
 <p>
