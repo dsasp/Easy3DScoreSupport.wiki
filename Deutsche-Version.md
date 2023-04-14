@@ -7,7 +7,9 @@ Die App enthält einige vordefinierter Wertungsarten für 3D Bogenschützen (IFA
 
 Enthaltene Wertungsarten können angepasst werden. Neue Wertungsarten können bei Bedarf ganz einfach hinzugefügt werden. Damit kann die App für die Dokumentation von Ergebnissen mit nahezu beliebigen Wertungsarten eingesetzt werden.
 
-Erstelle dir einen Parcours in der App. Du kannst Name, Anschrift und Information zu Zielen (Beschreibung, Entfernung, Notizen) des Parcours erfassen. Der Parcours kann aus der App geteilt werden. Die App unterstützt auch das Importieren von Parcours. Damit kannst du von Anderen erstellte Parcours in die App laden und verwenden. 
+Erstelle dir einen Parcours in der App. Du kannst Name, Anschrift und Information zu Zielen (Beschreibung, Entfernung, Notizen) des Parcours erfassen. Der Parcours kann aus der App geteilt werden. Die App unterstützt auch das Importieren von Parcours. Damit kannst du von Anderen erstellte Parcours in die App laden und verwenden.
+
+Die App erstellt detaillierte Auswertungen der Treffer pro Schütze. Auswertungen erfolgen nach Trefferzone, Ziel, und Entfernung. Die Auswertung nach Entfernung benötigt einen Parcours in dem Zielentfernungen hinterlegt sind.
 
 Ergebnisse einer Runde können dauerhaft gespeichert werden. Eine Zusammenfassung der Ergebnisse einer Runde kann als PDF Datei exportiert und/oder mit Freunden geteilt werden.
 
