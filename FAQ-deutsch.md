@@ -110,16 +110,16 @@ Siehe Fragen/Antworten unten für weitergehende Information zu 'Neu' / 'Bearbeit
 Du brauchst keinen Parcours um eine Runde zu starten. Das geht auch ohne. 
 </p>
 <p>
-Ein Parcours kann aber zusätzliche, nützliche Information welche in die Runde übernommen wird enthalten. Der Name des Parcours wird z.B. mit den Ergebnissen gespeichert wenn du die Runde sicherst. Damit kannst du später nachvollziehen wo die Runde war.
+Ein Parcours kann aber zusätzliche, nützliche Information welche in die Runde übernommen wird enthalten. Der Name des Parcours wird z.B. mit den Ergebnissen gespeichert wenn du die Runde sicherst. Damit kannst du später nachvollziehen wo die Runde war. Sind Entfernungen für Ziele im Parcours enthalten werden diese für eine zusätzliche statistische Auswertung der Treffer nach Entfernung verwendet.
 </p>
 <p>
-Ein Parcours kann - sofern definiert - Information zu Zielen enthalten. Für jedes Ziel kann eine Beschreibung, die Entfernung und eine Notiz eingegeben werden. 
+Ein Parcours kann Information zu Zielen enthalten. Für jedes Ziel kannst du eine Beschreibung, die Entfernung und Notizen eingeben. 
 </p>
 <p>
-Die Beschreibung (z.B. Hirsch) wird während der Runde bei der Wertung des Ziels angezeigt. Beschreibung, Entfernung und die Notiz können durch tippen auf 'Ziel #' angezeigt und bearbeitet werden. Damit kannst du Zielinformation auch während der Runde erfassen/bearbeiten. Voraussetzung ist dass der Parcours für die Runde ausgewählt wurde.
+Die Beschreibung (z.B. Hirsch) wird während der Runde bei der Wertung des Ziels angezeigt. Beschreibung, Entfernung und die Notizen können durch tippen auf 'Ziel #' angezeigt und bearbeitet werden. Damit kannst du Zielinformation auch während der Runde erfassen/bearbeiten. Voraussetzung ist dass der Parcours für die Runde ausgewählt wurde.
 </p>
 <p>
-Die Zielentfernung ist auch in den Ergebnissen für die Runde enthalten. Sofern Entfernungen angegeben wurden enthalten die Ergebnisse der Runde auch eine Auswertung nach Entfernung.
+Die Zielentfernung ist auch in den Ergebnissen für die Runde enthalten. Sofern Entfernungen angegeben wurden enthalten die Ergebnisse der Runde auch eine statistische Auswertung nach Entfernung.
 <br><br>
 Hilfe zum definieren von Zielinformation findest du unten.
 </p>
