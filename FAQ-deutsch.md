@@ -110,16 +110,16 @@ Siehe Fragen/Antworten unten für weitergehende Information zu 'Neu' / 'Bearbeit
 Du brauchst keinen Parcours um eine Runde zu starten. Das geht auch ohne. 
 </p>
 <p>
-Ein Parcours kann aber zusätzliche, nützliche Information welche in die Runde übernommen wird enthalten. Der Name des Parcours wird z.B. mit den Ergebnissen gespeichert wenn du die Runde sicherst. Damit kannst du später nachvollziehen wo die Runde war. Sind Entfernungen für Ziele im Parcours enthalten werden diese für eine zusätzliche statistische Auswertung der Treffer nach Entfernung verwendet.
+Ein Parcours kann aber zusätzliche, nützliche Information welche in die Runde übernommen wird enthalten. Der Name des Parcours wird z.B. mit den Ergebnissen gespeichert wenn du die Runde sicherst. Damit kannst du später nachvollziehen wo die Runde war.
 </p>
 <p>
-Ein Parcours kann Information zu Zielen enthalten. Für jedes Ziel kannst du eine Beschreibung, die Entfernung und Notizen eingeben. 
+Ein Parcours kann Information zu Zielen enthalten. Zielinformation besteht aus einer Beschreibung (z.B. Hirsch), der Entfernung und Notizen. 
+Die Beschreibung wird während der Runde bei der Wertung des Ziels angezeigt. Beschreibung, Entfernung und die Notizen können durch tippen auf 'Ziel #' angezeigt und bearbeitet werden. Damit kannst du Zielinformation auch während der Runde erfassen/bearbeiten. Voraussetzung ist dass der Parcours für die Runde ausgewählt wurde. Die Zielentfernung, sofern vorhanden, wird in das Rundenergebnis übernommen. Sind Entfernungen angegeben enthält das Ergebnisse auch eine zusätzliche Auswertung nach Entfernung.
 </p>
 <p>
-Die Beschreibung (z.B. Hirsch) wird während der Runde bei der Wertung des Ziels angezeigt. Beschreibung, Entfernung und die Notizen können durch tippen auf 'Ziel #' angezeigt und bearbeitet werden. Damit kannst du Zielinformation auch während der Runde erfassen/bearbeiten. Voraussetzung ist dass der Parcours für die Runde ausgewählt wurde.
+<b>Tipp:</b> Ein Parcours ist nicht nur für eine 3D Runde nützlich. Du kannst einen Parcours auch beim Schiessen auf Scheiben einsetzen. Lege eine Parcours an und füge eine Ziel pro Pfeilgruppe hinzu. Gibt auch die Entfernung an. Wenn du den Parcours jetzt für eine Indoor Runde verwendest bekommst du zusätzlich eine Auswertung der Treffer nach Entfernung.
 </p>
-<p>
-Die Zielentfernung ist auch in den Ergebnissen für die Runde enthalten. Sofern Entfernungen angegeben wurden enthalten die Ergebnisse der Runde auch eine statistische Auswertung nach Entfernung.
+
 <br><br>
 Hilfe zum definieren von Zielinformation findest du unten.
 </p>
