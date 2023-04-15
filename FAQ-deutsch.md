@@ -114,7 +114,7 @@ Ein Parcours kann aber zusätzliche, nützliche Information welche in die Runde 
 </p>
 <p>
 Ein Parcours kann Information zu Zielen enthalten. Zielinformation besteht aus einer Beschreibung (z.B. Hirsch), der Entfernung und Notizen. 
-Die Beschreibung wird automatisch während der Runde auf dem Bildschirm für die Treffereingabe angezeigt. Durch tippen auf 'Ziel #' kann die Zielinformation komplett angezeigt und bearbeitet werden, d.h. du kannst Zielinformation auch während der Runde bearbeiten. Voraussetzung ist dass ein Parcours für die Runde ausgewählt wurde. Zielentfernung, sofern vorhanden, wird in das Ergebnis der Runde übernommen. Sind Entfernungen angegeben erfolgt eine zusätzliche Auswertung nach Entfernung.
+Die Beschreibung wird automatisch während der Runde auf dem Bildschirm für die Treffereingabe angezeigt. Durch tippen auf 'Ziel #' kann die Zielinformation komplett angezeigt und bearbeitet werden, d.h. du kannst Zielinformation auch während der Runde bearbeiten. Voraussetzung ist dass ein Parcours für die Runde ausgewählt wurde. Zielentfernung, sofern vorhanden, wird in das Ergebnis der Runde übernommen. Sind Entfernungen angegeben erfolgt eine zusätzliche Auswertung der Treffer nach Entfernung.
 </p>
 <p>
 <b>Tipp:</b> Ein Parcours ist nicht nur für eine 3D Runde nützlich. Du kannst einen Parcours auch beim Schiessen auf Scheiben einsetzen. Lege einen Parcours an und füge ein Ziel pro Passe hinzu. Gibt die Entfernung für jedes Ziel (jede Passe) ein. Wenn du den Parcours jetzt für eine Scheiben-Runde verwendest bekommst du eine Auswertung der Treffer nach Entfernung.
