@@ -234,7 +234,7 @@ in der Runde erscheint darunter. Die Liste zeigt den Namen und die Punktzahl des
 </ul>
 
 <p>
-<b>Falls du in den Erweiterten Einstellungen für die Runde (s.u.) 'Automatisch zum nächsten Ziel wechseln' gewählt hast wechselt die App automatisch zum nächsten Ziel sobald alle Schützen gewertet wurde.</b> 
+Falls du in den Erweiterten Einstellungen für die Runde (s.u.) 'Automatisch zum nächsten Ziel wechseln' gewählt hast wechselt die App zum nächsten Ziel sobald alle Schützen gewertet wurde. 
 </p>
 
 
