@@ -80,6 +80,8 @@ Für [Häufig gestellte Fragen hier klicken](https://github.com/dsasp/Easy3DScor
   - automatisches sichern einer Runde, wiederherstellen einer Runde falls App durch iOS beendet wurde 
 - v1.3.5
   - verbesserte statistische Auswertung, Auswertung nach Zielentfernung hinzugefügt
+- V1.3.6
+  - kleine Anpassungen der Benutzeroberfläche, eingebaute Hilfe aktualisiert
 
 
 # Wie geht's weiter mit der App?
