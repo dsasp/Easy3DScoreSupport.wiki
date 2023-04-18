@@ -80,6 +80,8 @@ Click here for [Frequently Asked Questions](https://github.com/dsasp/Easy3DScore
   - autosave event state, support restore/resume event if app was terminated by iOS
 - v1.3.5
   - improved event stats, distance-based stats added 
+- v1.3.6
+  - minor user interface improvements, built-in FAQs updated
 
 # Outlook
 
