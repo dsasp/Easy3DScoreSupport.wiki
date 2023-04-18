@@ -234,8 +234,7 @@ in der Runde erscheint darunter. Die Liste zeigt den Namen und die Punktzahl des
 </ul>
 
 <p>
-<b>Du kannst nicht zum nächsten Ziel wechseln solange nicht alle Schützen gewertet wurden.</b> 
-Falls eine Schütze ein Ziel nicht schiesst musst du das Ziel als Fehlschuss werten.
+<b>Falls du in den Erweiterten Einstellungen für die Runde (s.u.) 'Automatisch zum nächsten Ziel wechseln' gewählt hast wechselt die App automatisch zum nächsten Ziel sobald alle Schützen gewertet wurde.</b> 
 </p>
 
 
@@ -246,12 +245,10 @@ Damit kannst du Ergebnisse von vorherigen Zielen kontrollieren bzw. korrigieren,
 </p>
 Wechsel zum nächsten Ziel
 <ul>
-<li>tippe auf den Text 'Ziel # >' in der rechten oberen Ecke</li>
 <li>tippe auf den blauen Pfeil mit der Nummer des nächsten Ziels</li>
 </ul>
 Wechsel zum vorherigen Ziel
 <ul>
-<li>tippe auf den Text '< Ziel #' in der linken oberen Ecke</li>
 <li>tippe auf den blauen Pfeil mit der Nummer des vorherigen Ziels</li>
 </ul>
 
