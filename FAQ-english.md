@@ -256,12 +256,10 @@ You can move between targets at any time. Useful to review/update scores of prev
 </p>
 Moving forward to next target
 <ul>
-<li>tap on text 'Target # >' in top right corner, or</li>
 <li>tap on the blue arrow showing the number of next target</li>
 </ul>
 Moving backward to previous target
 <ul>
-<li>tap on text '< Target #' in top left corner, or</li>
 <li>tap on the blue arrow showing the number of previous target</li>
 </ul>
 

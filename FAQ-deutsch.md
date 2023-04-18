@@ -246,12 +246,10 @@ Damit kannst du Ergebnisse von vorherigen Zielen kontrollieren bzw. korrigieren,
 </p>
 Wechsel zum nächsten Ziel
 <ul>
-<li>tippe auf den Text 'Ziel # >' in der rechten oberen Ecke</li>
 <li>tippe auf den blauen Pfeil mit der Nummer des nächsten Ziels</li>
 </ul>
 Wechsel zum vorherigen Ziel
 <ul>
-<li>tippe auf den Text '< Ziel #' in der linken oberen Ecke</li>
 <li>tippe auf den blauen Pfeil mit der Nummer des vorherigen Ziels</li>
 </ul>
 
