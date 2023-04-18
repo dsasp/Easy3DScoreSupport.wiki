@@ -246,8 +246,7 @@ Every row has archer's name and archer's score for the target.
 </ul>
 
 <p>
-<b>You cannot move on to next target unless scores for all archers have been entered.</b> 
-In case an archers wants to skip a target, you need to score the target as 'miss'.
+Use Extended Setting (see below) 'Automatic target switch' if you want the app to automatically switch to next target when scoring is completed, i.e. score for all archers has been set.
 </p>
 
 <h2>How do I move to next/previous target?</h2>
@@ -256,12 +255,10 @@ You can move between targets at any time. Useful to review/update scores of prev
 </p>
 Moving forward to next target
 <ul>
-<li>tap on text 'Target # >' in top right corner, or</li>
 <li>tap on the blue arrow showing the number of next target</li>
 </ul>
 Moving backward to previous target
 <ul>
-<li>tap on text '< Target #' in top left corner, or</li>
 <li>tap on the blue arrow showing the number of previous target</li>
 </ul>
 
