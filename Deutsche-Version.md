@@ -82,6 +82,8 @@ Für [Häufig gestellte Fragen hier klicken](https://github.com/dsasp/Easy3DScor
   - verbesserte statistische Auswertung, Auswertung nach Zielentfernung hinzugefügt
 - V1.3.6
   - kleine Anpassungen der Benutzeroberfläche, eingebaute Hilfe aktualisiert
+- V1.4.0
+  - Trefferauswertung für Ziele zeigt jetzt auch die Wertung der einzelnen Pfeile.
 
 
 # Wie geht's weiter mit der App?
