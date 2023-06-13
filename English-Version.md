@@ -82,6 +82,8 @@ Click here for [Frequently Asked Questions](https://github.com/dsasp/Easy3DScore
   - improved event stats, distance-based stats added 
 - v1.3.6
   - minor user interface improvements, built-in FAQs updated
+- v1.4.0
+  - improved target stats, added scores for individual arrows per target
 
 # Outlook
 
