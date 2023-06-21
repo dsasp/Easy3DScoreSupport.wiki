@@ -426,6 +426,18 @@ Die bei Installation in der App vorhandenen Wertungsarten können wiederhergeste
 <li>tippe auf 'Bearbeiten', dann 'Zurücksetzen' und bestätige den Vorgang</li>
 </ul>
 
+<h2>Kann ich die App-Entwicklung durch eine Spende unterstützen?</h2>
+<p>
+Die App ist kostenlos ohne funktional Einschränkungen im App Store verfügbar. Wenn dir die App gefällt kannst du etwas spenden um die Entwicklungsarbeit zu unterstützen 
+<ul>
+<li>Gehe zum Startbildschirm und tippe auf das i-Symbol (Buchstabe i in einem Kreis).</li>
+<li>Tippe auf 'Möchtest du die App-Entwicklung unterstützen?', ein neuer Bildschirm öffnet sich.</li>
+<li>Wähle einen Spendenbetrag. Bestätige den In-App-Kauf.</li>
+</ul>
+Hinweis: Die App zeigt von Zeit zu Zeit einen Dialog ob du spenden möchtest. Der Zeitpunkt hängt von der Nutzung der App ab.
+Wähle 'Spenden' wenn du spenden möchtest, wähle 'Später erinnern' um den Dialog zu schliessen (er erscheint zu einem späteren Zeitpunkt wieder), oder wähle 'Nein Danke' um den Dialog nicht wieder anzuzeigen.
+</p>
+
 <h2>Ich habe noch Fragen zur App. Wo bekomme ich Antworten?</h2>
 <p>
 Verwende die Kontakt E-Mail in der App für deine Fragen oder Kommentare zur App. 
@@ -435,5 +447,5 @@ Dort findest du die Kontakt E-Mail.
 
 <h2>Was ist mit Datenschutz?</h2>
 <p>
-Alle Daten werden lokal auf dem Gerät gespeichert. Diese können vom Nutzer jederzeit gelöscht werden. Mit der Deinstallation der App werden alle Nutzerdaten gelöscht. Es gibt keinen automatisierten Austausch von Daten mit anderen Geräten. Ausgewählte Daten können aber vom Nutzer manuell auf andere Geräte übertragen werden. Die App greift nicht auf das Internet zu und legt Daten nur lokal ab.
+Alle Daten werden lokal auf dem Gerät gespeichert. Diese können vom Nutzer jederzeit gelöscht werden. Mit der Deinstallation der App werden alle Nutzerdaten gelöscht. Es gibt keinen automatisierten Austausch von Daten mit anderen Geräten. Ausgewählte Daten können aber vom Nutzer manuell auf andere Geräte übertragen werden. Die App benötigt kein Internet.
 </p>
