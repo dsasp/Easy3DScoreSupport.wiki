@@ -454,7 +454,7 @@ The app is available for free w/o any restrictions. If you like the app and want
 <li>Tap on 'Want to support development?', this will open a new screen</li>
 <li>Tap on the amount you want to donate. Confirm in-app-purchase.</li>
 </ul>
-App will automatically display a dialog asking for a donation from time-to-time (depending on app usage). Select 'Donate' to donate, select 'Remind me later' to close the dialog (it will show again after some time), or select 'No thanks' to prevent further reminders. 
+Note: App does automatically display a dialog asking for a donation from time-to-time (timing depends on app usage). Select 'Donate' to donate, select 'Remind me later' to close the dialog (it will show again after some time), or select 'No thanks' to prevent the dialog from showing again. 
 </p>
 
 <h2>More questions?</h2>
