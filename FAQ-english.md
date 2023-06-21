@@ -446,7 +446,7 @@ You can restore built-in scoring systems. <b>This resets your changes and remove
 <li>tap on the 'Reset' icon in top right corner and confirm reset</li>
 </ul>
 
-<h2>I want to donate to support development</h2>
+<h2>How can I donate to support development?</h2>
 <p>
 The app is available for free w/o any restrictions. If you like the app and want to donate to support development
 <ul>
