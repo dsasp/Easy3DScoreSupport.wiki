@@ -446,6 +446,17 @@ You can restore built-in scoring systems. <b>This resets your changes and remove
 <li>tap on the 'Reset' icon in top right corner and confirm reset</li>
 </ul>
 
+<h2>I want to donate to support development</h2>
+<p>
+The app is available for free w/o any restrictions. If you like the app and want to donate to support development
+<ul>
+<li>Go to the start screen and tap on the i-symbol (letter i in a circle)</li>
+<li>Tap on 'Want to support development?', this will open a new screen</li>
+<li>Tap on the amount you want to donate. Confirm in-app-purchase.</li>
+</ul>
+App will automatically display a dialog asking for a donation from time-to-time (depending on app usage). Select 'Donate' to donate, select 'Remind me later' to close the dialog (it will show again after some time), or select 'No thanks' to prevent further reminders. 
+</p>
+
 <h2>More questions?</h2>
 <p>
 Use the contact email in the app for app related questions or feedback.
@@ -455,5 +466,5 @@ contact information is shown.
 
 <h2>What about privacy?</h2>
 <p>
-All data is stored locally on the device. User can delete data at any time. Removing the app does erase all user data. There is no automated transfer of data to other devices, but user can manually transfer selected data to other devices. App does not access the internet and stores all data on the device.
+All data is stored locally on the device. User can delete data at any time. Removing the app does erase all user data. There is no automated transfer of data to other devices, but user can manually transfer selected data to other devices. App does not require internet access.
 </p>
