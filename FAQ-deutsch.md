@@ -434,8 +434,8 @@ Die App ist kostenlos ohne funktional Einschränkungen im App Store verfügbar. 
 <li>Tippe auf 'Möchtest du die App-Entwicklung unterstützen?', ein neuer Bildschirm öffnet sich.</li>
 <li>Wähle einen Spendenbetrag. Bestätige den In-App-Kauf.</li>
 </ul>
-Hinweis: Die App zeigt von Zeit zu Zeit einen Dialog ob du spenden möchtest. Der Zeitpunkt hängt von der Nutzung der App ab.
-Wähle 'Spenden' wenn du spenden möchtest, wähle 'Später erinnern' um den Dialog zu schliessen (er erscheint zu einem späteren Zeitpunkt wieder), oder wähle 'Nein Danke' um den Dialog nicht wieder anzuzeigen.
+Hinweis: Die App zeigt von Zeit zu Zeit einen Dialog mit dem Hinweis auf eine Spende zur Unterstützung der App-Entwicklung. Der Zeitpunkt hängt von der Nutzung der App ab.
+Wähle 'Spenden' wenn du spenden möchtest, wähle 'Später erinnern' um den Dialog zu schliessen und zu einem späteren Zeitpunkt wieder anzuzeigen, oder wähle 'Nein Danke' um den Dialog dauerhaft zu unterdrücken.
 </p>
 
 <h2>Ich habe noch Fragen zur App. Wo bekomme ich Antworten?</h2>
