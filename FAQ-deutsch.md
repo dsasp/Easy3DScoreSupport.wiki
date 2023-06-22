@@ -430,7 +430,7 @@ Die bei Installation in der App vorhandenen Wertungsarten können wiederhergeste
 <p>
 Die App ist kostenlos ohne funktional Einschränkungen im App Store verfügbar. Wenn dir die App gefällt kannst du etwas spenden um die Entwicklungsarbeit zu unterstützen 
 <ul>
-<li>Gehe zum Startbildschirm und tippe auf das i-Symbol (Buchstabe i in einem Kreis).</li>
+<li>Gehe zum Startbildschirm und tippe auf 'Info'.</li>
 <li>Tippe auf 'Möchtest du die App-Entwicklung unterstützen?', ein neuer Bildschirm öffnet sich.</li>
 <li>Wähle einen Spendenbetrag. Bestätige den In-App-Kauf.</li>
 </ul>
@@ -441,8 +441,7 @@ Wähle 'Spenden' wenn du spenden möchtest, wähle 'Später erinnern' um den Dia
 <h2>Ich habe noch Fragen zur App. Wo bekomme ich Antworten?</h2>
 <p>
 Verwende die Kontakt E-Mail in der App für deine Fragen oder Kommentare zur App. 
-Gehe zum Startbildschirm und tippe auf das i-Symbol (Buchstabe i in einem Kreis).
-Dort findest du die Kontakt E-Mail. 
+Gehe zum Startbildschirm und tippe auf 'Info'. Information über die App und die Kontakt E-Mail wird angezeigt. 
 </p>
 
 <h2>Was ist mit Datenschutz?</h2>
