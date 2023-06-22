@@ -450,7 +450,7 @@ You can restore built-in scoring systems. <b>This resets your changes and remove
 <p>
 The app is available for free w/o any restrictions. If you like the app and want to donate to support development
 <ul>
-<li>Go to the start screen and tap on the i-symbol (letter i in a circle)</li>
+<li>Go to the start screen and tap on 'About'</li>
 <li>Tap on 'Want to support development?', this will open a new screen</li>
 <li>Tap on the amount you want to donate. Confirm in-app-purchase.</li>
 </ul>
@@ -460,8 +460,7 @@ Note: App does automatically display a dialog asking for a donation from time-to
 <h2>More questions?</h2>
 <p>
 Use the contact email in the app for app related questions or feedback.
-Go to the start screen and tap on the i-symbol (letter i in a circle),
-contact information is shown.
+Go to the start screen and tap on 'About', app details including contact information are shown.
 </p>
 
 <h2>What about privacy?</h2>
