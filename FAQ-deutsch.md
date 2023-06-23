@@ -428,7 +428,7 @@ Die bei Installation in der App vorhandenen Wertungsarten können wiederhergeste
 
 <h2>Kann ich die App-Entwicklung durch eine Spende unterstützen?</h2>
 <p>
-Die App ist kostenlos ohne funktional Einschränkungen im App Store verfügbar. Wenn dir die App gefällt kannst du etwas spenden um die Entwicklungsarbeit zu unterstützen 
+Die App ist kostenlos ohne funktionale Einschränkungen im App Store verfügbar. Wenn Dir die App gefällt kannst Du etwas spenden um die Entwicklungsarbeit zu unterstützen. 
 <ul>
 <li>Gehe zum Startbildschirm und tippe auf 'Info'.</li>
 <li>Tippe auf 'Möchtest du die App-Entwicklung unterstützen?', ein neuer Bildschirm öffnet sich.</li>
