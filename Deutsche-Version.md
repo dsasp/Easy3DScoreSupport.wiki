@@ -84,6 +84,8 @@ Für [Häufig gestellte Fragen hier klicken](https://github.com/dsasp/Easy3DScor
   - kleine Anpassungen der Benutzeroberfläche, eingebaute Hilfe aktualisiert
 - V1.4.0
   - Trefferauswertung für Ziele zeigt jetzt auch die Wertung der einzelnen Pfeile.
+- V1.5.0
+  - Möglichkeit die App-Entwicklung über eine freiwillige Spende zu unterstützen (verwendet In-App-Käufe). App ist weiterhin kostenlos.
 
 
 # Wie geht's weiter mit der App?
