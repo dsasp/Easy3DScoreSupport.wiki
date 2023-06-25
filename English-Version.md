@@ -84,6 +84,8 @@ Click here for [Frequently Asked Questions](https://github.com/dsasp/Easy3DScore
   - minor user interface improvements, built-in FAQs updated
 - v1.4.0
   - improved target stats, added scores for individual arrows per target
+- v1.5.0
+  - introduce in-app-purchases for donation, app remains free w/o functional restrictions
 
 # Outlook
 
