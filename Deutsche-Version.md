@@ -85,7 +85,7 @@ Für [Häufig gestellte Fragen hier klicken](https://github.com/dsasp/Easy3DScor
 - V1.4.0
   - Trefferauswertung für Ziele zeigt jetzt auch die Wertung der einzelnen Pfeile.
 - V1.5.0
-  - Möglichkeit die App-Entwicklung über eine freiwillige Spende zu unterstützen (verwendet In-App-Käufe). App ist weiterhin kostenlos.
+  - In-App-Käufe um App-Development mit einer freiwillige Spende zu unterstützen. App ist weiterhin kostenlos.
 
 
 # Wie geht's weiter mit der App?
@@ -100,4 +100,6 @@ Alle Daten werden lokal auf dem Gerät gespeichert. Diese können vom Nutzer jed
 Mit der Deinstallation der App werden alle Nutzerdaten gelöscht. 
 Es gibt keinen automatisierten Austausch von Daten mit anderen Geräten. 
 Ausgewählte Daten können aber vom Nutzer manuell auf andere Geräte übertragen werden oder in die App geladen werden.
-Die App greift nicht auf das Internet zu und legt Daten nur lokal ab.
+Die App benötigt keinen Internetzugriff *).
+
+*) Die App funktioniert auch offline. Die Verwendung von In-App-Käufen oder die In-App-Bewertung erfordert eine Internetverbindung.
