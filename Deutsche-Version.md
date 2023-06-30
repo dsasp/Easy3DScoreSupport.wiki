@@ -1,7 +1,7 @@
 # Was ist die Easy3DScore App?
 
-Eine einfache App für Bogenschützen. Verwende dein iPhone zur Dokumentation von Ergebnissen auf einem 3D Parcours oder
-beim Schiessen auf Scheiben im Freien oder in Hallen.
+Eine einfache App für Bogenschützen. Verwende dein Gerät zur Dokumentation und Auswertung von Ergebnissen auf einem 3D Parcours oder
+beim Schiessen auf Scheiben.
 
 Die App enthält einige vordefinierter Wertungsarten für 3D Bogenschützen (IFAA,DFBV,IBO,ASA) sowie Wertungsarten für das Schiessen auf Scheiben (WA,FITA,DFBV).
 
