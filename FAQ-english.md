@@ -298,6 +298,11 @@ Saving an event is done on the 'Event Exit' screen. Tap on 'Save' button to add 
 Note: event history is deleted when removing the app from your device.
 </p>
 
+<h2>How to search event history?</h2>
+<p>
+You can search event history. Open the event history, tug the list downwards to reveal a searchbar. Enter your search text, event records matching your search text are shown. Tap Cancel to end search. Search also works for deleting records from event history. Tap Edit and enter a search text to find specific records to be deleted from event history.
+</p>
+
 <h2>How do I share an event with friends?</h2>
 <p>
 You can share a summary report of an event from the event history. Only events stored in event history can be shared.
