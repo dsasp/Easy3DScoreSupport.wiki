@@ -287,6 +287,11 @@ Informationen über die Runde und Ergebnisse der Schützen werden angezeigt.
 Du kannst eine Runde vor dem Verlassen sichern. Die Daten der Runde werden dann lokal auf deinem Gerät gespeichert und können später analysiert werden. Zum Sichern der aktuellen Runde musst du vor dem Verlassen der Runde auf 'Sichern' tippen.
 </p>
 
+<h2>Kann ich gesicherte Runden durchsuchen?</h2>
+<p>
+Du kannst gesicherte Runden durchsuchen. Öffne die Übersicht der gesicherten Runden. Ziehe die Liste nach unten, um eine Suchleiste einzublenden. Gib deinen Suchtext ein. Abbrechen beendet die Suche. Die Suche funktioniert auch beim Löschen von gesicherten Runden. Tippe auf Bearbeiten und gib dann einen Suchtext ein.
+</p>
+
 <h2>Wie teile ich Ergebnisse einer Runde mit Freunden?</h2>
 <p>
 Du kannst eine gesicherten Runde mit Freunden teilen. Nur Runden die zuvor gesichert wurden können geteilt werden.
