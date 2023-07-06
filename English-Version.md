@@ -86,8 +86,9 @@ Click here for [Frequently Asked Questions](https://github.com/dsasp/Easy3DScore
   - improved target stats, added scores for individual arrows per target
 - v1.5.0
   - in-app-purchases for donation to support development, app remains free w/o functional restrictions
-- v1.5.1 (outlook, not yet released)
+- v1.5.1 
   - event history improvements. Include scoring system and archer scores in overview, search function added.
+  - bug in exported/shared event records (if more than 30 targets) fixes
 
 # Outlook
 
