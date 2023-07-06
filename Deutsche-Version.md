@@ -86,8 +86,9 @@ Für [Häufig gestellte Fragen hier klicken](https://github.com/dsasp/Easy3DScor
   - Trefferauswertung für Ziele zeigt jetzt auch die Wertung der einzelnen Pfeile.
 - V1.5.0
   - In-App-Käufe um App-Development mit einer freiwillige Spende zu unterstützen. App ist weiterhin kostenlos.
-- V1.5.1 (Ausblick, noch nicht verfügbar)
+- V1.5.1
   - Gesicherte Runden durchsuchbar, Wertungsart und Wertungen der Schützen werden jetzt in der Übersicht angezeigt.
+  - Fehler in exportierten/geteilten Runden mit mehr als 30 Zielen behoben.
 
 
 # Wie geht's weiter mit der App?
