@@ -292,6 +292,26 @@ Du kannst eine Runde vor dem Verlassen sichern. Die Daten der Runde werden dann 
 Du kannst gesicherte Runden durchsuchen. Öffne die Übersicht der gesicherten Runden. Ziehe die Liste nach unten, um eine Suchleiste einzublenden. Gib deinen Suchtext ein. Abbrechen beendet die Suche. Die Suche funktioniert auch beim Löschen von gesicherten Runden. Tippe auf Bearbeiten und gib dann einen Suchtext ein.
 </p>
 
+<h2>Kann ich eine gesichert Runde noch verändern?</h2>
+<p>
+Du kannst ausgewählte Daten einer gesicherten Runde nachträglich anpassen. Der Name einer gesicherten Runde, die Namen der Schützen und deren Bogeninformation können nachträglich verändert werden.
+
+</p>
+<ul>
+<li>gehe zum Startbildschirm, tippe auf 'Gesicherte Runden', eine Liste der gesicherten Runden wird angezeigt.</li>
+<li>tippe auf eine Zeile um Details einer Runde anzuzeigen und die Runde zu ändern</li>
+<li>tippe auf 'Bearbeiten'</li>
+<li>bearbeite zuerst die Schützen (falls gewünscht)</li>
+<ul>
+<li>tippe auf die Zeile mit dem Schützen</li>
+<li>gib einen neuen Namen und/oder neue Bogeninformation ein</li>
+<li>tippe auf 'Fertig' um die Änderungen zu übernehmen, 'Abbrechen' verwirft die Änderungen.</li>
+</ul>
+<li>gib einen neuen Namen für die Runde ein</li>
+<li>tippe auf 'Fertig' um alle Änderungen (auch die an Schützen) zu speichern, Abbrechen verwirft alle Änderungen.</li>
+</ul>
+
+
 <h2>Wie teile ich Ergebnisse einer Runde mit Freunden?</h2>
 <p>
 Du kannst eine gesicherten Runde mit Freunden teilen. Nur Runden die zuvor gesichert wurden können geteilt werden.
