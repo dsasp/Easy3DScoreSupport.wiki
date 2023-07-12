@@ -323,6 +323,7 @@ You can update selected subset of event properties in event history. Editable pr
 <ul>
 <li>go to the start screen, tap on Event History, a list of saved events is show</li>
 <li>tap on the event you want to update</li>
+<li>tap on Edit</li>
 <li>start with updating archer information</li>
 <ul>
 <li>tap on row of archer to be updated</li>
