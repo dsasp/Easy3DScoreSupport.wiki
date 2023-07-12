@@ -331,7 +331,7 @@ You can update selected subset of event properties in event history. Editable pr
 <li>tap Done to save changes, Cancel to discard.</li>
 </ul>
 <li>enter a new event name</li>
-<li>tap Done to save all changes, Cancel to discard.</li>
+<li>tap Done to save all changes (incl. updates to archers), Cancel to discard all changes.</li>
 </ul>
 
 
