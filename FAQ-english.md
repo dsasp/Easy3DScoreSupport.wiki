@@ -318,19 +318,18 @@ to what you get when exporting an event (see below).
 
 <h2>Can I update records in event history?</h2>
 <p>
-You can update selected subset of event properties in event history. Editable properties include name of the event, name of archers in the event, and archer's bow information.
+You can update selected event properties in event history. Editable properties include name of the event, name of archers in the event, and archer's bow information.
 </p>
 <ul>
 <li>go to the start screen, tap on Event History, a list of saved events is show</li>
-<li>tap on the event you want to update</li>
+<li>tap on the event you want to update, event details are shown</li>
 <li>tap on Edit</li>
-<li>start with updating archer information</li>
+<li>to change event name enter a new event name</li>
+<li>to update archer information tap on archer's row</li>
 <ul>
-<li>tap on row of archer to be updated</li>
 <li>enter new name and/or bow information</li>
-<li>tap Done to save changes, Cancel to discard.</li>
+<li>tap Done to accept changes, Cancel to discard.</li>
 </ul>
-<li>enter a new event name</li>
 <li>tap Done to save all changes (incl. updates to archers), Cancel to discard all changes.</li>
 </ul>
 
