@@ -13,8 +13,8 @@ Die App erstellt detaillierte Auswertungen der Treffer pro Schütze. Auswertunge
 
 Ergebnisse einer Runde können dauerhaft gespeichert werden. Eine Zusammenfassung der Ergebnisse einer Runde kann als PDF Datei exportiert und/oder mit Freunden geteilt werden.
 
-Anmerkung: die App wurde mit Schwerpunkt 3D Bogenschiessen entwickelt, kann aber auch für schiessen auf Scheiben verwendet werden. Lege dir
-einfach in der App die passende Wertungsart für deine Ziele an.
+Anmerkung: die App wurde mit Schwerpunkt 3D Bogenschiessen entwickelt, kann aber auch beim Schiessen auf Scheiben verwendet werden. Lege dir
+einfach in der App die für dich passende Wertungsart an.
 
 Die App läuft auf iOS Geräten ab iOS 15.5, ist aber für iPhones optimiert. Querformat ist nicht unterstützt und der Bildschirm auf iPads wird nicht voll ausgenützt.
 
