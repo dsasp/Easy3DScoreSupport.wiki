@@ -89,7 +89,7 @@ Für [Häufig gestellte Fragen hier klicken](https://github.com/dsasp/Easy3DScor
 - V1.5.1
   - Gesicherte Runden durchsuchbar, Wertungsart und Wertungen der Schützen werden jetzt in der Übersicht angezeigt.
   - Fehler in exportierten/geteilten Runden mit mehr als 30 Zielen behoben.
-- V1.5.2 (noch nicht freigegeben)
+- V1.5.2 
   - unterstützt Änderungen an gesicherten Runden. Es ist jetzt möglich den Namen einer gesicherten Runde, die Namen der Schützen, und die Bogeninformation der Schützen nachträglich anzupassen.
   - Dauer einer Runde wird jetzt angezeigt
 
