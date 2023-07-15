@@ -91,6 +91,7 @@ Click here for [Frequently Asked Questions](https://github.com/dsasp/Easy3DScore
   - bug in exported/shared event records (if more than 30 targets) fixes
 - v1.5.2 (not yet released)
   - support for update of event history records (change name of a saved record, change name of archers and bow information in record). 
+  - display event duration
 
 
 # Outlook
