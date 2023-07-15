@@ -91,7 +91,7 @@ Für [Häufig gestellte Fragen hier klicken](https://github.com/dsasp/Easy3DScor
   - Fehler in exportierten/geteilten Runden mit mehr als 30 Zielen behoben.
 - V1.5.2 (noch nicht freigegeben)
   - unterstützt Änderungen an gesicherten Runden. Es ist jetzt möglich den Namen einer gesicherten Runde, die Namen der Schützen, und die Bogeninformation der Schützen nachträglich anzupassen.
-
+  - Dauer einer Runde wird jetzt angezeigt
 
 
 # Wie geht's weiter mit der App?
