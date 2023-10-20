@@ -417,7 +417,7 @@ App supports adding new scoring systems. These can be configured to your needs.
 <li>No. scoring areas: sets the no. of scoring areas on a target, default is 2</li>
 <li>No. arrows per end: sets the no. of arrows consecutively shot on a target, default is 1</li>
 <li>Stop on first hit: stop shooting after first hit, or shoot full no. of arrows set above. Default is 'shoot all arrows'</li>
-<li>Allow negative score: enables use of negative arrow scores. Default is off.</li>
+<li>Allow negative score: enables use of negative arrow scores. Default is off</li>
 </ul>
 <li>ensure to check above settings before moving on to next step (no. of arrows/scoring areas cannot be changed later on)</li>
 <li>tap on 'Add scores', the screen to set scores for arrows by scoring areas is shown</li>
@@ -474,7 +474,7 @@ You can restore built-in scoring systems. <b>This resets your changes and remove
 The app is available for free w/o any restrictions. If you like the app and want to donate to support development
 <ul>
 <li>Go to the start screen and tap on 'About'</li>
-<li>Tap on 'Want to support development?', this will open a new screen</li>
+<li>Tap on 'Donate to support app development?', this will open a new screen</li>
 <li>Tap on the amount you want to donate. Confirm in-app-purchase.</li>
 </ul>
 Note: App does automatically display a dialog asking for a donation from time-to-time (timing depends on app usage). Select 'Donate' to donate, select 'Remind me later' to close the dialog (it will show again after some time), or select 'No thanks' to prevent the dialog from showing again. 
