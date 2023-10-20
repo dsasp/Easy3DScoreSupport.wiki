@@ -474,7 +474,7 @@ You can restore built-in scoring systems. <b>This resets your changes and remove
 The app is available for free w/o any restrictions. If you like the app and want to donate to support development
 <ul>
 <li>Go to the start screen and tap on 'About'</li>
-<li>Tap on 'Donate to support app development?', this will open a new screen</li>
+<li>Tap on 'Donate to support app development', this will open a new screen</li>
 <li>Tap on the amount you want to donate. Confirm in-app-purchase.</li>
 </ul>
 Note: App does automatically display a dialog asking for a donation from time-to-time (timing depends on app usage). Select 'Donate' to donate, select 'Remind me later' to close the dialog (it will show again after some time), or select 'No thanks' to prevent the dialog from showing again. 
