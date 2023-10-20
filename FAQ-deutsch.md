@@ -454,11 +454,10 @@ Die bei Installation in der App vorhandenen Wertungsarten können wiederhergeste
 Die App ist kostenlos ohne funktionale Einschränkungen im App Store verfügbar. Wenn Dir die App gefällt kannst Du etwas spenden um die Entwicklungsarbeit zu unterstützen. 
 <ul>
 <li>Gehe zum Startbildschirm und tippe auf 'Info'.</li>
-<li>Tippe auf 'Möchtest du die App-Entwicklung unterstützen?', ein neuer Bildschirm öffnet sich.</li>
+<li>Tippe auf 'Spende für die App-Entwicklung', ein neuer Bildschirm öffnet sich.</li>
 <li>Wähle einen Spendenbetrag. Bestätige den In-App-Kauf.</li>
 </ul>
-Die App zeigt von Zeit zu Zeit einen Hinweis mit der Bitte um eine Spende zur Unterstützung der App-Entwicklung. Der Zeitpunkt hängt von der Nutzung der App ab.
-Wähle 'Spenden' wenn du spenden möchtest, wähle 'Später erinnern' um den Hinweis zu schliessen. Nach einer Spende erscheint der Hinweis nicht mehr.
+Die App zeigt von Zeit zu Zeit einen Hinweis mit der Bitte um eine Spende zur Unterstützung der App-Entwicklung. Der Zeitpunkt hängt von der Nutzung der App ab. Wähle 'Spenden' wenn du spenden möchtest, wähle 'Später erinnern' um den Hinweis zu schliessen. Nach einer Spende erscheint der Hinweis nicht mehr.
 </p>
 
 <h2>Ich habe noch Fragen zur App. Wo bekomme ich Antworten?</h2>
