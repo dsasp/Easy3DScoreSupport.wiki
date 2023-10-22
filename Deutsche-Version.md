@@ -92,6 +92,8 @@ Für [Häufig gestellte Fragen hier klicken](https://github.com/dsasp/Easy3DScor
 - V1.5.2 
   - unterstützt Änderungen an gesicherten Runden. Es ist jetzt möglich den Namen einer gesicherten Runde, die Namen der Schützen, und die Bogeninformation der Schützen nachträglich anzupassen.
   - Dauer einer Runde wird jetzt angezeigt
+- V1.6.0
+  - Unterstützung von Wertungsarten mit negativer Pfeilwertung
 
 
 # Wie geht's weiter mit der App?
