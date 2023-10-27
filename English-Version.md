@@ -25,8 +25,8 @@ No internet connection is needed. FAQs are built-into the app.
 
 # Frequently Asked Questions (FAQs)
 
-Questions/answers are updated as needed. The most current version is always in this wiki. Information in the
-app might be different.
+A guide to using the app structured as questions and answers. 
+Check it out to understand features of the app. FAQs are also built-into the app.
 
 Click here for [Frequently Asked Questions](https://github.com/dsasp/Easy3DScoreSupport/wiki/FAQ-english).
 
