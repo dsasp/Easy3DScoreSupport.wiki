@@ -27,7 +27,9 @@ Es wird keine Internetverbindung benötigt. Hilfe ist in die App integriert.
 
 # Häufig gestellte Fragen (FAQs)
 
-Fragen/Antworten in diesem Wiki werden bei Bedarf aktualisiert und können deshalb von Informationen in der App abweichen. 
+Eine Einführung in die Benutzung der App und ihre Möglichkeiten in Form von Fragen und Antworten. 
+
+Fragen/Antworten in diesem Wiki werden bei Bedarf aktualisiert und können deshalb von dem Stand in der App abweichen. 
 
 Für [Häufig gestellte Fragen hier klicken](https://github.com/dsasp/Easy3DScoreSupport/wiki/FAQ-deutsch). 
 
