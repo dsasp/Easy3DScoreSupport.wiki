@@ -482,7 +482,7 @@ Wertungsarten zu importieren bedeutet eine Datei mit den Definitionen der Wertun
 <li>tippe auf 'Importieren' um die Wertungsarten zu importieren</li>
 </ul>
 <p>
-Der Import von Wertungsarten ersetzt niemals vorhandene Wertungsarten. Es werden immer ein neue Wertungsarten angelegt. Importierte Wertungsarten bekommen (*) an den Namen angehängt. Das kannst du später ändern. 
+Der Import von Wertungsarten ersetzt niemals vorhandene Wertungsarten. Es werden neue Wertungsarten angelegt. Importierte Wertungsarten bekommen (*) an den Namen angehängt. Das kannst du später ändern. 
 </p>
 
 
