@@ -448,8 +448,8 @@ Du kannst Wertungsarten mit Freunden teilen, oder Wertungsarten die jemand mit d
 </p>
 
 <p>
-<b>Tipp: Verwende die Teilen Funktion um eine Sicherungskopie deiner Wertungsarten zu erstellen.</b>
-<br>Folgen den Anweisungen unten, wähle alle Wertungsarten aus und tippe auf Teilen. In der iOS Teilen App wählst du 'In Dateien sichern'. Ändere, falls gewünscht, den Dateinamen und wähle den Speicherort der Datei. Du kannst die Datei auf deinem Gerät oder auf deinem iCloud Drive (empfohlen für Sicherungskopie) speichern. Mit der Importieren-Funktion kannst die Wertungsarten dann ggfs. auf dem aktuellen, oder einem anderen Gerät wiederherstellen.
+<b>Tipp: Verwende die Teilen Funktion um eine Sicherungskopie der von dir erstellten oder angepassten Wertungsarten zu erstellen.</b>
+<br>Folge den Anweisungen unten, wähle alle Wertungsarten aus und tippe auf Teilen. In der iOS Teilen App wählst du 'In Dateien sichern'. Ändere, falls gewünscht, den Dateinamen und wähle den Speicherort der Datei. Du kannst die Datei auf deinem Gerät oder auf deinem iCloud Drive (empfohlen für Sicherungskopie) speichern. Mit der Importieren-Funktion kannst die Wertungsarten dann ggfs. auf dem aktuellen, oder einem anderen Gerät wiederherstellen.
 </p>
 
 <h3>Teilen von Wertungsarten</h3>
