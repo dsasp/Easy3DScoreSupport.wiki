@@ -453,7 +453,8 @@ You can share scoring systems with others, or import scoring systems shared by o
 </p>
 <p>
 Create your own scoring systems and share them with friends. Your friends can then import and use your scoring systems.
-<br>
+</p>
+<p>
 <b>Hint: Use the share functionality to backup your modified or newly created scorings systems.</b>
 Follow instructions above, select all scoring systems, and use 'Save to Files' in share dialog. Change filename (optional), and choose location for the file. You can save the file on your device, or on iCloud Drive (recommended location for backup).
 Use Import function to restore your scoring systems.
