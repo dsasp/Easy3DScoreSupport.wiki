@@ -30,7 +30,7 @@ Tap on a row to change an event configuration item.
 
 <p>
 (**) The default scoring system is the first entry in the list of scoring systems. You can change order of
-scoring systems in the list. <b>Move you preferred scoring system to the top of the list to make it the
+scoring systems in the list. <b>Move your preferred scoring system to the top of the list to make it the
  new default (see instructions below).</b>
 </p>
 
