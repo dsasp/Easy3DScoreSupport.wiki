@@ -96,7 +96,10 @@ Für [Häufig gestellte Fragen hier klicken](https://github.com/dsasp/Easy3DScor
   - Dauer einer Runde wird jetzt angezeigt
 - V1.6.0
   - Unterstützung von Wertungsarten mit negativer Pfeilwertung
-
+- V1.7.0
+  - Unterstützung für das Teilen/Importieren von Wertungsarten.
+  - Fehlerbehebungen und kleine Anpassungen der Benutzeroberfläche.
+  
 
 # Wie geht's weiter mit der App?
 
