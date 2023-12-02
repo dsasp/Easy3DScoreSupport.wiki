@@ -447,11 +447,6 @@ ist die Voreinstellung für neue Runden.
 Du kannst Wertungsarten mit Freunden teilen, oder Wertungsarten die jemand mit dir geteilt hat importieren.
 </p>
 
-<p>
-<b>Tipp: Verwende die Teilen Funktion um eine Sicherungskopie der von dir erstellten oder angepassten Wertungsarten zu erstellen.</b>
-<br>Folge den Anweisungen unten, wähle alle Wertungsarten aus und tippe auf Teilen. In der iOS Teilen App wählst du 'In Dateien sichern'. Ändere, falls gewünscht, den Dateinamen und wähle den Speicherort der Datei. Du kannst die Datei auf deinem Gerät oder auf deinem iCloud Drive (empfohlen für Sicherungskopie) speichern. Mit der Importieren-Funktion kannst die Wertungsarten dann ggfs. auf dem aktuellen, oder einem anderen Gerät wiederherstellen.
-</p>
-
 <h3>Teilen von Wertungsarten</h3>
 <p>
 Teilen von Wertungsarten bedeutet eine Datei mit den Definitionen der Wertungsarten an andere Personen zu schicken, bzw. für diese zugänglich zu machen. Das kann über Messenger, E-Mail oder über andere Möglichkeiten Dateien zwischen iPhones zu verschicken passieren.
@@ -466,6 +461,10 @@ Teilen von Wertungsarten bedeutet eine Datei mit den Definitionen der Wertungsar
 </ul>
 <p>
 Die Datei die geteilt wird heisst <b>e3ds_wertung.json</b>.
+</p>
+<p>
+<b>Tipp: Verwende die Teilen Funktion um eine Sicherungskopie der von dir angelegten oder angepassten Wertungsarten zu erstellen.</b>
+<br>Folge den Anweisungen oben, wähle beim Teilen 'In Dateien sichern'. Wähle iCloud Drive als Speicherort. Mit der Importieren-Funktion kannst die gesicherten Wertungsarten dann ggfs. auf dem aktuellen, oder einem anderen Gerät vom iCloud Drive wiederherstellen.
 </p>
 
 <h3>Importieren von Wertungsarten</h3>
