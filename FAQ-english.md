@@ -136,7 +136,7 @@ Sharing a course means you share a file with course data in a machine readable f
 <li>select a sharing option, iOS sharing dialog closes when done</li>
 </ul>
 <p>
-The file being shared is named <b>e3ds_coursename.json</b>, 'coursename' is close, but likely not identical, to name of the course.
+The file being shared is named <b>e3ds_course.json</b>.
 </p>
 
 
@@ -447,21 +447,54 @@ You can delete scoring systems.
 Note: built-in scoring systems will be automatically restored when deleting all entries from the list.
 </p>
 
-<h2>Can I share/import scoring systems?</h2>
+<h2>How to share/import scoring systems?</h2>
 <p>
-You can share scoring systems with others, or imported scoring systems shared by others.
+You can share scoring systems with others, or import scoring systems shared by others. 
 </p>
-
-<ul>
-<li>go to the start screen, tap on 'Scoring', the list of scoring systems is shown</li>
-<li>tap on 'Share', a list of available scoring systems is show.</li>
-<li>select one or multiple scoring systems for sharing</li>
-<li>tap on 'Share', the standard share dialog appears, select how you want to share</li>
-</ul>
+Create your own scoring systems and share them with friends. Your friends can then import and use your scoring systems.
 <p>
 <b>Hint: Use the share functionality to backup your modified or newly created scorings systems.</b>
 Follow instructions above, select all scoring systems, and use 'Save to Files' in share dialog. Change filename (optional), and choose location for the file. You can save the file on your device, or on iCloud Drive (recommended location for backup).
+Use Import function to restore your scoring systems.
 </p>
+<h3>Sharing scoring systems</h3>
+
+<p>
+Sharing scoring systems means you share a file with scoring data in a machine readable format. This can be done via messengers, email or by any other means available for sharing information on your iPhone. Don't worry, its easy.
+</p>
+<ul>
+<li>go to the start screen</li>
+<li>tap on 'Scoring', the list of scoring systems is shown</li>
+<li>tap on 'Share', a selection list is shown</li>
+<li>select item(s) by tapping on row</li> 
+<li>tap 'Share', the standard iOS sharing dialog is shown</li>
+<li>select a sharing option, iOS sharing dialog closes when done</li>
+</ul>
+<p>
+The file being shared is named <b>e3ds_scoring.json</b>.
+</p>
+
+
+<h3>Importing scoring system(s)</h3>
+<p>
+Importing scoring system(s) means you import a file containing scoring data in a machine readable format. The file needs to be on your iPhone or on your iCloud drive. You may receive the file via messenger, email or other means. Ensure to save the file on your iPhone or on your iCloud Drive. Do not change '.json' file extension when saving. Remember location and name of saved file - you'll need it later on.
+</p>
+<ul>
+<li>go to the start screen</li>
+<li>tap on 'Scoring', the list of scoring systems is shown</li>
+<li>tap on 'Import', the import screen is shown</li>
+<li>tap on the Folder icon to select a file, the standard iOS files dialog is shown</li> 
+<li>navigate to the file holding scoring data and tap on the file</li>
+<li>some info about data read from the file is shown for review</li>
+<li>tap 'Import' to import scoring system(s)</li>
+</ul>
+<p>
+Import does never replace existing scoring systems. Imported scoring systems are marked with (*) at the end of the name. You can edit the name after import. 
+</p>
+
+
+
+
 
 
 <h2>How to change order of scoring systems?</h2>
