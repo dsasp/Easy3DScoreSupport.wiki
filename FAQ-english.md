@@ -447,6 +447,23 @@ You can delete scoring systems.
 Note: built-in scoring systems will be automatically restored when deleting all entries from the list.
 </p>
 
+<h2>Can I share/import scoring systems?</h2>
+<p>
+You can share scoring systems with others, or imported scoring systems shared by others.
+</p>
+
+<ul>
+<li>go to the start screen, tap on 'Scoring', the list of scoring systems is shown</li>
+<li>tap on 'Share', a list of available scoring systems is show.</li>
+<li>select one or multiple scoring systems for sharing</li>
+<li>tap on 'Share', the standard share dialog appears, select how you want to share</li>
+</ul>
+<p>
+<b>Hint: Use the share functionality to backup your modified or newly created scorings systems.</b>
+Follow instructions above, select all scoring systems, and use 'Save to Files' in share dialog. Change filename (optional), and choose location for the file. You can save the file on your device, or on iCloud Drive (recommended location for backup).
+</p>
+
+
 <h2>How to change order of scoring systems?</h2>
 <p>
 You can change order of scoring systems. This allows to implicitly set the default scoring system for new event.
@@ -477,7 +494,7 @@ The app is available for free w/o any restrictions. If you like the app and want
 <li>Tap on 'Donate to support app development', this will open a new screen</li>
 <li>Tap on the amount you want to donate. Confirm in-app-purchase.</li>
 </ul>
-Note: App does display a dialog asking for a donation from time-to-time. Select 'Donate' to donate, select 'Remind me later' to close the dialog. Donating does prevent the dialog from showing again. 
+Note: App does display a dialog asking for a donation from time-to-time. Select 'Donate' to donate, select 'Remind me later' to close the dialog. Make a donating to prevent the dialog from showing again. 
 </p>
 
 <h2>More questions?</h2>
