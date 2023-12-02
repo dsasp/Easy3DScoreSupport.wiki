@@ -94,7 +94,9 @@ Click here for [Frequently Asked Questions](https://github.com/dsasp/Easy3DScore
   - display event duration
 - v1.6.0
   - support scoring systems with negative arrow scores
-
+- v1.7.0
+  - support sharing/import of scoring systems
+  - bug fixes and minor modification of user interface
 
 # Outlook
 
