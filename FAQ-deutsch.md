@@ -444,11 +444,11 @@ ist die Voreinstellung für neue Runden.
 
 <h2>Wie teile/importiere ich Wertungsarten?</h2>
 <p>
-Du kannst von dir erstellte oder bearbeitete Wertungsarten mit Freunden teilen, oder Wertungsarten die jemand mit dir geteilt hat importieren.
+Du kannst Wertungsarten mit Freunden teilen, oder Wertungsarten die jemand mit dir geteilt hat importieren.
 </p>
 <h3>Teilen von Wertungsarten</h3>
 <p>
-Teilen von Wertungsarten bedeutet eine Datei mit den Definition der Wertungsarten an andere Personen zu schicken, bzw. für diese zugänglich zu machen. Das kann über Messenger, E-Mail oder über andere Möglichkeiten Dateien zwischen iPhones zu verschicken passieren.
+Teilen von Wertungsarten bedeutet eine Datei mit den Definitionen der Wertungsarten an andere Personen zu schicken, bzw. für diese zugänglich zu machen. Das kann über Messenger, E-Mail oder über andere Möglichkeiten Dateien zwischen iPhones zu verschicken passieren.
 </p>
 <ul>
 <li>gehe zum Startbildschirm</li>
