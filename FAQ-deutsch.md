@@ -163,7 +163,7 @@ Teilen eines Parcours bedeutet eine Datei mit Daten des Parcours an andere Perso
 <li>teile die Parcours Daten, die Teilen App schliesst sich</li>
 </ul>
 <p>
-Die Datei die geteilt wird heisst <b>e3ds_parcoursname.json</b>. 'parcoursname' entspricht dabei dem Namen des Parcours ohne Leer- oder Sonderzeichen.
+Die Datei die geteilt wird heisst <b>e3ds_parcours.json</b>.
 </p>
 
 
