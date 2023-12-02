@@ -446,6 +446,12 @@ ist die Voreinstellung für neue Runden.
 <p>
 Du kannst Wertungsarten mit Freunden teilen, oder Wertungsarten die jemand mit dir geteilt hat importieren.
 </p>
+
+<p>
+<b>Tipp: Verwende die Teilen Funktion um eine Sicherungskopie deiner Wertungsarten zu erstellen.</b>
+<br>Folgen den Anweisungen unten, wähle alle Wertungsarten aus und tippe auf Teilen. In der iOS Teilen App wählst du 'In Dateien sichern'. Ändere, falls gewünscht, den Dateinamen und wähle den Speicherort der Datei. Du kannst die Datei auf deinem Gerät oder auf deinem iCloud Drive (empfohlen für Sicherungskopie) speichern. Mit der Importieren-Funktion kannst die Wertungsarten dann ggfs. auf dem aktuellen, oder einem anderen Gerät wiederherstellen.
+</p>
+
 <h3>Teilen von Wertungsarten</h3>
 <p>
 Teilen von Wertungsarten bedeutet eine Datei mit den Definitionen der Wertungsarten an andere Personen zu schicken, bzw. für diese zugänglich zu machen. Das kann über Messenger, E-Mail oder über andere Möglichkeiten Dateien zwischen iPhones zu verschicken passieren.
