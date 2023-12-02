@@ -152,7 +152,7 @@ Erstelle einen Parcours mit Zielinformationen und teile ihn mit Freunden. Diese 
 </p>
 <h3>Teilen eines Parcours</h3>
 <p>
-Teilen eines Parcours bedeutet eine Datei mit Daten des Parcours an andere Personen zu schicken, bzw. für diese zugänglich zu machen. Das kann über Messenger, E-Mail oder über andere Möglichkeiten Daten zwischen iPhones zu verschicken passieren.
+Teilen eines Parcours bedeutet eine Datei mit der Definition des Parcours an andere Personen zu schicken, bzw. für diese zugänglich zu machen. Das kann über Messenger, E-Mail oder über andere Möglichkeiten Dateien zwischen iPhones zu verschicken passieren.
 </p>
 <ul>
 <li>gehe zum Startbildschirm</li>
@@ -414,19 +414,23 @@ Die App erlaubt es neue Wertungsarten hinzuzufügen. Dabei kannst du alle Parame
 
 <h2>Kann ich Wertungsarten löschen?</h2>
 <p>
-Du kannst nicht verwendete Wertungsarten löschen.
+Du kannst von Dir nicht verwendete Wertungsarten löschen.
+</p>
+<p>
+Hinweis: falls du versehentlich alle Wertungsarten gelöscht hast, werden automatisch die in der
+App vorinstallierten Wertungsarten wiederhergestellt.
 </p>
 
 <ul>
 <li>gehe zum Startbildschirm und tippe auf 'Wertung', die Liste der Wertungsarten wird angezeigt</li>
 <li>tippe auf 'Bearbeiten', dann 'Reihenfolge ändern/Löschen'</li>
-<li>tippe auf das - Zeichen um eine Wertungsart zu löschen</li>
+<li>tippe auf das Minus ('-') Zeichen um eine Wertungsart zu löschen</li>
 <li>tippe auf 'Fertig'</li>
 </ul>
 
 <h2>Kann ich die Reihenfolge der Wertungsarten ändern?</h2>
 <p>
-Du kannst die Reihenfolge in der Liste von Wertungsarten anpassen. Damit kannst du
+Du kannst die Reihenfolge in der Liste der Wertungsarten anpassen. Damit kannst du
 auch die Voreinstellung für eine neue Runde ändern. Der erste Eintrag in der Liste
 ist die Voreinstellung für neue Runden.
 </p>
@@ -437,6 +441,43 @@ ist die Voreinstellung für neue Runden.
 <li>bewege die Einträge an die gewünschte Position (3-Linien Symbol rechts)</li>
 <li>tippe auf 'Fertig'</li> 
 </ul>
+
+<h2>Wie teile/importiere ich Wertungsarten?</h2>
+<p>
+Du kannst von dir erstellte oder bearbeitete Wertungsarten mit Freunden teilen, oder Wertungsarten die jemand mit dir geteilt hat importieren.
+</p>
+<h3>Teilen von Wertungsarten</h3>
+<p>
+Teilen von Wertungsarten bedeutet eine Datei mit den Definition der Wertungsarten an andere Personen zu schicken, bzw. für diese zugänglich zu machen. Das kann über Messenger, E-Mail oder über andere Möglichkeiten Dateien zwischen iPhones zu verschicken passieren.
+</p>
+<ul>
+<li>gehe zum Startbildschirm</li>
+<li>tippe auf 'Wertung', die Liste der Wertungen erscheint</li>
+<li>tippe auf 'Teilen', eine Auswahlliste erscheint</li>
+<li>wähle eine oder mehrere Wertungen durch tippen auf die Zeile</li> 
+<li>tippe auf 'Teilen', die iOS App zum Teilen von Daten öffnet sich</li>
+<li>teile die Wertungen, die Teilen App schliesst sich</li>
+</ul>
+<p>
+Die Datei die geteilt wird heisst <b>e3ds_wertung.json</b>.
+</p>
+
+<h3>Importieren von Wertungsarten</h3>
+<p>
+Wertungsarten zu importieren bedeutet eine Datei mit den Definitionen der Wertungsarten in die App zu importieren. Die Datei muß sich auf deinem iPhone oder auf deinem iCloud Drive befinden. Du kannst die Datei über einen Messenger, E-Mail oder andere Wege erhalten. Speichere die Datei auf deinem iPhone oder deinem iCloud Drive. Die Dateiendung '.json' muß erhalten bleiben. Merke dir wo du die Datei gespeichert hast und wie sie heisst. Du benötigst diese Information im nächsten Schritt.
+</p>
+<ul>
+<li>gehe zum Startbildschirm</li>
+<li>tippe auf 'Wertung', die Liste der Wertungsarten erscheint</li>
+<li>tippe auf 'Importieren', der Bildschirm für den Import erscheint</li>
+<li>tippe auf das Order Symbol um eine Datei zu wählen, die iOS App zur Auswahl einer Datei erscheint</li> 
+<li>navigiere zu der Datei mit den Definitionen der Wertungsarten und tippe darauf</li>
+<li>Information aus der Datei wird angezeigt, das verschafft dir einen Überblick was importiert wird</li>
+<li>tippe auf 'Importieren' um die Wertungsarten zu importieren</li>
+</ul>
+<p>
+Der Import von Wertungsarten ersetzt niemals vorhandene Wertungsarten. Es werden immer ein neue Wertungsarten angelegt. Importierte Wertungsarten bekommen (*) an den Namen angehängt. Das kannst du später ändern. 
+</p>
 
 
 <h2>Kann ich die Wertungsarten zurücksetzen?</h2>
