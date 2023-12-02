@@ -451,18 +451,10 @@ Note: built-in scoring systems will be automatically restored when deleting all 
 <p>
 You can share scoring systems with others, or import scoring systems shared by others. 
 </p>
-<p>
-Create your own scoring systems and share them with friends. Your friends can then import and use your scoring systems.
-</p>
-<p>
-<b>Hint: Use the share functionality to backup your modified or newly created scorings systems.</b>
-Follow sharing instructions below, select all scoring systems, and use 'Save to Files' in sharing dialog. Change filename (optional), and choose location for the file. You can save the file on your device, or on iCloud Drive (recommended location for backup).
-Use Import function to restore your scoring systems.
-</p>
-<h3>Sharing scoring systems</h3>
 
+<h3>Sharing scoring systems</h3>
 <p>
-Sharing scoring systems means you share a file with scoring data in a machine readable format. This can be done via messengers, email or by any other means available for sharing information on your iPhone. Don't worry, its easy.
+Sharing scoring systems means you share a file with scoring definitions in a machine readable format. This can be done via messengers, email or by any other means available for sharing information on your iPhone. Don't worry, its easy.
 </p>
 <ul>
 <li>go to the start screen</li>
@@ -475,7 +467,11 @@ Sharing scoring systems means you share a file with scoring data in a machine re
 <p>
 The file being shared is named <b>e3ds_scoring.json</b>.
 </p>
-
+<p>
+<b>Tip: Use the share functionality to backup your modified or newly created scorings systems.</b>
+Follow sharing instructions above, use 'Save to Files' in sharing dialog, and choose a location on iCloud Drive.
+Use Import function to restore scoring systems from iCloud Drive on current or on a new device.
+</p>
 
 <h3>Importing scoring systems</h3>
 <p>
