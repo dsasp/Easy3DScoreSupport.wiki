@@ -139,7 +139,9 @@ Sharing courses means you share a file with course data in a machine readable fo
 The file being shared is named <b>e3ds_course.json</b>.
 </p>
 <p>
-Tip: Use the share functionality to backup your courses. Follow sharing instructions above, use 'Save to Files' in sharing dialog, and choose a location on iCloud Drive. Use Import function to restore courses from iCloud Drive on current or on a new device.
+<b>Tip: Use the share functionality to backup your courses.</b>
+Follow sharing instructions above, use 'Save to Files' in sharing dialog, and choose a location on iCloud Drive.
+Use Import function to restore courses from iCloud Drive on current or on a new device.
 </p>
 
 <h3>Importing courses</h3>
@@ -491,10 +493,6 @@ Importing scoring system(s) means you import a file containing scoring data in a
 <p>
 Import does never replace existing scoring systems. Imported scoring systems are marked with (*) at the end of the name. You can edit the name after import. 
 </p>
-
-
-
-
 
 
 <h2>How to change order of scoring systems?</h2>
