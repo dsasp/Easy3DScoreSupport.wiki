@@ -152,7 +152,7 @@ Erstelle einen Parcours mit Zielinformationen und teile ihn mit Freunden. Diese 
 </p>
 <h3>Teilen von Parcours</h3>
 <p>
-Teilen von Parcours bedeutet eine Datei mit maschinen-lesbaren Daten von Parcours an andere Personen zu schicken, bzw. für diese zugänglich zu machen. Das kann über Messenger, E-Mail oder über andere Möglichkeiten Dateien zwischen iPhones zu verschicken passieren.
+Teilen von Parcours bedeutet eine Datei mit maschinen-lesbaren Daten von einem oder mehreren Parcours an andere Personen zu schicken, bzw. für diese zugänglich zu machen. Das kann über Messenger, E-Mail oder über andere Möglichkeiten Dateien zwischen iPhones zu verschicken passieren.
 </p>
 <ul>
 <li>gehe zum Startbildschirm</li>
@@ -166,7 +166,7 @@ Teilen von Parcours bedeutet eine Datei mit maschinen-lesbaren Daten von Parcour
 Die Datei die geteilt wird heisst <b>e3ds_parcours.json</b>.
 </p>
 <p>
-<b>Tipp: Verwende die Teilen Funktion um eine Sicherungskopie Deiner Parcours zu erstellen.</b>
+<b>Tipp: Verwende die Teilen Funktion um eine Sicherungskopie aller oder einiger deiner Parcours zu erstellen.</b>
 Folge den Anweisungen oben, wähle beim Teilen 'In Dateien sichern'. Wähle iCloud Drive als Speicherort. Mit der Importieren-Funktion kannst die gesicherten Parcours dann ggfs. auf dem aktuellen, oder einem anderen Gerät vom iCloud Drive wiederherstellen.
 </p>
 
