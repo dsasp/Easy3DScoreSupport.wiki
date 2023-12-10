@@ -98,6 +98,7 @@ Für [Häufig gestellte Fragen hier klicken](https://github.com/dsasp/Easy3DScor
   - Unterstützung von Wertungsarten mit negativer Pfeilwertung
 - V1.7.0
   - Unterstützung für das Teilen/Importieren von Wertungsarten.
+  - Unterstützung für das Teilen/Importieren von mehreren Parcours (frühere Version erlauben nur einen Parcours)  
   - Fehlerbehebungen und kleine Anpassungen der Benutzeroberfläche.
   
 
