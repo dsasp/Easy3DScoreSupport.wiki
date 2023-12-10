@@ -156,7 +156,7 @@ Importing courses means you import a file containing course data. The file needs
 <li>tap 'Import' to import course data</li>
 </ul>
 <p>
-Course import does never replace an existing courses. A new course is created for every import. Imported courses are marked with (*) at the end of the course name. You can edit the name after import. 
+Course import does never replace existing courses. A new course is created for every import. Imported courses are marked with (*) at the end of the course name. You can edit names after import. 
 </p>
 
 
