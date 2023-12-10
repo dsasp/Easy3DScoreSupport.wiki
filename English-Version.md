@@ -96,6 +96,7 @@ Click here for [Frequently Asked Questions](https://github.com/dsasp/Easy3DScore
   - support scoring systems with negative arrow scores
 - v1.7.0
   - support sharing/import of scoring systems
+  - support sharing/import of multiple courses (previous version support single course only) 
   - bug fixes and minor modification of user interface
 
 # Outlook
