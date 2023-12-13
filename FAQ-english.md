@@ -307,18 +307,42 @@ Note: event history is deleted when removing the app from your device.
 You can search event history. Open the event history, tug the list downwards to reveal a searchbar. Enter your search text, event records matching your search text are shown. Tap Cancel to end search. Search also works for deleting records from event history. Tap Edit and enter a search text to find specific records to be deleted from event history.
 </p>
 
-<h2>How do I share an event with friends?</h2>
+<h2>How to share or import events</h2>
+<h3>Sharing events</h3>
+You have two options to share events.
+<ol>
+<li>
+Share <b>a single event</b> in PDF format. Use this option to send an event summary report to people who don't use Easy3DScore app, PDF is widely supported, and can be viewed w/o Easy3DScore app. PDF is also useful, if you want to save an event as file in printable format. Please note, you cannot import PDF files into the app.
+</li>
+<li>Share <b>one or multiple events</b> in an app-specific format. This option supports sharing exact copies of the selected event records. You can import them into Easy3DScore app (V1.7.1 or later) for analysis, or save the event record file for backup purposes.</li>
+</ol>
+<ul>
+<li>go to the start screen</li>
+<li>tap on 'Event History', a list of saved event records is show. List is sorted by date, newest event is at the top of the list.
+<li>tap on 'Share' to open the screen to select events to be shared</li>
+<li>the default format for sharing is the app-specific format, tap button right to 'Share in PDF format' to change</li>
+<li>select event(s) to share, the tap 'Share', the standard iOS dialog for sharing information is shown</li>
+</ul>
 <p>
-You can share a summary report of an event from the event history. Only events stored in event history can be shared.
-Sharing means you send an PDF file with a summary of the event to friends. The content of the PDF file is identical
-to what you get when exporting an event (see below).
+Note: 
+</p>
+
+<h3>Importing events</h3>
+<p>
+Importing events means you import a file containing event data. The file needs to be on your iPhone or on your iCloud drive. You may receive the file via messenger, email or other means. Ensure to save the file on your iPhone or on your iCloud Drive. Do not change '.json' file extension when saving. Remember location and name of saved file - you'll need it later on.
 </p>
 <ul>
 <li>go to the start screen</li>
-<li>tap on 'Event History', a list of saved events is show. List is sorted by date, newest event is at the top of the list.
-<li>tap on a row to show event details</li>
-<li>tap on 'Share' to share the event summary report</li>
+<li>tap on 'Event history', the list of event records is shown</li>
+<li>tap on 'Import', the event import screen is shown</li>
+<li>tap on the Folder icon to select a file, the standard iOS files dialog is shown</li> 
+<li>navigate to the file holding event data and tap on the file</li>
+<li>event data read from the file is shown for review</li>
+<li>tap 'Import' to import event data</li>
 </ul>
+<p>
+Event import does never replace existing event records. A new event record is created for every import. Imported records are marked with (*) at the end of the name. You can edit names after import. 
+</p>
 
 <h2>Can I update records in event history?</h2>
 <p>
