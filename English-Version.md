@@ -98,6 +98,10 @@ Click here for [Frequently Asked Questions](https://github.com/dsasp/Easy3DScore
   - support sharing/import of scoring systems
   - support sharing/import of multiple courses (previous version support single course only) 
   - bug fixes and minor modification of user interface
+- v1.7.1
+  - improved sharing/import of event records from event history
+  - course editing improved 
+  - bug fixes and minor modification of user interface
 
 # Outlook
 
