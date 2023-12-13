@@ -307,15 +307,24 @@ Note: event history is deleted when removing the app from your device.
 You can search event history. Open the event history, tug the list downwards to reveal a searchbar. Enter your search text, event records matching your search text are shown. Tap Cancel to end search. Search also works for deleting records from event history. Tap Edit and enter a search text to find specific records to be deleted from event history.
 </p>
 
-<h2>How to share or import events</h2>
+<h2>How to share/import events?</h2>
+
 <h3>Sharing events</h3>
+<p>
+Sharing events means you share a file with event data. This can be done via messengers, email or by any other means available for sharing information on your iPhone. Don't worry, its easy.
+</p>
+<p>
 You have two options to share events.
+</p>
 <ol>
 <li>
-Share <b>a single event</b> in PDF format. Use this option to send an event summary report to people who don't use Easy3DScore app, PDF is widely supported, and can be viewed w/o Easy3DScore app. PDF is also useful, if you want to save an event as file in printable format. Please note, you cannot import PDF files into the app.
+Share <b>a single event</b> in PDF format. Use this option to send an event summary report to people who don't use Easy3DScore app. PDF is widely supported, and can be viewed on most devices. PDF is also useful, if you want to save an event as file in printable format. Please note, you cannot import PDF files into the app.
 </li>
-<li>Share <b>one or multiple events</b> in an app-specific format. This option supports sharing exact copies of the selected event records. You can import them into Easy3DScore app (V1.7.1 or later) for analysis, or save the event record file for backup purposes.</li>
+<li>Share <b>one or multiple events</b> in an app-specific format. This option supports sharing exact copies of selected event records. You can import them into Easy3DScore app (V1.7.1 or later), or save the event record file for backup purposes.</li>
 </ol>
+<p>
+To share events
+</p>
 <ul>
 <li>go to the start screen</li>
 <li>tap on 'Event History', a list of saved event records is show. List is sorted by date, newest event is at the top of the list.
@@ -323,9 +332,7 @@ Share <b>a single event</b> in PDF format. Use this option to send an event summ
 <li>the default format for sharing is the app-specific format, tap button right to 'Share in PDF format' to change</li>
 <li>select event(s) to share, the tap 'Share', the standard iOS dialog for sharing information is shown</li>
 </ul>
-<p>
-Note: 
-</p>
+
 
 <h3>Importing events</h3>
 <p>
