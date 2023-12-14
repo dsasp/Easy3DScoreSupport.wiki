@@ -120,42 +120,45 @@ Adding course is optional. No course is need to start an event.
 <p>
 You can share courses with others, or import courses shared by others. 
 </p>
-Capture course data and share it with friends. Your friends can import the course thereby saving the time to capture course data.
-Ask your friends to share their courses, import them and start using the course for your event.
+Capture course data and share it with friends. They can import the course into the app and use it immediately.
+Ask your friends to share their courses, import them, and start using the course for your events.
 </p>
 <h3>Sharing courses</h3>
 <p>
-Sharing courses means you share a file with course data in a machine readable format. This can be done via messengers, email or by any other means available for sharing information on your iPhone. Don't worry, its easy.
+Sharing courses means you send a file with course data in an app-specific format. This can be done via messenger apps, email or by any other means available for sharing information on your iPhone. Don't worry, its easy.
 </p>
 <ul>
 <li>go to the start screen</li>
 <li>tap on 'Courses', the list of courses is shown</li>
-<li>tap on 'Share', a course selection list is shown</li>
+<li>tap on 'Share', a selection list is shown</li>
 <li>select item(s) by tapping on a row</li> 
-<li>tap 'Share', the standard iOS sharing dialog is shown</li>
-<li>select a sharing option, iOS sharing dialog closes when done</li>
+<li>tap 'Share', the standard iOS share dialog opens</li>
+<li>choose how you want to send the file</li>
+<li>iOS sharing dialog closes when done</li>
 </ul>
 <p>
-The file being shared is named <b>e3ds_course.json</b>.
+The file that is sent is called <b>e3ds_course.json</b>.
 </p>
 <p>
 <b>Tip: Use the share functionality to backup your courses.</b>
 Follow sharing instructions above, use 'Save to Files' in sharing dialog, and choose a location on iCloud Drive.
-Use Import function to restore courses from iCloud Drive on current or on a new device.
+You can change the filename before saving, if necessary. 
+Use the Import function to restore courses from iCloud Drive on current or on a new device.
 </p>
 
 <h3>Importing courses</h3>
 <p>
-Importing courses means you import a file containing course data. The file needs to be on your iPhone or on your iCloud drive. You may receive the file via messenger, email or other means. Ensure to save the file on your iPhone or on your iCloud Drive. Do not change '.json' file extension when saving. Remember location and name of saved file - you'll need it later on.
+Importing courses means you import a file containing course data in an app-specific format. 
+The file needs to be on your iPhone or on your iCloud drive. You may receive the file via messenger app, email or other means. Ensure to save the file on your iPhone or on your iCloud Drive. Do not change '.json' file extension when saving. Remember location and name of saved file.
 </p>
 <ul>
 <li>go to the start screen</li>
 <li>tap on 'Courses', the list of courses is shown</li>
-<li>tap on 'Import', the course import screen is shown</li>
-<li>tap on the Folder icon to select a file, the standard iOS files dialog is shown</li> 
+<li>tap on 'Import', the import screen is shown</li>
+<li>tap on the Folder icon to select a file, the iOS Files app opens</li> 
 <li>navigate to the file holding course data and tap on the file</li>
-<li>course data read from the file is shown for review</li>
-<li>tap 'Import' to import course data</li>
+<li>data read from the file is shown for review</li>
+<li>tap 'Import' to load data into the app</li>
 </ul>
 <p>
 Course import does never replace existing courses. A new course is created for every import. Imported courses are marked with (*) at the end of the course name. You can edit names after import. 
