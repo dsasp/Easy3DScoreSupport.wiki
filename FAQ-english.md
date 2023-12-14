@@ -489,44 +489,51 @@ Note: built-in scoring systems will be automatically restored when deleting all 
 <p>
 You can share scoring systems with others, or import scoring systems shared by others. 
 </p>
-
+Create a new scoring system and share it with friends. They can import it into the app and use it immediately.
+Ask your friends to share their scoring systems, import them, and start using them for your event.
+</p>
 <h3>Sharing scoring systems</h3>
 <p>
-Sharing scoring systems means you share a file with scoring definitions in a machine readable format. This can be done via messengers, email or by any other means available for sharing information on your iPhone. Don't worry, its easy.
+Sharing scoring systems means you send a file with scoring system data in an app-specific format. This can be done via messenger apps, email or by any other means available for sharing information on your iPhone. Don't worry, its easy.
 </p>
 <ul>
 <li>go to the start screen</li>
 <li>tap on 'Scoring', the list of scoring systems is shown</li>
 <li>tap on 'Share', a selection list is shown</li>
-<li>select item(s) by tapping on row</li> 
-<li>tap 'Share', the standard iOS sharing dialog is shown</li>
-<li>select a sharing option, iOS sharing dialog closes when done</li>
+<li>select item(s) by tapping on a row</li> 
+<li>tap 'Share', the standard iOS share dialog opens</li>
+<li>choose how you want to send the file</li>
+<li>iOS sharing dialog closes when done</li>
 </ul>
 <p>
-The file being shared is named <b>e3ds_scoring.json</b>.
+The file that is sent is called <b>e3ds_scoring.json</b>.
 </p>
 <p>
-<b>Tip: Use the share functionality to backup your modified or newly created scorings systems.</b>
+<b>Tip: Use the share functionality to backup your scoring systems.</b>
 Follow sharing instructions above, use 'Save to Files' in sharing dialog, and choose a location on iCloud Drive.
-Use Import function to restore scoring systems from iCloud Drive on current or on a new device.
+You can change the filename before saving, if necessary. 
+Use the Import function to restore scoring systems from iCloud Drive on current or on a new device.
 </p>
 
 <h3>Importing scoring systems</h3>
 <p>
-Importing scoring system(s) means you import a file containing scoring data in a machine readable format. The file needs to be on your iPhone or on your iCloud drive. You may receive the file via messenger, email or other means. Ensure to save the file on your iPhone or on your iCloud Drive. Do not change '.json' file extension when saving. Remember location and name of saved file - you'll need it later on.
+Importing scoring systems means you import a file containing scoring system data in an app-specific format. 
+The file needs to be on your iPhone or on your iCloud drive. You may receive the file via messenger app, email or other means. Ensure to save the file on your iPhone or on your iCloud Drive. Do not change '.json' file extension when saving. Remember location and name of saved file.
 </p>
 <ul>
 <li>go to the start screen</li>
-<li>tap on 'Scoring', the list of scoring systems is shown</li>
+<li>tap on 'Scoring', the list of courses is shown</li>
 <li>tap on 'Import', the import screen is shown</li>
-<li>tap on the Folder icon to select a file, the standard iOS files dialog is shown</li> 
-<li>navigate to the file holding scoring data and tap on the file</li>
-<li>some info about data read from the file is shown for review</li>
-<li>tap 'Import' to import scoring system(s)</li>
+<li>tap on the Folder icon to select a file, the iOS Files app opens</li> 
+<li>navigate to the file holding course data and tap on the file</li>
+<li>data read from the file is shown for review</li>
+<li>tap 'Import' to load data into the app</li>
 </ul>
 <p>
-Import does never replace existing scoring systems. Imported scoring systems are marked with (*) at the end of the name. You can edit the name after import. 
+Import does never replace existing scoring systems. A new one is created for every import. Imported scoring systems are marked with (*) at the end of the name. You can edit names after import. 
 </p>
+
+
 
 
 <h2>How to change order of scoring systems?</h2>
