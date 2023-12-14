@@ -121,7 +121,7 @@ Adding course is optional. No course is need to start an event.
 You can share courses with others, or import courses shared by others. 
 </p>
 Capture course data and share it with friends. They can import the course into the app and use it immediately.
-Ask your friends to share their courses, import them, and start using the course for your events.
+Ask your friends to share their courses, import them, and start using courses for your event.
 </p>
 <h3>Sharing courses</h3>
 <p>
