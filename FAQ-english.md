@@ -321,9 +321,9 @@ You have two options to share events.
 </p>
 <ol>
 <li>
-Share <b>a single event</b> in PDF format. Use this option to send an event summary report to people who don't use Easy3DScore app. PDF is widely supported, and can be viewed on most devices. PDF is also useful, if you want to save an event as file in printable format. Please note, you cannot import PDF files into the app.
+Share <b>a single event</b> in PDF format. Use this option to send an event summary report to people who don't use Easy3DScore app. PDF is widely supported, and can be viewed on most devices. PDF is also useful, if you want to save an event as file in printable format. Please note, you cannot import PDF files into the app. Only one event can be shared at a time when using PDF format.
 </li>
-<li>Share <b>one or multiple events</b> in an app-specific format. This option supports sharing exact copies of selected event records. You can import them into Easy3DScore app, or save the event record file for backup purposes.</li>
+<li>Share <b>one or multiple events</b> in an app-specific format. This option supports sharing exact copies of selected event records. You can import them into the app, or save them to a file for backup purposes.</li>
 </ol>
 <p>
 To share events
@@ -342,6 +342,16 @@ Choose the format for sharing events. Default is to share in an app-specific for
 <li>choose how you want to send the file</li>
 <li>iOS sharing dialog closes when done</li>
 </ul>
+<p>
+The file that is sent is called <b>e3ds_events.json</b>.
+</p>
+<p>
+<b>Tip: Use the share functionality to backup all or parts of your event history.</b>
+Follow sharing instructions above, use 'Save to Files' in sharing dialog, and choose a location on iCloud Drive.
+You can change the filename before saving, if necessary. 
+Use the Import function to restore event history from iCloud Drive on current or on a new device.
+</p>
+
 
 <h3>Importing events</h3>
 <p>
