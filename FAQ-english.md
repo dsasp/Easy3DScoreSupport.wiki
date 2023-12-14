@@ -139,12 +139,14 @@ Sharing courses means you send a file with course data in an app-specific format
 <p>
 The file that is sent is called <b>e3ds_course.json</b>.
 </p>
+<h4>Backup your courses</h4>
 <p>
-<b>Tip: Use the share functionality to backup your courses.</b>
+<b>Use the share functionality to backup your courses.</b>
 Follow sharing instructions above, use 'Save to Files' in sharing dialog, and choose a location on iCloud Drive.
 You can change the filename before saving, if necessary. 
 Use the Import function to restore courses from iCloud Drive on current or on a new device.
 </p>
+
 
 <h3>Importing courses</h3>
 <p>
