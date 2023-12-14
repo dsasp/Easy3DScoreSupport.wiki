@@ -303,8 +303,9 @@ General event information and archer results are shown.
 <p>
 You can save an event to the event history. Event history is a persistent store for your event data which is kept on your device.
 Saving an event is done on the 'Event Exit' screen. Tap on 'Save' button to add current event to event history.
-<br>
-Note: event history is deleted when removing the app from your device.
+</p>
+<p>
+Note: event history is deleted when removing the app from your device. See section 'Sharing events' below for backup instructions.
 </p>
 
 <h2>How to search event history?</h2>
