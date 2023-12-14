@@ -152,7 +152,7 @@ Erstelle einen Parcours mit Zielinformationen und teile ihn mit Freunden. Diese 
 </p>
 <h3>Teilen von Parcours</h3>
 <p>
-Teilen von Parcours bedeutet eine Datei mit Parcours Daten in einem speziellen Format jemanden zu schicken. Das kann über eine Messenger App, E-Mail oder über andere Möglichkeiten Dateien zwischen iPhones auszutauschen passieren.
+Teilen von Parcours bedeutet eine Datei mit Parcours Daten, in einem speziellen Format, an jemanden zu schicken. Das kann über eine Messenger App, E-Mail oder über andere Möglichkeiten Dateien zwischen iPhones auszutauschen passieren.
 </p>
 <ul>
 <li>gehe zum Startbildschirm</li>
