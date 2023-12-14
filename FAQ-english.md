@@ -120,12 +120,12 @@ Adding course is optional. No course is need to start an event.
 <p>
 You can share courses with others, or import courses shared by others. 
 </p>
-Capture course data and share it with friends. They can import it into the app and use it immediately.
-Ask your friends to share their courses, import them, and start using them for your event.
+Capture course data and share it with others. They can import it into the app and use it immediately.
+Ask others to share their courses, import them, and start using them for your event.
 </p>
 <h3>Sharing courses</h3>
 <p>
-Sharing courses means you send a file with course data in an app-specific format. This can be done via messenger app, email or by any other means available for sharing information on your iPhone.
+Sharing courses means you send a file with course data. This can be done via messenger app, email or by any other means available for sharing information on your iPhone.
 </p>
 <ul>
 <li>go to the start screen</li>
@@ -137,7 +137,7 @@ Sharing courses means you send a file with course data in an app-specific format
 <li>iOS sharing dialog closes when done</li>
 </ul>
 <p>
-The file that is sent is called <b>e3ds_course.json</b>.
+The file being shared is named <b>e3ds_courses.json</b>.
 </p>
 <h4>Backup your courses</h4>
 <p>
@@ -150,7 +150,7 @@ Use the Import function to restore courses from iCloud Drive on current or on a 
 
 <h3>Importing courses</h3>
 <p>
-Importing courses means you import a file containing course data in an app-specific format. 
+Importing courses means you import a file containing course data. 
 The file needs to be on your iPhone or on your iCloud drive. You may receive the file via messenger app, email or other means. Ensure to save the file on your iPhone or on your iCloud Drive. Do not change '.json' file extension when saving. Remember location and name of saved file.
 </p>
 <ul>
@@ -316,6 +316,9 @@ You can search event history. Open the event history, tug the list downwards to 
 
 <h3>Sharing events</h3>
 <p>
+You can share events in event history with others, or import events shared by others.
+</p>
+<p>
 Sharing events means you share a file with event data. This can be done via messenger app, email or by any other means available for sharing information on your iPhone.
 </p>
 <p>
@@ -323,29 +326,29 @@ You have two options to share events.
 </p>
 <ol>
 <li>
-Share <b>a single even in PDF format</b>. Use this option to send an event summary report to people who don't use Easy3DScore app. PDF is widely supported, and can be viewed on most devices. PDF is also useful, if you want to save an event as file in printable format. Please note, you cannot import PDF files into the app. Only one event can be shared at a time when using PDF format.
+Share an event <b>summary</b> in PDF format. PDF format is widely supported, and can be viewed on most devices, i.e. people not using the app can also view the event summary. PDF is also useful, if you want to save a summary as file in printable format. You cannot import PDF format.
 </li>
-<li>Share <b>one or multiple events</b> in APP (app-specific) format. This is the default. It supports sharing exact copies of selected event records. You can import them into the app, or save them as file for backup purposes.</li>
-</ol>
-<p>
-To share events
-</p>
+<ul>
+<li>go to the start screen</li>
+<li>tap on 'Event History', a list of event records is show. List is sorted by date, newest event is at the top of the list.</li>
+<li>tap on a row, event details are shown</li>
+<li>tap 'Share', the standard iOS share dialog opens</li>
+<li>choose how you want to share the file</li>
+<li>iOS sharing dialog closes when done</li>
+</ul>
+<li>Share <b>complete information</b> of selected event(s) as file. The file can imported into the app, or serve as backup of your events.</li>
 <ul>
 <li>go to the start screen</li>
 <li>tap on 'Event History', a list of event records is show. List is sorted by date, newest event is at the top of the list.</li>
 <li>tap on 'Share', a selection list is shown</li>
-</ul>
-<p>
-Choose the format for sharing events. Default is 'APP', i.e. an app-specific, format. Tap 'Change format' to change format.
-</p>
-<ul>
 <li>select item(s) by tapping on a row</li> 
 <li>tap 'Share', the standard iOS share dialog opens</li>
-<li>choose how you want to send the file</li>
+<li>choose how you want to share the file</li>
 <li>iOS sharing dialog closes when done</li>
 </ul>
+</ol>
 <p>
-The file that is sent is called <b>e3ds_events.json</b>.
+The file being shared is named <b>e3ds_events.json</b>.
 </p>
 <p>
 <h4>Backup event history</h4>
@@ -353,7 +356,6 @@ The file that is sent is called <b>e3ds_events.json</b>.
 Follow sharing instructions above, use 'Save to Files' in sharing dialog, and choose a location on iCloud Drive.
 You can change the filename before saving, if necessary. 
 Use the Import function to restore event history from iCloud Drive on current or on a new device.
-<b>Important: Use APP format for backup, PDF cannot be imported.</b>
 </p>
 
 
@@ -515,7 +517,7 @@ Ask your friends to share their scoring systems, import them, and start using th
 </p>
 <h3>Sharing scoring systems</h3>
 <p>
-Sharing scoring systems means you send a file with scoring system data in an app-specific format. This can be done via messenger apps, email or by any other means available for sharing information on your iPhone. Don't worry, its easy.
+Sharing scoring systems means you send a file with scoring system data. This can be done via messenger apps, email or by any other means available for sharing information on your iPhone. Don't worry, its easy.
 </p>
 <ul>
 <li>go to the start screen</li>
@@ -527,7 +529,7 @@ Sharing scoring systems means you send a file with scoring system data in an app
 <li>iOS sharing dialog closes when done</li>
 </ul>
 <p>
-The file that is sent is called <b>e3ds_scoring.json</b>.
+The file being shared is named <b>e3ds_scorings.json</b>.
 </p>
 <p>
 <h4>Backup Scoring Systems</h4>
@@ -539,7 +541,7 @@ Use the Import function to restore scoring systems from iCloud Drive on current 
 
 <h3>Importing scoring systems</h3>
 <p>
-Importing scoring systems means you import a file containing scoring system data in an app-specific format. 
+Importing scoring systems means you import a file containing scoring system data. 
 The file needs to be on your iPhone or on your iCloud drive. You may receive the file via messenger app, email or other means. Ensure to save the file on your iPhone or on your iCloud Drive. Do not change '.json' file extension when saving. Remember location and name of saved file.
 </p>
 <ul>
@@ -554,8 +556,6 @@ The file needs to be on your iPhone or on your iCloud drive. You may receive the
 <p>
 Import does never replace existing scoring systems. A new one is created for every import. Imported scoring systems are marked with (*) at the end of the name. You can edit names after import. 
 </p>
-
-
 
 
 <h2>How to change order of scoring systems?</h2>
