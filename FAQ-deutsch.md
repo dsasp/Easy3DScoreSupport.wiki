@@ -152,40 +152,42 @@ Erstelle einen Parcours mit Zielinformationen und teile ihn mit Freunden. Diese 
 </p>
 <h3>Teilen von Parcours</h3>
 <p>
-Teilen von Parcours bedeutet eine Datei mit maschinen-lesbaren Daten von einem oder mehreren Parcours an andere Personen zu schicken, bzw. für diese zugänglich zu machen. Das kann über Messenger, E-Mail oder über andere Möglichkeiten Dateien zwischen iPhones zu verschicken passieren.
+Teilen von Parcours bedeutet eine Datei mit Parcours Daten in einem speziellen Format jemanden zu schicken. Das kann über eine Messenger App, E-Mail oder über andere Möglichkeiten Dateien zwischen iPhones auszutauschen passieren.
 </p>
 <ul>
 <li>gehe zum Startbildschirm</li>
 <li>tippe auf 'Parcours', die Liste der Parcours erscheint</li>
 <li>tippe auf 'Teilen', eine Auswahlliste erscheint</li>
-<li>wähle einen oder mehrere Parcours durch tippen auf die Zeile</li> 
-<li>tippe auf 'Teilen', die iOS App zum Teilen von Daten öffnet sich</li>
-<li>teile die Parcours Daten, die Teilen App schliesst sich</li>
+<li>wähle einen oder mehrere Einträge durch tippen die Zeile</li> 
+<li>tippe auf 'Teilen', die normale iOS App zum Teilen von Daten öffnet sich</li>
+<li>wähle wie Du die Datei verschicken möchtest, und verschicke die Datei</li>
+<li>die Teilen App schliesst sich</li>
 </ul>
 <p>
-Die Datei die geteilt wird heisst <b>e3ds_parcours.json</b>.
+Die Datei die verschickt wird heisst <b>e3ds_parcours.json</b>.
 </p>
 <p>
-<b>Tipp: Verwende die Teilen Funktion um eine Sicherungskopie aller oder einiger deiner Parcours zu erstellen.</b>
-Folge den Anweisungen oben, wähle beim Teilen 'In Dateien sichern'. Wähle iCloud Drive als Speicherort. Mit der Importieren-Funktion kannst die gesicherten Parcours dann ggfs. auf dem aktuellen, oder einem anderen Gerät vom iCloud Drive wiederherstellen.
+<h4>Sicherungskopie deiner Parcours erstellen</h4>
+<b>Verwende die Teilen Funktion um eine Sicherungskopie aller oder einiger deiner Parcours zu erstellen.</b>
+Folge den Anweisungen oben, wähle beim Teilen 'In Dateien sichern'. Wähle iCloud Drive als Speicherort. Du kannst ggfs. den Namen der Datei vor dem Speichern anpassen. Mit der Importieren-Funktion kannst die gesicherten Daten dann auf dem aktuellen, oder einem anderen Gerät vom iCloud Drive wiederherstellen.
 </p>
 
 
 <h3>Importieren von Parcours</h3>
 <p>
-Parcours importieren bedeutet eine Datei mit Daten von Parcours in die App zu importieren. Die Datei muß sich auf deinem iPhone oder auf deinem iCloud Drive befinden. Du kannst die Datei über einen Messenger, E-Mail oder andere Wege erhalten. Speichere die Datei auf deinem iPhone oder deinem iCloud Drive. Die Dateiendung '.json' muß erhalten bleiben. Merke dir wo du die Datei gespeichert hast und wie sie heisst. Du benötigst diese Information im nächsten Schritt.
+Parcours importieren bedeutet eine Datei mit Daten von Parcours in die App zu importieren. Die Datei muß sich auf deinem iPhone oder auf deinem iCloud Drive befinden. Du kannst die Datei über eine Messenger App, E-Mail oder andere Wege erhalten. Speichere die Datei auf deinem iPhone oder deinem iCloud Drive. Die Dateiendung '.json' muß erhalten bleiben. Merke dir wo du die Datei gespeichert hast und wie sie heisst. Du benötigst diese Information im nächsten Schritt.
 </p>
 <ul>
 <li>gehe zum Startbildschirm</li>
 <li>tippe auf 'Parcours', die Liste der Parcours erscheint</li>
 <li>tippe auf 'Importieren', der Bildschirm für den Import erscheint</li>
-<li>tippe auf das Order Symbol um eine Datei zu wählen, die iOS App zur Auswahl einer Datei erscheint</li> 
-<li>navigiere zu der Datei mit den Daten des Parcours und tippe darauf</li>
-<li>Parcours Daten aus der Datei werden angezeigt, das verschafft dir einen Überblick was importiert wird</li>
-<li>tippe auf 'Importieren' um die/den Parcours zu importieren</li>
+<li>tippe auf das Order Symbol um eine Datei zu wählen, die iOS App 'Dateien' erscheint</li> 
+<li>navigiere zu der Datei mit den Daten und tippe darauf</li>
+<li>Daten aus der Datei werden angezeigt, das verschafft dir einen Überblick was importiert wird</li>
+<li>tippe auf 'Importieren' um die Daten in die App zu importieren</li>
 </ul>
 <p>
-Der Import eines Parcours ersetzt niemals einen vorhandenen Parcours. Es wird immer ein neuer Parcours angelegt. Importierte Parcours bekommen (*) an den Namen angehängt. Das kannst du später ändern. 
+Import ersetzt niemals einen vorhandenen Parcours. Es wird immer ein neuer Parcours angelegt. Importierte Parcours bekommen (*) an den Namen angehängt. Das kannst du später ändern. 
 </p>
 
 
@@ -467,9 +469,11 @@ Teilen von Wertungsarten bedeutet eine Datei mit den Definitionen der Wertungsar
 Die Datei die geteilt wird heisst <b>e3ds_wertung.json</b>.
 </p>
 <p>
-<b>Tipp: Verwende die Teilen Funktion um eine Sicherungskopie der von dir angelegten oder angepassten Wertungsarten zu erstellen.</b>
-<br>Folge den Anweisungen oben, wähle beim Teilen 'In Dateien sichern'. Wähle iCloud Drive als Speicherort. Mit der Importieren-Funktion kannst die gesicherten Wertungsarten dann ggfs. auf dem aktuellen, oder einem anderen Gerät vom iCloud Drive wiederherstellen.
+<h4>Sicherungskopie von Wertungsarten erstellen</h4>
+<b>Verwende die Teilen Funktion um eine Sicherungskopie der von Dir erstellten oder angepassten Wertungsarten zu erstellen.</b>
+Folge den Anweisungen oben, wähle beim Teilen 'In Dateien sichern'. Wähle iCloud Drive als Speicherort. Du kannst ggfs. den Namen der Datei vor dem Speichern anpassen. Mit der Importieren-Funktion kannst die gesicherten Daten dann auf dem aktuellen, oder einem anderen Gerät vom iCloud Drive wiederherstellen.
 </p>
+
 
 <h3>Importieren von Wertungsarten</h3>
 <p>
