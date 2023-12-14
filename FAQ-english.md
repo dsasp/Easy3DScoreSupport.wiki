@@ -323,9 +323,9 @@ You have two options to share events.
 </p>
 <ol>
 <li>
-Share <b>a single event</b> in PDF format. Use this option to send an event summary report to people who don't use Easy3DScore app. PDF is widely supported, and can be viewed on most devices. PDF is also useful, if you want to save an event as file in printable format. Please note, you cannot import PDF files into the app. Only one event can be shared at a time when using PDF format.
+Share <b>a single even in PDF format</b>. Use this option to send an event summary report to people who don't use Easy3DScore app. PDF is widely supported, and can be viewed on most devices. PDF is also useful, if you want to save an event as file in printable format. Please note, you cannot import PDF files into the app. Only one event can be shared at a time when using PDF format.
 </li>
-<li>Share <b>one or multiple events</b> in an app-specific format. This option supports sharing exact copies of selected event records. You can import them into the app, or save them to a file for backup purposes.</li>
+<li>Share <b>one or multiple events</b> in standard-, i.e. app-specific, format. This is the default. It supports sharing exact copies of selected event records. You can import them into the app, or save them to a file for backup purposes.</li>
 </ol>
 <p>
 To share events
@@ -336,7 +336,7 @@ To share events
 <li>tap on 'Share', a selection list is shown</li>
 </ul>
 <p>
-Choose the format for sharing events. Default is to share in an app-specific format. If you want to send the event in PDF format, tap on the control right to 'Share in PDF format'.
+Choose the format for sharing events. Default is 'APP', i.e. an app-specific, format. Tap 'Change format' to change format.
 </p>
 <ul>
 <li>select item(s) by tapping on a row</li> 
