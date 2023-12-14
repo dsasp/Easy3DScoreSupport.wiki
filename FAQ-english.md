@@ -120,12 +120,12 @@ Adding course is optional. No course is need to start an event.
 <p>
 You can share courses with others, or import courses shared by others. 
 </p>
-Capture course data and share it with friends. They can import the course into the app and use it immediately.
-Ask your friends to share their courses, import them, and start using courses for your event.
+Capture course data and share it with friends. They can import it into the app and use it immediately.
+Ask your friends to share their courses, import them, and start using them for your event.
 </p>
 <h3>Sharing courses</h3>
 <p>
-Sharing courses means you send a file with course data in an app-specific format. This can be done via messenger apps, email or by any other means available for sharing information on your iPhone. Don't worry, its easy.
+Sharing courses means you send a file with course data in an app-specific format. This can be done via messenger app, email or by any other means available for sharing information on your iPhone. Don't worry, its easy.
 </p>
 <ul>
 <li>go to the start screen</li>
@@ -161,7 +161,7 @@ The file needs to be on your iPhone or on your iCloud drive. You may receive the
 <li>tap 'Import' to load data into the app</li>
 </ul>
 <p>
-Course import does never replace existing courses. A new course is created for every import. Imported courses are marked with (*) at the end of the course name. You can edit names after import. 
+Import does never replace existing courses. A new one is created for every import. Imported courses are marked with (*) at the end of the course name. You can edit names after import. 
 </p>
 
 
@@ -314,7 +314,7 @@ You can search event history. Open the event history, tug the list downwards to 
 
 <h3>Sharing events</h3>
 <p>
-Sharing events means you share a file with event data. This can be done via messengers, email or by any other means available for sharing information on your iPhone. Don't worry, its easy.
+Sharing events means you share a file with event data. This can be done via messenger app, email or by any other means available for sharing information on your iPhone. Don't worry, its easy.
 </p>
 <p>
 You have two options to share events.
@@ -323,7 +323,7 @@ You have two options to share events.
 <li>
 Share <b>a single event</b> in PDF format. Use this option to send an event summary report to people who don't use Easy3DScore app. PDF is widely supported, and can be viewed on most devices. PDF is also useful, if you want to save an event as file in printable format. Please note, you cannot import PDF files into the app.
 </li>
-<li>Share <b>one or multiple events</b> in an app-specific format. This option supports sharing exact copies of selected event records. You can import them into Easy3DScore app (V1.7.1 or later), or save the event record file for backup purposes.</li>
+<li>Share <b>one or multiple events</b> in an app-specific format. This option supports sharing exact copies of selected event records. You can import them into Easy3DScore app, or save the event record file for backup purposes.</li>
 </ol>
 <p>
 To share events
@@ -336,10 +336,9 @@ To share events
 <li>select event(s) to share, the tap 'Share', the standard iOS dialog for sharing information is shown</li>
 </ul>
 
-
 <h3>Importing events</h3>
 <p>
-Importing events means you import a file containing event data. The file needs to be on your iPhone or on your iCloud drive. You may receive the file via messenger, email or other means. Ensure to save the file on your iPhone or on your iCloud Drive. Do not change '.json' file extension when saving. Remember location and name of saved file - you'll need it later on.
+Importing events means you import a file containing event data in an app-specific format. The file needs to be on your iPhone or on your iCloud drive. You may receive the file via messenger, email or other means. Ensure to save the file on your iPhone or on your iCloud Drive. Do not change '.json' file extension when saving. Remember location and name of saved file - you'll need it later on.
 </p>
 <ul>
 <li>go to the start screen</li>
@@ -351,7 +350,7 @@ Importing events means you import a file containing event data. The file needs t
 <li>tap 'Import' to import event data</li>
 </ul>
 <p>
-Event import does never replace existing event records. A new event record is created for every import. Imported records are marked with (*) at the end of the name. You can edit names after import. 
+Import does never replace existing event records. A new one is created for every import. Imported records are marked with (*) at the end of the name. You can edit names after import. 
 </p>
 
 <h2>Can I update records in event history?</h2>
@@ -525,7 +524,7 @@ The file needs to be on your iPhone or on your iCloud drive. You may receive the
 <li>tap on 'Scoring', the list of courses is shown</li>
 <li>tap on 'Import', the import screen is shown</li>
 <li>tap on the Folder icon to select a file, the iOS Files app opens</li> 
-<li>navigate to the file holding course data and tap on the file</li>
+<li>navigate to the file holding scoring system data and tap on the file</li>
 <li>data read from the file is shown for review</li>
 <li>tap 'Import' to load data into the app</li>
 </ul>
