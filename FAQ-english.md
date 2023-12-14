@@ -348,10 +348,12 @@ Choose the format for sharing events. Default is to share in an app-specific for
 The file that is sent is called <b>e3ds_events.json</b>.
 </p>
 <p>
-<b>Tip: Use the share functionality to backup all or parts of your event history.</b>
+<h4>Backup event history</h4>
+<b>Use the share functionality to backup all or parts of your event history.</b>
 Follow sharing instructions above, use 'Save to Files' in sharing dialog, and choose a location on iCloud Drive.
 You can change the filename before saving, if necessary. 
 Use the Import function to restore event history from iCloud Drive on current or on a new device.
+<b>Important: DO NOT use PDF format for sharing, PDF cannot be imported.</b>
 </p>
 
 
@@ -528,7 +530,8 @@ Sharing scoring systems means you send a file with scoring system data in an app
 The file that is sent is called <b>e3ds_scoring.json</b>.
 </p>
 <p>
-<b>Tip: Use the share functionality to backup your scoring systems.</b>
+<h4>Backup Scoring Systems</h4>
+<b>Use the share functionality to backup your scoring systems.</b>
 Follow sharing instructions above, use 'Save to Files' in sharing dialog, and choose a location on iCloud Drive.
 You can change the filename before saving, if necessary. 
 Use the Import function to restore scoring systems from iCloud Drive on current or on a new device.
