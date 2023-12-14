@@ -330,10 +330,17 @@ To share events
 </p>
 <ul>
 <li>go to the start screen</li>
-<li>tap on 'Event History', a list of saved event records is show. List is sorted by date, newest event is at the top of the list.
-<li>tap on 'Share' to open the screen to select events to be shared</li>
-<li>the default format for sharing is the app-specific format, tap button right to 'Share in PDF format' to change</li>
-<li>select event(s) to share, the tap 'Share', the standard iOS dialog for sharing information is shown</li>
+<li>tap on 'Event History', a list of event records is show. List is sorted by date, newest event is at the top of the list.</li>
+<li>tap on 'Share', a selection list is shown</li>
+</ul>
+<p>
+Choose the format for sharing events. Default is to share in an app-specific format. If you want to send the event in PDF format, tap on the control right to 'Share in PDF format'.
+</p>
+<ul>
+<li>select item(s) by tapping on a row</li> 
+<li>tap 'Share', the standard iOS share dialog opens</li>
+<li>choose how you want to send the file</li>
+<li>iOS sharing dialog closes when done</li>
 </ul>
 
 <h3>Importing events</h3>
@@ -343,15 +350,16 @@ Importing events means you import a file containing event data in an app-specifi
 <ul>
 <li>go to the start screen</li>
 <li>tap on 'Event history', the list of event records is shown</li>
-<li>tap on 'Import', the event import screen is shown</li>
-<li>tap on the Folder icon to select a file, the standard iOS files dialog is shown</li> 
-<li>navigate to the file holding event data and tap on the file</li>
-<li>event data read from the file is shown for review</li>
-<li>tap 'Import' to import event data</li>
+<li>tap on 'Import', the import screen is shown</li>
+<li>tap on the Folder icon to select a file, the iOS Files app opens</li> 
+<li>navigate to the file holding course data and tap on the file</li>
+<li>data read from the file is shown for review</li>
+<li>tap 'Import' to load data into the app</li>
 </ul>
 <p>
 Import does never replace existing event records. A new one is created for every import. Imported records are marked with (*) at the end of the name. You can edit names after import. 
 </p>
+
 
 <h2>Can I update records in event history?</h2>
 <p>
