@@ -125,7 +125,7 @@ Ask your friends to share their courses, import them, and start using them for y
 </p>
 <h3>Sharing courses</h3>
 <p>
-Sharing courses means you send a file with course data in an app-specific format. This can be done via messenger app, email or by any other means available for sharing information on your iPhone. Don't worry, its easy.
+Sharing courses means you send a file with course data in an app-specific format. This can be done via messenger app, email or by any other means available for sharing information on your iPhone.
 </p>
 <ul>
 <li>go to the start screen</li>
@@ -314,7 +314,7 @@ You can search event history. Open the event history, tug the list downwards to 
 
 <h3>Sharing events</h3>
 <p>
-Sharing events means you share a file with event data. This can be done via messenger app, email or by any other means available for sharing information on your iPhone. Don't worry, its easy.
+Sharing events means you share a file with event data. This can be done via messenger app, email or by any other means available for sharing information on your iPhone.
 </p>
 <p>
 You have two options to share events.
@@ -355,7 +355,7 @@ Use the Import function to restore event history from iCloud Drive on current or
 
 <h3>Importing events</h3>
 <p>
-Importing events means you import a file containing event data in an app-specific format. The file needs to be on your iPhone or on your iCloud drive. You may receive the file via messenger, email or other means. Ensure to save the file on your iPhone or on your iCloud Drive. Do not change '.json' file extension when saving. Remember location and name of saved file - you'll need it later on.
+Importing events means you import a file containing event data in an app-specific format. The file needs to be on your iPhone or on your iCloud drive. You may receive the file via messenger, email or other means. Ensure to save the file on your iPhone or on your iCloud Drive. Do not change '.json' file extension when saving. Remember location and name of saved file.
 </p>
 <ul>
 <li>go to the start screen</li>
