@@ -140,9 +140,9 @@ The file being shared is named <b>e3ds_courses.json</b>.
 </p>
 <h4>Backup your courses</h4>
 <p>
-<b>Use the share functionality to backup your courses.</b>
-Follow sharing instructions above, use 'Save to Files' in sharing dialog, and choose a location on iCloud Drive.
-You can change the filename before saving, if necessary. 
+<b>Use the share functionality to backup courses.</b>
+Follow sharing instructions above, select 'Save to Files' in sharing dialog, and choose a folder on iCloud Drive.
+You can optionally change the default filename before saving. 
 Use the Import function to restore courses from iCloud Drive on current or on a new device.
 </p>
 
@@ -353,8 +353,8 @@ The file being shared is named <b>e3ds_events.json</b>.
 <p>
 <h4>Backup event history</h4>
 <b>Use the share functionality to backup all or parts of your event history.</b>
-Follow sharing instructions above, use 'Save to Files' in sharing dialog, and choose a location on iCloud Drive.
-You can change the filename before saving, if necessary. 
+Follow sharing instructions above, select 'Save to Files' in sharing dialog, and choose a folder on iCloud Drive.
+You can optionally change the default filename before saving. 
 Use the Import function to restore event history from iCloud Drive on current or on a new device.
 </p>
 
@@ -534,8 +534,8 @@ The file being shared is named <b>e3ds_scorings.json</b>.
 <p>
 <h4>Backup Scoring Systems</h4>
 <b>Use the share functionality to backup your scoring systems.</b>
-Follow sharing instructions above, use 'Save to Files' in sharing dialog, and choose a location on iCloud Drive.
-You can change the filename before saving, if necessary. 
+Follow sharing instructions above, select 'Save to Files' in sharing dialog, and choose a folder on iCloud Drive.
+You can optionally change the default filename before saving. 
 Use the Import function to restore scoring systems from iCloud Drive on current or on a new device.
 </p>
 
