@@ -183,7 +183,6 @@ Note: You must select a course for an event to allow adding/editing of target in
 </b>
 </p>
 
-
 <p>
 You can also add/edit target information when creating a new course or when editing a previously created course with or w/o target information.
 </p>
@@ -195,6 +194,7 @@ You can also add/edit target information when creating a new course or when edit
 <li>tap on 'New' to add a new course, or tap on a row to edit existing course. Enter data.</li> 
 <li>tap 'Done' to save your input, 'Cancel' to discard changes</li>
 </ul>
+
 <p>
 You must enter course name, other fields are optional.
 <b>
@@ -216,7 +216,7 @@ To review full details of the scoring systems
 <li>tap on a row for full details</li> 
 </ul>
 <p>
-The list includes some famous 3D scoring systems.
+The list includes some famous 3D scoring systems, and some scoring systems for shooting target faces.
 </p>
 <p>
 <b>
@@ -301,7 +301,7 @@ General event information and archer results are shown.
 <h2>Can I save an event?</h2>
 <p>
 You can save an event to the event history. Event history is a persistent store for your event data which is kept on your device.
-Saving an event is done on the 'Event Exit' screen. Tap on 'Save' button to add current event to event history.
+Saving an event is done on the 'Event Exit' screen. Tap on 'Save' button to save current event to event history.
 </p>
 <p>
 Note: event history is deleted when removing the app from your device. See section 'Sharing events' below for backup instructions.
