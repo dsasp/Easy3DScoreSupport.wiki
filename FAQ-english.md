@@ -205,22 +205,20 @@ Adding course is optional. No course is need to start an event.
 
 <h2>Which scorings systems are available?</h2> 
 <p>
-You can checkout scoring systems from the selection screen when starting a new event.
-The selection screen does show scoring system name and a short description.
-<p>
-To review full details of the scoring systems
-
+The app comes with a set of built-in scoring systems. This includes scoring systems for 3D archery as well as scoring systems suitable for shooting target faces. You can modify built-in scorings system, or create your own, new scoring systems.
 </p>
+<p>
+You select a scoring system from the selection screen when starting a new event.
+The selection screen does show scoring system name and a short description, but this is only a subset of the actual scoring system information. To review full details:
 <ul>
-<li>go to the start screen and tap on 'Scoring', the list of scoring systems is shown</li>
-<li>tap on a row for full details</li> 
+<li>go to the start screen</li>
+<li>tap on 'Scoring', the list of scoring systems is shown</li>
+<li>tap on a row to review details</li> 
 </ul>
-<p>
-The list includes some famous 3D scoring systems, and some scoring systems for shooting target faces.
-</p>
+
 <p>
 <b>
-You can modify existing scorings systems or add new scoring systems.
+
 </b>
 </p>
 <p>
