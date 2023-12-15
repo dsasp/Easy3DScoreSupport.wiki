@@ -241,7 +241,7 @@ see FAQs below for details on 'New' / 'Edit'.
 
 <h2>How do I track scores for a target?</h2>
 <p>
-Once you started a new event the scoring screen for the first target is shown. 
+When starting a new event, the scoring screen for the first target is shown. 
 Screen shows the number of the current target and the list of archers set for the event.
 Every row has archer's name and archer's score for the target.
 </p>
