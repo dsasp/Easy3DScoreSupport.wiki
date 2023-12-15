@@ -571,22 +571,25 @@ The first entry in the list of scorings systems is preset for new event.
 
 <h2>Can I restores built-in scoring systems?</h2>
 <p>
-You can restore built-in scoring systems. <b>This resets your changes and removes new scoring systems you might have added.</b>
+You can restore built-in scoring systems. <b>This resets all of your changes and removes new scoring systems you created.</b>
 </p>
 <ul>
 <li>go to the start screen, tap on 'Scoring'. Available scorings systems are shown.</li>
-<li>tap on the 'Reset' icon in top right corner and confirm reset</li>
+<li>tap on 'Edit', then 'Reset'</li>
+<li>confirm reset</li>
 </ul>
 
 <h2>How can I donate to support development?</h2>
 <p>
-The app is available for free w/o any restrictions. If you like the app and want to donate to support development
+The app is available for free, but app development requires significant time and resources. Please support app development with a donation.
+</p>
 <ul>
-<li>Go to the start screen and tap on 'About'</li>
-<li>Tap on 'Donate to support app development', this will open a new screen</li>
-<li>Tap on the amount you want to donate. Confirm in-app-purchase.</li>
+<li>go to the start screen, tap on 'Donate'</li>
+<li>tap on the amount you want to donate</li>
+<li>confirm in-app-purchase</li>
 </ul>
-Note: App does display a dialog asking for a donation from time-to-time. Select 'Donate' to donate, select 'Remind me later' to close the dialog. Make a donating to prevent the dialog from showing again. 
+<p>
+Note: App does display a dialog asking for a donation from time-to-time. Select 'Donate' to donate, select 'Remind me later' to close the dialog. A donation does prevent the dialog from showing again. 
 </p>
 
 <h2>More questions?</h2>
