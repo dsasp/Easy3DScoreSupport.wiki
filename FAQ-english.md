@@ -43,18 +43,17 @@ when starting a new event.
 
 <ul>
 <li>go to the start screen</li>
-<li>tap on 'Archers', the list of archers is shown</li>
-<li>the list is empty when using the app for the first time</li>
-<li>tap on 'New' to add an archer, enter data</li> 
+<li>tap on 'Archers', the list of archers is shown, the list is empty when using the app for the first time</li>
+<li>tap on 'New' to add an archer, enter archer information</li> 
 <li>tap 'Done' to save your input</li>
 </ul>
 
 <p>
 You must enter archer's name, other fields are optional.
-<b>You must add at least one archer prior to starting an event.</b>
+<b>You must add at least one archer befor you can start an event.</b>
 </p>
 <p>
-Use 'Edit' to delete archers or change order of archers in the list. Please note that <b>first archer
+Tap 'Edit' to delete archers or to change order of archers in the list. Please note that <b>first archer
 in the list is automatically pre-selected for new event.</b>
 </p>
 
@@ -66,8 +65,8 @@ The first archer in the list of archers is automatically pre-selected for new ev
 <ul>
 <li>go to the start screen</li>
 <li>tap on 'Archers', the list of archers is shown</li>
-<li>tap on 'Edit' to change order or delete archer</li> 
-<li>put your finger on the three horizontal lines right to archer's name then shift entry</li>
+<li>tap on 'Edit' to change order or to delete archer</li> 
+<li>put your finger on the three horizontal lines right to archer's name then shift entry up or down</li>
 <li>tap 'Done' to save your updates</li>
 </ul>
 <p>
