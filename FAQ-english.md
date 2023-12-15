@@ -98,7 +98,7 @@ Capture course data and target information, then share the course with friends. 
 <h2>How do I create/edit a course?</h2>
 <p>
 You can create a new course either from the start screen or from the course selection list
-when starting a new event. Edit is possible from start screen only.
+when starting a new event.
 </p>
 
 <ul>
