@@ -13,14 +13,14 @@ Information about the app and the most current FAQs are available in the
 <li>tap on 'New Event', the screen for event configuration is shown</li>
 </ul>
 <p>
-Tap on a row to change an event configuration item.
+Tap on a row to change event configuration item.
 </p>
 <ul>
-<li>change event name or accept the default</li>
+<li>change event name, or accept the default</li>
 <li>add archer(s) to the event (*)</li>
-<li>select a scoring system or use the default (**)</li>
-<li>select a course or continue w/o course</li>
-<li>adjust Extended Settings or use the default settings</li>
+<li>select a scoring system, or use the default (**)</li>
+<li>select a course, or continue w/o course</li>
+<li>adjust Extended Settings, or use the default settings</li>
 <li>tap on 'Start event'</li>
 </ul>
 <p>
@@ -92,7 +92,7 @@ when starting a new event.
 <li>go to the start screen</li>
 <li>tap on 'Archers', the list of archers is shown, the list is empty when using the app for the first time</li>
 <li>tap on 'New' to add an archer, enter archer information</li> 
-<li>tap 'Done' to save your input, 'Cancel' to discard changes.</li>
+<li>tap 'Save' to save your input, 'Cancel' to discard changes.</li>
 </ul>
 
 <p>
@@ -100,7 +100,7 @@ You must enter archer's name, other fields are optional.
 <b>You must add at least one archer before you can start an event.</b>
 </p>
 <p>
-Tap 'Edit' to delete archers or rearrange archers in the list. Please note that <b>first archer
+Tap 'Edit' to delete archers or to rearrange archers in the list. Please note that <b>first archer
 in the list is automatically pre-selected for new event.</b>
 </p>
 
@@ -117,7 +117,7 @@ The first archer in the list of archers is automatically pre-selected for new ev
 <li>tap 'Done' to save your updates</li>
 </ul>
 <p>
-Hint: The default scoring system for new event can be changed as well (see below).
+Hint: The default scoring system for new event can be changed in a similar manner.
 </p>
 
 <h2>Why using a course?</h2>
@@ -219,7 +219,7 @@ Target information consists of target description and target distance. Descripti
 <p>
 There are multiple ways to add/edit target information. 
 <br><br>
-First option is to add/edit target information during an event. Select an existing course for the event and start the event. The scoring screen for the first target is shown. Tap on 'Target 1', this will open a screen to view/edit target information. Press 'Save' to save changes, 'Cancel' to discard changes. Target description is now show below 'Target 1'. Repeat above steps for other targets.
+First option is to add/edit target information during an event. Select an existing course for the event and start the event. The scoring screen for the first target is shown. Tap on 'Target 1', this will open a screen to view/edit target information. Tap 'Save' to save changes, 'Cancel' to discard changes. Target description is now show below 'Target 1'. Repeat above steps for other targets.
 <br><br>
 <b>
 Note: You must select a course for an event to allow adding/editing of target information during the event. Tap on 'Target #' has no effect if no course was selected. Text 'Target #' is blue if edit is possible. 
@@ -232,8 +232,9 @@ Second option is to add/edit target information when creating a new course, or t
 
 <ul>
 <li>go to the start screen</li>
-<li>tap on 'Courses', the list of courses is shown. List is empty when using the app for the first time.</li>
-<li>tap on 'New' to add a new course, or tap on a row to edit existing course. Enter course data in upper part of screen.</li> 
+<li>tap on 'Courses', the list of courses is shown. List is empty when using the app for the first time</li>
+<li>tap on 'New' to add a new course, or tap on a row to edit existing course</li>
+<li>enter course data in upper part of screen</li> 
 <li>tap on 'Edit targets', target editing screen is shown, on this screen you can</li>
 <ul>
 <li>append new targets to the end of the list (tap on + icon)</li>
@@ -242,7 +243,7 @@ Second option is to add/edit target information when creating a new course, or t
 <li>edit targets in the list (tap on target row)</li>
 </ul>
 <li>tap 'Save' to save target changes, 'Cancel' to discard target updates. Target editing screen closes.</li>
-<li>tap 'Save' again to save course updates (incl. target updates), 'Cancel' to discard all changes</li>
+<li><b>tap 'Save' again to save course updates (incl. target updates)</b>, 'Cancel' to discard all changes</li>
 </ul>
 
 <p>
