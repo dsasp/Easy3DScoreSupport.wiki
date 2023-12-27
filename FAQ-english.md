@@ -45,15 +45,15 @@ when starting a new event.
 <li>go to the start screen</li>
 <li>tap on 'Archers', the list of archers is shown, the list is empty when using the app for the first time</li>
 <li>tap on 'New' to add an archer, enter archer information</li> 
-<li>tap 'Done' to save your input</li>
+<li>tap 'Done' to save your input, 'Cancel' to discard changes.</li>
 </ul>
 
 <p>
 You must enter archer's name, other fields are optional.
-<b>You must add at least one archer befor you can start an event.</b>
+<b>You must add at least one archer before you can start an event.</b>
 </p>
 <p>
-Tap 'Edit' to delete archers or to change order of archers in the list. Please note that <b>first archer
+Tap 'Edit' to delete archers or rearrange archers in the list. Please note that <b>first archer
 in the list is automatically pre-selected for new event.</b>
 </p>
 
@@ -102,9 +102,9 @@ You can create a new course from the start screen, or from the course selection 
 
 <ul>
 <li>go to the start screen</li>
-<li>tap on 'Course', the list of courses is shown</li>
+<li>tap on 'Courses', a list of available courses is shown</li>
 <li>the list is empty when using the app for the first time</li>
-<li>tap on 'New' to create a new course, or tap on a row to edit existing course. Enter data.</li> 
+<li>tap 'New' to create a new course, or tap on a row to edit existing course. Enter data.</li> 
 <li>tap 'Save' to save your input, 'Cancel' to discard changes</li>
 </ul>
 <p>
@@ -172,10 +172,10 @@ Target information consists of target description and target distance. Descripti
 <p>
 There are multiple ways to add/edit target information. 
 <br><br>
-First option is to add/edit target information during an event. Select a course for the event and start the event. The scoring screen for the first target is shown. Tap on 'Target 1', this will open a screen to view/edit target information. Press 'Save' to save changes, 'Cancel' to discard changes. Target description is now show below 'Target 1'. Repeat above steps for other targets.
+First option is to add/edit target information during an event. Select an existing course for the event and start the event. The scoring screen for the first target is shown. Tap on 'Target 1', this will open a screen to view/edit target information. Press 'Save' to save changes, 'Cancel' to discard changes. Target description is now show below 'Target 1'. Repeat above steps for other targets.
 <br><br>
 <b>
-Note: You must select a course for an event to allow adding/editing of target information during the event. Tap on 'Target #' has no effect if no course was selected. 'Target #' is blue if edit is possible. 
+Note: You must select a course for an event to allow adding/editing of target information during the event. Tap on 'Target #' has no effect if no course was selected. Text 'Target #' is blue if edit is possible. 
 </b>
 </p>
 
@@ -192,7 +192,7 @@ Second option is to add/edit target information when creating a new course, or t
 <li>append new targets to the end of the list (tap on + icon)</li>
 <li>delete targets from the list (tap on - icon)</li>
 <li>rearrange targets in the list (tap on arrow up/down icon)</li>
-<li>edit targets in the list (tap on row)</li>
+<li>edit targets in the list (tap on target row)</li>
 </ul>
 <li>tap 'Save' to save target changes, 'Cancel' to discard target updates. Target editing screen closes.</li>
 <li>tap 'Save' again to save course updates (incl. target updates), 'Cancel' to discard all changes</li>
@@ -216,30 +216,11 @@ The selection screen does show scoring system name and a short description, but 
 <ul>
 <li>go to the start screen</li>
 <li>tap on 'Scoring', the list of scoring systems is shown</li>
-<li>tap on a row to review details</li> 
-</ul>
-
-<p>
-<b>
-
-</b>
-</p>
-<p>
-Tap on 'New' to
-<ul>
-<li>add a new scoring system</li>
+<li>tap on a row to view details</li> 
 </ul>
 </p>
 <p>
-Tap on 'Edit' to 
-<ul>
-<li>delete scoring systems</li>
-<li>change order of scoring systems,<b>first scoring system in list is the default setting for new event</b></li>
-<li>restore built-in scoring systems</li>
-</ul>
-</p>
-<p>
-see FAQs below for details on 'New' / 'Edit'.
+see FAQs below for further details on scoring systems.
 </p>
 
 
