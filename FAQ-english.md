@@ -98,7 +98,7 @@ Use Extended Setting (see below) 'Automatic target switch' if you want the app t
 
 <h2>How do I move to next/previous target?</h2>
 <p>
-You can move between targets at any time. Useful to review/update scores of previous target, or to skip targets.
+You can move between targets at any time. This is useful to review/update scores of previous targets, to skip targets, or to start event at target other than target 1 (e.g. when on 3D tournament).
 </p>
 Moving forward to next target
 <ul>
@@ -119,7 +119,7 @@ You can review intermediate results at any time.
 </ul>
 <p>
 General event information and archers sorted by total score will show.
-Tap on a row for full archer details.
+Tap on a row for archer result details.
 </p>
 
 
@@ -144,20 +144,6 @@ Saving an event is done on the 'Event Exit' screen. Tap on 'Save' button to save
 </p>
 <p>
 Note: event history is deleted when removing the app from your device. See section 'Sharing events' below for backup instructions.
-</p>
-<h2>How do I track scores for a target?</h2>
-<p>
-When starting a new event, the scoring screen for the first target is shown. 
-Screen shows the number of the current target and the list of archers set for the event.
-Every row has archer's name and archer's score for the target.
-</p>
-<ul>
-<li>tap on a row to enter archer's score</li>
-<li>select scores, when ready tap 'Done'</li>
-</ul>
-
-<p>
-Use Extended Setting (see below) 'Automatic target switch' if you want the app to automatically switch to next target when scoring is completed, i.e. score for all archers has been set.
 </p>
 
 
