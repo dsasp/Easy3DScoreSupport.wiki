@@ -39,7 +39,7 @@ scoring systems in the list. <b>Move your preferred scoring system to the top of
 Extended settings allow to configure certain aspects of app behavior.
 You can change extended settings on the 'New Event' screen. Tap on the
 pencil icon to open the Extended Settings screen. Make you changes, then
-tap 'Done'. Settings are persistent.
+tap 'Save'. Settings are persistent.
 </p>
 The following extended settings are available
 <ul>
