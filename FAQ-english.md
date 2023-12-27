@@ -161,7 +161,7 @@ Adding course is optional. No course is need to start an event.
 </b>
 </p>
 
-<h2>How to share/import a course?</h2>
+<h2>How to share/import courses?</h2>
 <p>
 You can share courses with others, or import courses shared by others. 
 </p>
