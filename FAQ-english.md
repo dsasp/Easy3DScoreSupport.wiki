@@ -206,24 +206,6 @@ Adding course is optional. No course is need to start an event.
 </p>
 
 
-<h2>Which scorings systems are available?</h2> 
-<p>
-The app comes with a set of built-in scoring systems. This includes scoring systems for 3D archery as well as scoring systems suitable for shooting target faces. You can modify built-in scorings system, or create your own, new scoring systems.
-</p>
-<p>
-You select a scoring system from the selection screen when starting a new event.
-The selection screen does show scoring system name and a short description, but this is only a subset of the actual scoring system information. To review full details:
-<ul>
-<li>go to the start screen</li>
-<li>tap on 'Scoring', the list of scoring systems is shown</li>
-<li>tap on a row to view details</li> 
-</ul>
-</p>
-<p>
-see FAQs below for further details on scoring systems.
-</p>
-
-
 <h2>How do I track scores for a target?</h2>
 <p>
 When starting a new event, the scoring screen for the first target is shown. 
@@ -377,7 +359,7 @@ You can update selected event properties in event history. Editable properties i
 </ul>
 
 
-<h2>What are Extended Settings?</h2>
+<h2>What are Event Extended Settings?</h2>
 <p>
 Extended settings allow to configure certain aspects of app behavior.
 You can change extended settings on the 'New Event' screen. Tap on the
@@ -422,6 +404,23 @@ Default for this setting is 'off'.
 <p>
 <b>Important: </b>Voice announcement requires 'Ring'/'Silent' switch on the iPhone set to 'Ring', i.e. read marker on the switch not visible.
 Check position of the switch and adjust audio volume settings. If switch position is 'Silent' and/or volume is too low you cannot hear voice announcements. 
+</p>
+
+<h2>Which scorings systems are available?</h2> 
+<p>
+The app comes with a set of built-in scoring systems. This includes scoring systems for 3D archery as well as scoring systems suitable for shooting target faces. You can modify built-in scorings system, or create your own, new scoring systems.
+</p>
+<p>
+You select a scoring system from the selection screen when starting a new event.
+The selection screen does show scoring system name and a short description, but this is only a subset of the actual scoring system information. To review full details:
+<ul>
+<li>go to the start screen</li>
+<li>tap on 'Scoring', the list of scoring systems is shown</li>
+<li>tap on a row to view details</li> 
+</ul>
+</p>
+<p>
+see FAQs below for further details on scoring systems.
 </p>
 
 
