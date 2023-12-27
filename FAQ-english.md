@@ -81,6 +81,85 @@ Default for this setting is 'off'.
 Check position of the switch and adjust audio volume settings. If switch position is 'Silent' and/or volume is too low you cannot hear voice announcements. 
 </p>
 
+<h2>How do I track scores for a target?</h2>
+<p>
+When starting a new event, the scoring screen for the first target is shown. 
+Screen shows the number of the current target and the list of archers set for the event.
+Every row has archer's name and archer's score for the target.
+</p>
+<ul>
+<li>tap on a row to enter archer's score</li>
+<li>select scores, when ready tap 'Done'</li>
+</ul>
+
+<p>
+Use Extended Setting (see below) 'Automatic target switch' if you want the app to automatically switch to next target when scoring is completed, i.e. score for all archers has been set.
+</p>
+
+<h2>How do I move to next/previous target?</h2>
+<p>
+You can move between targets at any time. Useful to review/update scores of previous target, or to skip targets.
+</p>
+Moving forward to next target
+<ul>
+<li>tap on the blue arrow showing the number of next target</li>
+</ul>
+Moving backward to previous target
+<ul>
+<li>tap on the blue arrow showing the number of previous target</li>
+</ul>
+
+
+<h2>Can I look at intermediate results during the event?</h2>
+<p>
+You can review intermediate results at any time.
+</p>
+<ul>
+<li>tap on 'Statistics' to show intermediate results</li>
+</ul>
+<p>
+General event information and archers sorted by total score will show.
+Tap on a row for full archer details.
+</p>
+
+
+<h2>How to exit an event?</h2>
+<p>
+You can exit an event at any time. Tap on 'Exit' to leave the event.
+General event information and archer results are shown.
+</p>
+<ul>
+<li>tap on a row for archer details</li>
+<li>tap 'Exit' again and confirm leaving the event</li>
+<li>to continue event, tap on '< Back' in top left corner</li>
+</ul>
+<p>
+<b>Leaving the event will delete all event data.</b> Use 'Save' button to store event in event history for later review.
+</p>
+
+<h2>Can I save an event?</h2>
+<p>
+You can save an event to the event history. Event history is a persistent store for your event data which is kept on your device.
+Saving an event is done on the 'Event Exit' screen. Tap on 'Save' button to save current event to event history.
+</p>
+<p>
+Note: event history is deleted when removing the app from your device. See section 'Sharing events' below for backup instructions.
+</p>
+<h2>How do I track scores for a target?</h2>
+<p>
+When starting a new event, the scoring screen for the first target is shown. 
+Screen shows the number of the current target and the list of archers set for the event.
+Every row has archer's name and archer's score for the target.
+</p>
+<ul>
+<li>tap on a row to enter archer's score</li>
+<li>select scores, when ready tap 'Done'</li>
+</ul>
+
+<p>
+Use Extended Setting (see below) 'Automatic target switch' if you want the app to automatically switch to next target when scoring is completed, i.e. score for all archers has been set.
+</p>
+
 
 <h2>How to add an archer?</h2>
 <p>
@@ -254,70 +333,6 @@ Adding course is optional. No course is need to start an event.
 </p>
 
 
-<h2>How do I track scores for a target?</h2>
-<p>
-When starting a new event, the scoring screen for the first target is shown. 
-Screen shows the number of the current target and the list of archers set for the event.
-Every row has archer's name and archer's score for the target.
-</p>
-<ul>
-<li>tap on a row to enter archer's score</li>
-<li>select scores, when ready tap 'Done'</li>
-</ul>
-
-<p>
-Use Extended Setting (see below) 'Automatic target switch' if you want the app to automatically switch to next target when scoring is completed, i.e. score for all archers has been set.
-</p>
-
-<h2>How do I move to next/previous target?</h2>
-<p>
-You can move between targets at any time. Useful to review/update scores of previous target, or to skip targets.
-</p>
-Moving forward to next target
-<ul>
-<li>tap on the blue arrow showing the number of next target</li>
-</ul>
-Moving backward to previous target
-<ul>
-<li>tap on the blue arrow showing the number of previous target</li>
-</ul>
-
-
-<h2>Can I look at intermediate results during the event?</h2>
-<p>
-You can review intermediate results at any time.
-</p>
-<ul>
-<li>tap on 'Statistics' to show intermediate results</li>
-</ul>
-<p>
-General event information and archers sorted by total score will show.
-Tap on a row for full archer details.
-</p>
-
-
-<h2>How to exit an event?</h2>
-<p>
-You can exit an event at any time. Tap on 'Exit' to leave the event.
-General event information and archer results are shown.
-</p>
-<ul>
-<li>tap on a row for archer details</li>
-<li>tap 'Exit' again and confirm leaving the event</li>
-<li>to continue event, tap on '< Back' in top left corner</li>
-</ul>
-<p>
-<b>Leaving the event will delete all event data.</b> Use 'Save' button to store event in event history for later review.
-</p>
-
-<h2>Can I save an event?</h2>
-<p>
-You can save an event to the event history. Event history is a persistent store for your event data which is kept on your device.
-Saving an event is done on the 'Event Exit' screen. Tap on 'Save' button to save current event to event history.
-</p>
-<p>
-Note: event history is deleted when removing the app from your device. See section 'Sharing events' below for backup instructions.
-</p>
 
 <h2>How to search event history?</h2>
 <p>
