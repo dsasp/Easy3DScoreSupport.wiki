@@ -34,6 +34,53 @@ scoring systems in the list. <b>Move your preferred scoring system to the top of
  new default (see instructions below).</b>
 </p>
 
+<h3>Event Extended Settings</h2>
+<p>
+Extended settings allow to configure certain aspects of app behavior.
+You can change extended settings on the 'New Event' screen. Tap on the
+pencil icon to open the Extended Settings screen. Make you changes, then
+tap 'Done'. Settings are persistent.
+</p>
+The following extended settings are available
+<ul>
+<li>Accelerated Scoring</li>
+<li>Automatic target switch</li>
+<li>Voice announcement</li>
+</ul>
+
+<h4>Accelerated Scoring</h4>
+<p>
+Option affects scoring systems w/ multiple arrows per target/end only.  
+<br>
+If enabled, open scores are automatically scored as 'miss'. Option can help minimize no. of taps required to complete scoring, but also disables score completeness checks. Warnings for missing scores are disabled (because these are considered 'miss').
+<br>
+Please note that you still need to score at least one arrow per target/end. 
+<br>
+Default for this setting is 'off'.
+</p>
+
+<h4>Automatic target switch</h4>
+<p>
+Setting changes app behaviour when scoring of current target is completed, i.e. scores for all archers have been set. If enabled, the app will automatically switch to next target when scoring is completed. You save one tap. The disadvantage is you cannot review scores before moving on. 
+<br>
+Default for this setting is 'off'.
+</p>
+
+<h4>Voice announcement</h4>
+<p>
+Setting enables voice announcement of scores.
+</p>
+<p>
+You can switch off voice announcements at any time during an event. Tap on the button with the speaker icon (bottom center of screen) while on the screen showing current target and archers with scores. Tap again to switch it on. 
+The button does only show if voice announcement has been enabled in Extended Settings. 
+<br>
+Default for this setting is 'off'.
+</p>
+<p>
+<b>Important: </b>Voice announcement requires 'Ring'/'Silent' switch on the iPhone set to 'Ring', i.e. read marker on the switch not visible.
+Check position of the switch and adjust audio volume settings. If switch position is 'Silent' and/or volume is too low you cannot hear voice announcements. 
+</p>
+
 
 <h2>How to add an archer?</h2>
 <p>
@@ -359,52 +406,6 @@ You can update selected event properties in event history. Editable properties i
 </ul>
 
 
-<h2>What are Event Extended Settings?</h2>
-<p>
-Extended settings allow to configure certain aspects of app behavior.
-You can change extended settings on the 'New Event' screen. Tap on the
-pencil icon to open the Extended Settings screen. Make you changes, then
-tap 'Done'. Settings are persistent.
-</p>
-The following extended settings are available
-<ul>
-<li>Accelerated Scoring</li>
-<li>Automatic target switch</li>
-<li>Voice announcement</li>
-</ul>
-
-<h3>Accelerated Scoring</h3>
-<p>
-Option affects scoring systems w/ multiple arrows per target/end only.  
-<br>
-If enabled, open scores are automatically scored as 'miss'. Option can help minimize no. of taps required to complete scoring, but also disables score completeness checks. Warnings for missing scores are disabled (because these are considered 'miss').
-<br>
-Please note that you still need to score at least one arrow per target/end. 
-<br>
-Default for this setting is 'off'.
-</p>
-
-<h3>Automatic target switch</h3>
-<p>
-Setting changes app behaviour when scoring of current target is completed, i.e. scores for all archers have been set. If enabled, the app will automatically switch to next target when scoring is completed. You save one tap. The disadvantage is you cannot review scores before moving on. 
-<br>
-Default for this setting is 'off'.
-</p>
-
-<h3>Voice announcement</h3>
-<p>
-Setting enables voice announcement of scores.
-</p>
-<p>
-You can switch off voice announcements at any time during an event. Tap on the button with the speaker icon (bottom center of screen) while on the screen showing current target and archers with scores. Tap again to switch it on. 
-The button does only show if voice announcement has been enabled in Extended Settings. 
-<br>
-Default for this setting is 'off'.
-</p>
-<p>
-<b>Important: </b>Voice announcement requires 'Ring'/'Silent' switch on the iPhone set to 'Ring', i.e. read marker on the switch not visible.
-Check position of the switch and adjust audio volume settings. If switch position is 'Silent' and/or volume is too low you cannot hear voice announcements. 
-</p>
 
 <h2>Which scorings systems are available?</h2> 
 <p>
