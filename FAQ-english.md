@@ -540,7 +540,7 @@ Import does never replace existing scoring systems. A new one is created for eve
 </p>
 
 
-<h2>How to change order of scoring systems?</h2>
+<h2>Can I change the default scoring system for new event?</h2>
 <p>
 You can change order of scoring systems. This allows to implicitly set the default scoring system for new event.
 The first entry in the list of scorings systems is preset for new event.
