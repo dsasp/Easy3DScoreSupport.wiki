@@ -340,7 +340,7 @@ You have two options to share events. The options differ in terms of the data fo
 </p>
 <ol>
 <li>
-<b>Share event summary in PDF format</b>. PDF format is widely supported, and can be viewed on most devices. Use this option to share event information with people not using Easy3DScore. PDF format is also useful to save a summary in a printable format. Please note, you cannot import PDF format into the app.
+<b>Share a summary of an event in PDF format</b>. PDF format is widely supported, and can be viewed on most devices. Use this option to share event summary with people not using Easy3DScore. PDF format is also useful to save a summary in a printable format. Please note, you cannot import PDF format into the app.
 </li>
 <ul>
 <li>go to the start screen</li>
