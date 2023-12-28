@@ -555,7 +555,8 @@ Move your favorite scoring system to the top of the list.
 
 <h2>Can I restores built-in scoring systems?</h2>
 <p>
-You can restore built-in scoring systems.<b>This resets all of your changes and removes any scoring systems you created.</b>
+Easy3DScore ships with a set of built-in scoring systems. You can restore built-in scoring systems if needed.
+<b>Warning: this resets all your changes and removes any scoring systems you created.</b>
 </p>
 <ul>
 <li>go to the start screen, tap on 'Scoring'. Available scorings systems are shown.</li>
