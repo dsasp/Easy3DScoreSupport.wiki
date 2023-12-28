@@ -338,10 +338,11 @@ Sharing events means you share a file with event data. This can be done via mess
 <p>
 You have two options to share events. The options differ in terms of the data format used when sharing the event information. 
 </p>
-<ol>
-<li>
-<b>Share a summary of an event in PDF format</b>. PDF format is widely supported, and can be viewed on most devices. Use this option to share event summary with people not using Easy3DScore. PDF format is also useful to save a summary in a printable format. Please note, you cannot import PDF format into the app.
-</li>
+
+<h4>Share a summary of an event in PDF format</h4>
+<p>
+PDF format is widely supported, and can be viewed on most devices. Use this option to share event summary with people not using Easy3DScore. PDF format is also useful to save a summary in a printable format. Please note, you cannot import PDF format into the app, and you can share only one event summary at a time.
+</p>
 <ul>
 <li>go to the start screen</li>
 <li>tap on 'Event History', a list of event records is show. List is sorted by date, newest event is at the top of the list.</li>
@@ -350,7 +351,14 @@ You have two options to share events. The options differ in terms of the data fo
 <li>choose how you want to share the file</li>
 <li>iOS sharing dialog closes when done</li>
 </ul>
-<li><b>Share full information</b> of selected event(s) as file. Use this option to share events with people using Easy3DScore app. The shared file can be imported into the app, or serve as backup of your events.</li>
+<p>
+The file being shared is named <b>e3ds_event_date.json</b>.
+</p>
+
+<h4>Share full information of selected event(s) as file.</h4>
+<p>
+Use this option to share events with people using Easy3DScore app. The shared file can be imported into the app, or serve as backup of your events. You can share one or multiple events at a time.
+</p>
 <ul>
 <li>go to the start screen</li>
 <li>tap on 'Event History', a list of event records is show. List is sorted by date, newest event is at the top of the list.</li>
@@ -360,13 +368,12 @@ You have two options to share events. The options differ in terms of the data fo
 <li>choose how you want to share the file</li>
 <li>iOS sharing dialog closes when done</li>
 </ul>
-</ol>
 <p>
 The file being shared is named <b>e3ds_events.json</b>.
 </p>
 <p>
 <h4>Backup event history</h4>
-<b>Use the share functionality to backup all or parts of your event history.</b>
+<b>Use <b>Sharing of full information</b> to backup all or parts of your event history.</b>
 Follow sharing instructions above, select 'Save to Files' in sharing dialog, and choose a folder on iCloud Drive.
 You can optionally change the default filename before saving. 
 Use the Import function to restore event history from iCloud Drive on current or on a new device.
@@ -424,7 +431,6 @@ The selection screen does show scoring system name and a short description, but 
 </p>
 
 
-
 <h2>How do I modify a scoring system?</h2>
 <p>
 The app supports modifying all built-in scorings systems. You can 
@@ -465,7 +471,7 @@ App supports adding new scoring systems. These can be configured to your needs.
 <li>ensure to check above settings before moving on to next step (no. of arrows/scoring areas cannot be changed later on)</li>
 <li>tap on 'Add scores', the screen to set scores for arrows by scoring areas is shown</li>
 <li>enter names of the scoring areas and respective scores</li>
-<li>tap on 'Done' in top right corner to save the new scoring system</li>
+<li>tap 'Save' to save new scoring system, tap Discard to discard changes</li>
 </ul>
 
 <b>Hint:</b> In case a new version of the app includes new/updated scoring systems (see version info in App Store), you will
