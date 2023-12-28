@@ -350,7 +350,7 @@ You have two options to share events. The options differ in terms of the data fo
 <li>choose how you want to share the file</li>
 <li>iOS sharing dialog closes when done</li>
 </ul>
-<li><b>Share full information</b> of selected event(s) as file. Use this option to share events with people using Easy3DScore app. The file can be imported into the app, or serve as backup of your events.</li>
+<li><b>Share full information</b> of selected event(s) as file. Use this option to share events with people using Easy3DScore app. The shared file can be imported into the app, or serve as backup of your events.</li>
 <ul>
 <li>go to the start screen</li>
 <li>tap on 'Event History', a list of event records is show. List is sorted by date, newest event is at the top of the list.</li>
@@ -403,11 +403,10 @@ You can update selected event properties in event history. Editable properties i
 <li>to update archer information tap on archer's row</li>
 <ul>
 <li>enter new name and/or bow information</li>
-<li>tap Done to accept changes, Cancel to discard.</li>
+<li>tap Save to save changes, Cancel to discard changes.</li>
 </ul>
-<li>tap Done to save all changes (incl. updates to archers), Cancel to discard all changes.</li>
+<li><b>tap Save again</b> to save all changes (incl. updates to archers), Cancel to discard all changes.</li>
 </ul>
-
 
 
 <h2>Which scorings systems are available?</h2> 
@@ -423,9 +422,7 @@ The selection screen does show scoring system name and a short description, but 
 <li>tap on a row to view details</li> 
 </ul>
 </p>
-<p>
-see FAQs below for further details on scoring systems.
-</p>
+
 
 
 <h2>How do I modify a scoring system?</h2>
@@ -438,7 +435,7 @@ modify scoring system name and description, arrow scores by scoring area, and ad
 <li>go to the start screen, and tap on 'Scoring', scoring systems are shown</li>
 <li>tap on a row to open the details/edit view, then tap 'Edit'</li>
 <li>make your updates</li>
-<li>tap 'Done' to save your updates</li>
+<li>tap 'Save' to save your updates, Cancel to discard changes.</li>
 </ul>
 
 <p>
@@ -487,7 +484,7 @@ You can delete scoring systems.
 <li>go to the start screen, tap on 'Scoring', the list of scoring systems is shown</li>
 <li>tap on 'Edit', then 'Move/Delete'</li>
 <li>tap on - to delete a scoring system</li>
-<li>tap 'Done' when ready</li>
+<li>tap 'Save' to save changes, 'Discard' to discard changes</li>
 </ul>
 <p>
 Note: built-in scoring systems will be automatically restored when deleting all entries from the list.
@@ -543,22 +540,22 @@ Import does never replace existing scoring systems. A new one is created for eve
 </p>
 
 
-<h2>Can I change the default scoring system for new event?</h2>
+<h2>Can I change scoring system pre-selected for new event?</h2>
 <p>
-You can change order of scoring systems. This allows to implicitly set the default scoring system for new event.
-The first entry in the list of scorings systems is preset for new event.
+The first entry in the list of scorings systems is pre-selected for new event.
+Move your favorite scoring system to the top of the list.
 </p>
 
 <ul>
 <li>go to the start screen, tap on 'Scoring', the list of scoring systems is shown</li>
 <li>tap on 'Edit', then 'Move/Delete'</li>
-<li>move entries as needed (3-lines icon on the right)</li>
-<li>tap 'Done'</li> 
+<li>move entries as needed (put your finger 3-lines icon on the right and move it up/down)</li>
+<li>tap 'Save' to save changes, 'Discard' to discard changes</li> 
 </ul>
 
 <h2>Can I restores built-in scoring systems?</h2>
 <p>
-You can restore built-in scoring systems. <b>This resets all of your changes and removes new scoring systems you created.</b>
+You can restore built-in scoring systems.<b>This resets all of your changes and removes any scoring systems you created.</b>
 </p>
 <ul>
 <li>go to the start screen, tap on 'Scoring'. Available scorings systems are shown.</li>
