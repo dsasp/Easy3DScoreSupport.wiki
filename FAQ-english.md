@@ -319,27 +319,28 @@ Adding course is optional. No course is need to start an event.
 </p>
 
 
-
-<h2>How to search event history?</h2>
+<h2>Can I search event history?</h2>
 <p>
-You can search event history. Open the event history, tug the list downwards to reveal a searchbar. Enter your search text, event records matching your search text are shown. Tap Cancel to end search. Search also works for deleting records from event history. Tap Edit and enter a search text to find specific records to be deleted from event history.
+You can search event history. 
+</p>
+<p>
+Open the event history, tug the list downwards to reveal a search bar. Enter your search text, event records matching search text are shown. Tap Cancel to end search. Search also works for deleting records from event history. Tap Edit and enter a search text to find specific records to be deleted from event history.
 </p>
 
 <h2>How to share/import events?</h2>
-
-<h3>Sharing events</h3>
 <p>
-You can share events in event history with others, or import events shared by others.
+You can share events from event history, or import events into event history.
 </p>
+<h3>Sharing events</h3>
 <p>
 Sharing events means you share a file with event data. This can be done via messenger app, email or by any other means available for sharing information on your iPhone.
 </p>
 <p>
-You have two options to share events.
+You have two options to share events. The options differ in terms of the data format used when sharing the event information. 
 </p>
 <ol>
 <li>
-Share an event <b>summary</b> in PDF format. PDF format is widely supported, and can be viewed on most devices, i.e. people not using the app can also view the event summary. PDF is also useful, if you want to save a summary as file in printable format. You cannot import PDF format.
+<b>Share event summary in PDF format</b>. PDF format is widely supported, and can be viewed on most devices. Use this option to share event information with people not using Easy3DScore. PDF format is also useful to save a summary in a printable format. Please note, you cannot import PDF format into the app.
 </li>
 <ul>
 <li>go to the start screen</li>
@@ -349,7 +350,7 @@ Share an event <b>summary</b> in PDF format. PDF format is widely supported, and
 <li>choose how you want to share the file</li>
 <li>iOS sharing dialog closes when done</li>
 </ul>
-<li>Share <b>complete information</b> of selected event(s) as file. The file can imported into the app, or serve as backup of your events.</li>
+<li><b>Share full information</b> of selected event(s) as file. Use this option to share events with people using Easy3DScore app. The file can be imported into the app, or serve as backup of your events.</li>
 <ul>
 <li>go to the start screen</li>
 <li>tap on 'Event History', a list of event records is show. List is sorted by date, newest event is at the top of the list.</li>
