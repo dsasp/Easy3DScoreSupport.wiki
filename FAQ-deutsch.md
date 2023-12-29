@@ -16,21 +16,146 @@ im <a href="https://github.com/dsasp/Easy3DScoreSupport/wiki/Deutsche-Version">E
 Tippe auf eine Zeile um eine Einstellung anzupassen.
 </p>
 <ul>
-<li>verwende den vorgeschlagenen Rundennamen oder passe ihn an</li> 
+<li>verwende den vorgeschlagenen Rundennamen, oder passe ihn an</li> 
 <li>füge Schützen zu deiner Runde hinzu (*)</li>
-<li>wähle eine Wertungsart oder verwende die voreingestellte Wertungsart (**)</li>
-<li>wähle einen Parcours oder starte die Runde ohne Parcours</li>
-<li>passe die Erweiterten Einstellungen an oder verwende die Standardeinstellungen</li>
+<li>wähle eine Wertungsart, oder verwende die voreingestellte Wertungsart (**)</li>
+<li>wähle einen Parcours, oder starte die Runde ohne Parcours</li>
+<li>passe die Erweiterten Einstellungen an, oder verwende die Standardeinstellungen</li>
 <li>tippe auf 'Runde starten'</li>
 </ul>
 <p>
 (*) Der erste Schütze in der Schützenliste ist automatisch für eine Runde vorgewählt. 
-<b>Tipp: Schiebe dich an die erste Stelle der Liste damit du immer automatisch ausgewählt bist.</b>
+<b>Tipp: Schiebe Dich an den Anfang der Liste damit du immer automatisch ausgewählt bist.</b>
 </p>
 <p>
 (**) Die voreingestellte Wertungsart für eine neue Runde ist der erste Eintrag in der Liste der Wertungsarten. 
 <b>Tipp: Schiebe die meistgenutzte Wertungsart an den Anfang der Liste. Damit wird sie die Voreinstellung.</b> 
 </p>
+
+
+<h3>Was sind Erweiterte Einstellungen einer Runde?</h3>
+<p>
+Erweiterte Einstellungen ermöglichen es das Verhalten der App während einer Runde anzupassen. Du kannst die erweiterten
+Einstellungen vor dem Start einer neuen Runde anpassen indem du auf das Stiftsymbol tippst. Der 
+Bildschirm für Erweiterte Einstellungen öffnet sich. Zum Schliessen auf 'Speichern' tippen.
+Die Einstellungen werden permanent gespeichert.
+</p>
+Folgende Einstellungen gibt es
+<ul>
+<li>Vereinfachte Wertung</li>
+<li>Automatisch zum nächsten Ziel wechseln</li>
+<li>Sprachansagen</li>
+</ul>
+<p>
+
+<h4>Vereinfachte Wertung</h4>
+<p>
+Diese Option betrifft nur Wertungen mit mehreren Pfeilen pro Ziel/Passe. Sie hat keinen Einfluss auf Wertungen bei denen nur ein Pfeil geschossen wird.
+<br>
+Aktivierung der Option bewirkt dass nicht gewertete Pfeile automatisch als Fehlschuss gewertet werden. Die Anzahl der erforderlichen Eingaben wird dadurch minimiert,
+die App warnt dich aber nicht mehr bei vergessenen Trefferwertungen (da diese jetzt automatisch als Fehlschuss gewertet werden). 
+<br>
+<b>Bitte beachten:</b> es muss trotzdem weiterhin mindestens ein Pfeil pro Ziel/Passe gewertet werden.
+<br>
+Die Standardeinstellung für diese Option ist 'nicht aktiviert'.
+</p>
+
+<h4>Automatisch zum nächsten Ziel wechseln</h4>
+<p>
+Die Einstellung verändert das Verhalten der App wenn die Wertung des aktuellen Ziels abgeschlossen ist, d.h. Wertungen für alle Schützen eingegeben wurden. Bei Aktivierung wechselt die App automatisch zum nächsten Ziel sobald alle Schützen gewertet wurden. Du sparst einmal tippen um zum nächsten Ziel zu wechseln, kannst dafür aber die Wertungen vor dem Wechsel zum nächsten Ziel nicht mehr überprüfen. 
+Die Standardeinstellung für diese Option ist 'nicht aktiviert'.
+
+<h4>Sprachansagen</h4>
+<p>
+Die Einstellung aktiviert/deaktiviert die Sprachansage für Wertungen während einer Runde. 
+</p>
+<p>
+Bei Bedarf kann während einer Runde die Ansage zeitweise oder für den Rest der Runde deaktiviert werden. Tippe dazu auf die Fläche mit dem Lautsprechersymbol unten in der Mitte (auf dem Bildschirm auf dem das aktuelle Ziel mit den Schützen/Wertungen angezeigt wird). Durch nochmaliges tippen kannst du die Sprachansage wieder aktivieren. 
+Die Schaltfläche mit dem Lautsprechersymbol erscheint nur wenn Sprachansagen in den 'Erweiterte Einstellungen' zuvor aktiviert wurden.
+<br>
+Die Standardeinstellung für diese Option ist 'nicht aktiviert'.
+</p>
+<p>
+<b>Wichtig: </b>Sprachansage erfordert dass der Schalter "Klingeln/Lautlos" auf der linken Seite des iPhones auf "Klingeln" steht, d.h. die rote Markierung ist nicht zu sehen. Bitte die Position des Schalters überprüfen und die Lautstärke so einstellen dass die Ansage zu hören ist. Bei zu geringer Lautstärke und/oder falscher Schalterposition ist die Sprachansage nicht hörbar.
+</p>
+
+
+
+
+<h2>Wie erfasse ich Treffer für ein Ziel?</h2>
+<p>
+Nach Beginn einer neuen Runde erscheint der Bildschirm für die
+Treffereingabe des ersten Ziels.
+</p>
+<p>
+Die Nummer des aktuellen Ziels wird angezeigt. Die Liste der Schützen
+in der Runde erscheint darunter. Die Liste zeigt den Namen und die Punktzahl des Schützen für das Ziel.
+</p>
+<ul>
+<li>tippe auf die Zeile eines Schützen um Treffer einzugeben</li>
+<li>wähle die passenden Treffer durch antippen, dann tippe auf 'Fertig'</li>
+</ul>
+
+<p>
+Falls du in den Erweiterten Einstellungen für die Runde 'Automatisch zum nächsten Ziel wechseln' gewählt hast wechselt die App zum nächsten Ziel sobald alle Schützen gewertet wurden. 
+</p>
+
+
+<h2>Wie komme ich zum nächsten/vorherigen Ziel?</h2>
+<p>
+Du kannst jederzeit zwischen Zielen wechseln.
+Damit kannst du Ergebnisse von vorherigen Zielen überprüfen/korrigieren, Ziele überspringen, oder die Runde an einem beliebigen Ziel starten (nützlich wenn Du auf einem 3D Turnier bist).
+</p>
+Wechsel zum nächsten Ziel
+<ul>
+<li>tippe auf den blauen Pfeil mit der Nummer des nächsten Ziels</li>
+</ul>
+Wechsel zum vorherigen Ziel
+<ul>
+<li>tippe auf den blauen Pfeil mit der Nummer des vorherigen Ziels</li>
+</ul>
+
+
+<h2>Kann ich Zwischenergebnisse während der Runde anschauen?</h2>
+<p>
+Du kannst dir während einer Runde jederzeit Zwischenergebnisse anzeigen lassen.
+</p>
+<ul>
+<li>tippe auf 'Statistik' um Zwischenergebnisse anzuzeigen</li>
+<li>Information zur Runde und die Schützen mit absteigender Gesamtpunktzahl werden angezeigt</li>
+<li>tippe auf 'Fertig' um zum vorherigen Bildschirm zurückzukehren</li>
+</ul>
+<p>
+Tippe auf den Namen eines Schützen um detaillierte Ergebnisse zu sehen.
+</p>
+
+
+<h2>Wie beende ich die Runde?</h2>
+<p>
+Du kannst eine Runde jederzeit beenden.
+</p>
+<p>
+Tippe auf 'Beenden' um die Runde zu verlassen.
+Informationen über die Runde und Ergebnisse der Schützen werden angezeigt.
+</p>
+<ul>
+<li>tippe auf eine Zeile um detaillierte Ergebnisse für einen Schützen anzuzeigen</li>
+<li>zum endgültigen beenden der Runde auf 'Beenden' tippen und bestätigen</li>
+<li>um mit der Runde fortzufahren links oben auf 'Zurück' tippen</li>
+</ul>
+<p>
+<b>Beenden der Runde löscht alle Daten der Runde.</b> Tippe auf 'Speichern' um die Runde vor dem Verlassen zu sichern, danach nochmal auf 'Beenden' tippen.
+</p>
+
+<h2>Kann ich eine Runde sichern?</h2>
+<p>
+Du kannst eine Runde vor dem Verlassen sichern. Die Daten der Runde werden dann lokal auf deinem Gerät gespeichert, und können später analysiert werden. Zum Sichern der aktuellen Runde musst du vor dem Verlassen der Runde auf 'Sichern' tippen. Die Runde erscheint nach dem Sichern in 'Gesicherte Runden'. Dort kannst Du, falls erforderlich, den Rundennamen oder ausgewählte Infomation der Schützen anpassen.
+</p>
+<p>
+Nach dem Sichern der Runde nochmals auf Beenden tippen um die gesicherte Runde zu verlassen.
+</p>
+
+
 
 <h2>Wie lege ich Schützen an?</h2>
 <p>
@@ -41,21 +166,22 @@ beim Start einer neuen Runde angelegt werden.
 <li>gehe zum Startbildschirm und tippe auf 'Schützen', die Liste der Schützen erscheint</li>
 <li>beim ersten Aufruf ist die Liste leer</li>
 <li>tippe auf 'Neu' um einen Schützen hinzuzufügen</li> 
-<li>tippe auf 'Fertig' um deine Eingaben zu speichern</li>
+<li>gibt die Daten ein</li> 
+<li>Speichern sichert deine Eingaben, Abbrechen verwirft die Änderungen</li>
 </ul>
 <p>
 Der Schützenname muß eingetragen werden, die anderen Felder sind optional.
 <b>Mindestens ein Schütze ist erforderlich um eine Runde zu starten.</b>
 </p>
 <p>
-Tippe auf 'Bearbeiten' um Schützen zu löschen oder die Position eines Schützen in der Schützenliste anzupassen. 
-<b>Der erste Schütze in der Liste wird automatisch für jede neue Runde vorausgewählt. Schiebe dich an Position eins,
+Tippe auf 'Bearbeiten' um Schützen zu löschen oder die Reihenfolge in der Liste zu ändern. 
+<b>Der erste Schütze in der Liste wird automatisch für eine neue Runde vorausgewählt. Schiebe Dich an Position eins,
 dann bist du bei jeder Runde automatisch dabei.</b>
 </p>
 
 <h2>Wie ändere ich den Standard Schützen für eine neue Runde?</h2>
 <p>
-Der erste Schütze in der Schützenliste wird automatisch für jede neue Runde vorausgewählt. 
+Der erste Schütze in der Schützenliste wird automatisch für eine neue Runde vorausgewählt. 
 Du kannst die Reihenfolge ändern.
 </p>
 <ul>
@@ -65,44 +191,9 @@ Du kannst die Reihenfolge ändern.
 <li>tippe auf 'Fertig' um deine Änderungen zu speichern</li>
 </ul>
 <p>
-Tipp: Die voreingestellte Wertungsart für neue Runden lässt sich auch anpassen (s.u.).
+Tipp: Die voreingestellte Wertungsart für neue Runden lässt sich auch anpassen.
 </p>
 
-<h2>Welche Wertungsarten gibt es?</h2> 
-<p>
-Eine Übersicht der Wertungsarten siehst du in der Auswahlliste beim Starten einer neuen Runde.
-In der Auswahlliste wird nur der Name und eine Kurzbeschreibung angezeigt. 
-</p>
-<p>
-Um alle Details zu den Wertungsarten zu sehen
-<ul>
-<li>gehe zum Startbildschirm und tippe auf 'Wertung', die Liste der Wertungsarten erscheint</li>
-<li>tippe auf eine Zeile um die Details einer Wertungsart anzuzeigen</li>
-</ul>
-
-<p>
-Die Liste enthält eine Reihe bekannter Wertungsarten.
-</p>
-<p>
-<b>Alle Wertungsarten können von dir angepasst werden. Neue Wertungsarten können hinzugefügt werden.</b>
-</p>
-<p>
-Tippe auf 'Neu' um 
-<ul>
-<li>eine neue Wertungsart hinzuzufügen</li>
-</ul>
-</p>
-<p>
-Tippe auf 'Bearbeiten' um 
-<ul>
-<li>nicht benötigte Wertungsarten zu löschen</li>
-<li>die Reihenfolge der Wertungsarten zu ändern,<b>die erste Wertungsart ist die Voreinstellung für eine neue Runde</b></li>
-<li>die vordefinierten Wertungsarten wiederherzustellen</li>
-</ul>
-</p>
-<p>
-Siehe Fragen/Antworten unten für weitergehende Information zu 'Neu' / 'Bearbeiten'.
-</p>
 
 
 <h2>Wozu brauche ich einen Parcours?</h2>
@@ -110,21 +201,21 @@ Siehe Fragen/Antworten unten für weitergehende Information zu 'Neu' / 'Bearbeit
 Du brauchst keinen Parcours um eine Runde zu starten. Das geht auch ohne. 
 </p>
 <p>
-Ein Parcours kann aber zusätzliche, nützliche Information welche in die Runde übernommen wird enthalten. Der Name des Parcours wird z.B. mit den Ergebnissen gespeichert wenn du die Runde sicherst. Damit kannst du später nachvollziehen wo die Runde war. Andere Information im Parcours, z.B. Zielentfernung, wird für die Trefferauswertung der Runde verwendet.
+Ein Parcours kann aber zusätzliche, nützliche Information welche in der Runde verwendet wird enthalten. Der Name des Parcours wird z.B. mit den Ergebnissen gespeichert wenn du die Runde sicherst. Damit kannst du später nachvollziehen wo die Runde war. Andere Information, z.B. Zielentfernung, wird für die Trefferauswertung der Runde verwendet.
 </p>
 <p>
-Ein Parcours kann Information zu Zielen enthalten. Zielinformation besteht aus einer Beschreibung (z.B. Hirsch), der Entfernung und Notizen. 
-Die Beschreibung wird automatisch während der Runde auf dem Bildschirm für die Treffereingabe angezeigt. Durch tippen auf 'Ziel #' kann die Zielinformation komplett angezeigt und bearbeitet werden, d.h. du kannst Zielinformation auch während der Runde bearbeiten. Voraussetzung ist dass ein Parcours für die Runde ausgewählt wurde. Zielentfernung, sofern vorhanden, wird in das Ergebnis der Runde übernommen. Sind Entfernungen angegeben erfolgt eine zusätzliche Auswertung der Treffer nach Entfernung.
+Ein Parcours kann Information zu Zielen enthalten. Zielinformation besteht aus einer Ziel-Beschreibung (z.B. Hirsch), der Entfernung und Notizen. 
+Die Beschreibung wird automatisch während der Runde auf dem Bildschirm für die Treffereingabe angezeigt. Durch tippen auf 'Ziel #' kann die Zielinformation komplett angezeigt und bearbeitet werden. Damit kannst Du Zielinformation auch während der Runde bearbeiten. Voraussetzung ist, dass ein Parcours für die Runde ausgewählt wurde. Zielentfernung, sofern vorhanden, wird in das Ergebnis der Runde übernommen. Sind Entfernungen angegeben erfolgt eine zusätzliche Auswertung der Treffer nach Entfernung.
 </p>
 <p>
-<b>Tipp:</b> Ein Parcours ist nicht nur für eine 3D Runde nützlich. Du kannst einen Parcours auch beim Schiessen auf Scheiben einsetzen. Lege einen Parcours an und füge ein Ziel pro Passe hinzu. Gibt die Entfernung für jedes Ziel (jede Passe) ein. Wenn du den Parcours jetzt für eine Scheiben-Runde verwendest bekommst du eine Auswertung der Treffer nach Entfernung.
+<b>Tipp:</b> Ein Parcours ist nicht nur für eine 3D Runde nützlich. Du kannst einen Parcours auch beim Schiessen auf Scheiben einsetzen. Lege einen Parcours an und füge ein Ziel pro Passe hinzu. Gibt die Entfernung für jede Passe ein. Wenn du den Parcours jetzt für eine Scheiben-Runde verwendest bekommst du eine Auswertung der Treffer nach Entfernung.
 </p>
 <p>
-Hilfe zum definieren von Zielinformation findest du unten.
+Hilfe zum definieren von Zielinformation findest du weiter unten.
 </p>
 <p>
 Du kannst einen von dir erstellte Parcours mit Freunden teilen, oder einen Parcours importieren den jemand geteilt hat.
-Erstelle einen Parcours mit Zielinformation und teile ihn mit Freunden. Diese können den Parcours importieren und dann für ihre Runden verwenden. 
+Erstelle einen Parcours mit Zielinformation und teile ihn mit Freunden. Diese können den Parcours importieren und direkt für ihre Runden verwenden. 
 </p>
 
 <h2>Wie lege ich einen Parcours an?</h2>
@@ -136,7 +227,8 @@ beim Start einer neuen Runde angelegt werden.
 <li>gehe zum Startbildschirm und tippe auf 'Parcours', die Liste der Parcours erscheint</li>
 <li>beim ersten Aufruf ist die Liste leer</li>
 <li>tippe auf 'Neu' um einen Parcours hinzuzufügen, tippe auf die Zeile um einen bereits angelegten Parcours zu bearbeiten</li>
-<li>mache deine Eingaben. Tippe auf zum Speichern auf 'Fertig', 'Abbrechen' verwirft deine Änderungen.</li>
+<li>mache deine Eingaben</li>
+<li>Speichern sichert deine Eingaben, Abbrechen verwirft die Änderungen</li>
 </ul>
 <p>
 Der Parcoursname muß eingetragen werden. Die anderen Felder sind optional.
@@ -148,19 +240,19 @@ Der Parcoursname muß eingetragen werden. Die anderen Felder sind optional.
 Du kannst von dir erstellte Parcours mit Freunden teilen, oder Parcours importieren die jemand geteilt hat.
 </p>
 <p>
-Erstelle einen Parcours mit Zielinformationen und teile ihn mit Freunden. Diese können den Parcours importieren und dann für ihre Runden verwenden. Das zeitaufwendige Erfassen der Parcours Daten entfällt. Bitte Freunde ihre Parcours mit dir zu teilen.
+Erstelle einen Parcours mit Zielinformationen und teile ihn mit Freunden. Diese können den Parcours importieren und direkt für ihre Runden verwenden. Das zeitaufwendige Erfassen der Parcours Daten entfällt.
 </p>
 <h3>Teilen von Parcours</h3>
 <p>
-Teilen von Parcours bedeutet eine Datei mit Parcours Daten, in einem speziellen Format, an jemanden zu schicken. Das kann über eine Messenger App, E-Mail oder über andere Möglichkeiten Dateien zwischen iPhones auszutauschen passieren.
+Teilen von Parcours bedeutet eine Datei mit Parcours Daten, in einem speziellen Format, an jemanden zu schicken. Das kann über eine Messenger App, E-Mail oder über andere Möglichkeiten Dateien zwischen iPhones auszutauschen erfolgen.
 </p>
 <ul>
 <li>gehe zum Startbildschirm</li>
 <li>tippe auf 'Parcours', die Liste der Parcours erscheint</li>
 <li>tippe auf 'Teilen', eine Auswahlliste erscheint</li>
 <li>wähle einen oder mehrere Einträge durch tippen die Zeile</li> 
-<li>tippe auf 'Teilen', die normale iOS App zum Teilen von Daten öffnet sich</li>
-<li>wähle wie Du die Datei verschicken möchtest, und verschicke die Datei</li>
+<li>tippe auf 'Teilen', die Standard iOS App zum Teilen von Daten öffnet sich</li>
+<li>wähle wie Du die Datei verschicken, oder speichern, möchtest</li>
 <li>die Teilen App schliesst sich</li>
 </ul>
 <p>
@@ -183,7 +275,7 @@ Parcours importieren bedeutet eine Datei mit Daten von Parcours in die App zu im
 <li>tippe auf 'Importieren', der Bildschirm für den Import erscheint</li>
 <li>tippe auf das Order Symbol um eine Datei zu wählen, die iOS App 'Dateien' erscheint</li> 
 <li>navigiere zu der Datei mit den Daten und tippe darauf</li>
-<li>Daten aus der Datei werden angezeigt, das verschafft dir einen Überblick was importiert wird</li>
+<li>Daten aus der Datei werden angezeigt, das verschafft Dir einen Überblick was importiert wird</li>
 <li>tippe auf 'Importieren' um die Daten in die App zu importieren</li>
 </ul>
 <p>
@@ -193,22 +285,22 @@ Import ersetzt niemals einen vorhandenen Parcours. Es wird immer ein neuer Parco
 
 <h2>Wie kann ich Zielinformation zu einem Parcours hinzufügen?</h2>
 <p>
-Zielinformation besteht aus einer Beschreibung, der Entfernung und Notizen. Die Beschreibung (z.B Hirsch) erscheint auf dem Bildschirm für die Treffereingabe unterhalb der Zielnummer. Die Entfernung und Notizen werden dort durch tippen auf 'Ziel #' sichtbar.
+Zielinformation besteht aus einer Ziel-Beschreibung, der Entfernung und Notizen. Die Beschreibung (z.B Hirsch) erscheint auf dem Bildschirm für die Treffereingabe unterhalb der Zielnummer. Die Entfernung und Notizen werden dort durch tippen auf 'Ziel #' sichtbar.
 </p>
 <p>
-<b>Tipp:</b>Vergiss nicht eine Einheit für die Entfernung beim Erstellen des Parcours anzugeben. Du kannst die Einheit auch später hinzufügen/ändern.</b>
+<b>Tipp:</b>Vergiss nicht die Einheit für die Entfernung beim Erstellen des Parcours anzugeben. Du kannst die Einheit aber auch später hinzufügen/ändern.</b>
 </p>
 <p>
 Es gibt mehrere Möglichkeiten Zielinformation zu einem Parcours hinzuzufügen bzw. zu bearbeiten.
 <br><br>
-Eine Möglichkeit ist die Zielinformation während einer Runde zu bearbeiten. Stelle sicher dass der Parcours für die Runde gewählt wurde, dann starte die Runde. Der Bildschirm für die Treffereingabe des ersten Ziels erscheint. Tippe auf 'Ziel 1', der Bildschirm für die Eingabe der Information für Ziel 1 öffnet sich. Mache deine Eingaben. Tippe auf 'Fertig' um die Eingaben zu speichern. 'Abbrechen' verwirft deine Änderungen.
+Eine Möglichkeit ist die Zielinformation während einer Runde zu bearbeiten. Stelle sicher dass der Parcours für die Runde gewählt wurde, dann starte die Runde. Der Bildschirm für die Treffereingabe des ersten Ziels erscheint. Tippe auf 'Ziel 1', der Bildschirm für die Eingabe der Information für Ziel 1 öffnet sich. Mache deine Eingaben. Tippe auf 'Speichern' um die Eingaben zu speichern. 'Abbrechen' verwirft deine Änderungen.
 <br>
 Die Beschreibung des Ziels erscheint jetzt unter 'Ziel 1'. 
 <br>
 Wiederhole den Vorgang für die anderen Ziele.
 <br><br>
 <b>
-Hinweis: Es muss ein Parcours für die Runde ausgewählt sein um Zielinformation einzugeben. Tippen auf 'Ziel #' funktioniert nicht wenn kein Parcours gewählt wurde. Der Text 'Ziel #' ist blau falls Änderungen möglich sind.
+Hinweis: Es muss ein Parcours für die Runde ausgewählt sein um Zielinformation einzugeben. Tippen auf 'Ziel #' funktioniert nicht wenn kein Parcours gewählt wurde. Der Text 'Ziel #' erscheint in blau falls Änderungen möglich sind.
 </b>
 </p>
 
@@ -219,101 +311,122 @@ Du kannst Zielinformation auch hinzufügen/ändern wenn du einen neuen Parcours 
 <ul>
 <li>gehe zum Startbildschirm und tippe auf 'Parcours', die Liste der Parcours erscheint</li>
 <li>beim ersten Aufruf ist die Liste leer</li>
-<li>tippe auf 'Neu' um einen Parcours hinzuzufügen, tippe auf die Zeile um einen bereits angelegten Parcours zu bearbeiten.</li> 
-<li>mache deine Eingaben. Tippe auf zum Speichern auf 'Fertig', 'Abbrechen' verwirft deine Änderungen.</li>
-</ul>
-<p>
-
-
-<h2>Wie erfasse ich Treffer für ein Ziel?</h2>
-<p>
-Nach Beginn einer neuen Runde erscheint der Bildschirm für die
-Treffereingabe des ersten Ziels.
-</p>
-<p>
-Die Nummer des aktuellen Ziels wird angezeigt. Die Liste der Schützen
-in der Runde erscheint darunter. Die Liste zeigt den Namen und die Punktzahl des Schützen für das Ziel.
-</p>
+<li>tippe auf 'Neu' um einen Parcours hinzuzufügen, tippe auf eine Zeile um einen bereits angelegten Parcours zu bearbeiten.</li> 
+<li>mache deine Eingaben im oberen Teil des Bildschirms</li>
+<li>tippe auf Ziele bearbeiten, der Bildschirm zum Bearbeiten von Zielen erscheint, dort kannst Du</li>
 <ul>
-<li>tippe auf die Zeile eines Schützen um Treffer einzugeben</li>
-<li>wähle die passenden Treffer durch antippen, dann tippe auf 'Fertig'</li>
+<li>Ziele am Ende der Liste hinzufügen (auf das + Symbol tippen)</li>
+<li>Ziele aus der Liste löschen (auf das - Symbol tippen)</li>
+<li>Ziele anordnen (auf das Pfeil auf/ab Symbol tippen)</li>
+<li>Ziele bearbeiten indem du auf das tippst</li>
+<li>Speichern sichert die Ziele, Abbrechen verwirft die Änderungen</li>
+<li>der Bildschirm zur Zielbearbeitung schliesst sich</li>
 </ul>
-
-<p>
-Falls du in den Erweiterten Einstellungen für die Runde (s.u.) 'Automatisch zum nächsten Ziel wechseln' gewählt hast wechselt die App zum nächsten Ziel sobald alle Schützen gewertet wurden. 
-</p>
-
-
-<h2>Wie komme ich zum nächsten/vorherigen Ziel?</h2>
-<p>
-Du kannst jederzeit zwischen Zielen wechseln.
-Damit kannst du Ergebnisse von vorherigen Zielen kontrollieren bzw. korrigieren, oder Ziele überspringen.
-</p>
-Wechsel zum nächsten Ziel
-<ul>
-<li>tippe auf den blauen Pfeil mit der Nummer des nächsten Ziels</li>
-</ul>
-Wechsel zum vorherigen Ziel
-<ul>
-<li>tippe auf den blauen Pfeil mit der Nummer des vorherigen Ziels</li>
-</ul>
-
-
-<h2>Kann ich Zwischenergebnisse während der Runde anschauen?</h2>
-<p>
-Du kannst dir während einer Runde jederzeit Zwischenergebnisse anzeigen lassen.
-</p>
-<ul>
-<li>tippe auf 'Statistik' um Zwischenergebnisse anzuzeigen</li>
-<li>tippe auf '<' um zum vorherigen Bildschirm zurückzukehren</li>
+<li><b>Tippe nochmals auf Speichern um Änderungen (einschliesslich Änderungen an Zielen) zu sichern</b>, Abbrechen verwirft alle Änderungen</li>
 </ul>
 <p>
-Einige Informationen der Runde und die Schützen mit absteigender Gesamtpunktzahl
-werden angezeigt. Tippe auf eine Zeile für Details zum Schützen.
-</p>
 
-
-<h2>Wie beende ich die Runde?</h2>
-<p>
-Du kannst eine Runde jederzeit beenden.
-Tippe auf 'Beenden' um die Runde zu verlassen.
-Informationen über die Runde und Ergebnisse der Schützen werden angezeigt.
-</p>
-<ul>
-<li>tippe auf eine Zeile um detaillierte Ergebnisse für einen Schützen anzuzeigen</li>
-<li>zum endgültigen beenden der Runde auf 'Beenden' tippen und bestätigen</li>
-<li>um mit der Runde fortzufahren links oben auf '< Zurück' tippen</li>
-</ul>
-<p>
-<b>Beenden der Runde löscht alle Daten der Runde.</b> Tippe auf 'Speichern' um die Runde vor dem Verlassen zu sichern.
-</p>
-
-<h2>Kann ich eine Runde sichern?</h2>
-<p>
-Du kannst eine Runde vor dem Verlassen sichern. Die Daten der Runde werden dann lokal auf deinem Gerät gespeichert und können später analysiert werden. Zum Sichern der aktuellen Runde musst du vor dem Verlassen der Runde auf 'Sichern' tippen.
-</p>
 
 <h2>Kann ich gesicherte Runden durchsuchen?</h2>
 <p>
-Du kannst gesicherte Runden durchsuchen. Öffne die Übersicht der gesicherten Runden. Ziehe die Liste nach unten, um eine Suchleiste einzublenden. Gib deinen Suchtext ein. Abbrechen beendet die Suche. Die Suche funktioniert auch beim Löschen von gesicherten Runden. Tippe auf Bearbeiten und gib dann einen Suchtext ein.
+Du kannst gesicherte Runden durchsuchen.
+</p>
+<p>
+ Öffne die Übersicht der gesicherten Runden. Ziehe die Liste nach unten, um eine Suchleiste einzublenden. Gib deinen Suchtext ein. Abbrechen beendet die Suche. Die Suche funktioniert auch beim Löschen von gesicherten Runden. Tippe auf Bearbeiten und gib dann einen Suchtext ein.
 </p>
 
-<h2>Wie teile ich Ergebnisse einer Runde mit Freunden?</h2>
+
+<h2>Wie teile oder importiere ich Ergebnisse einer Runde?</h2>
+
 <p>
-Du kannst eine gesicherten Runde mit Freunden teilen. Nur Runden die zuvor gesichert wurden können geteilt werden.
-Beim 'teilen' wird eine PDF Datei mit der Zusammenfassung der Ergebnisse der Runde verschickt. 
+Du kannst gesichert Runden mit Personen teilen, oder geteilte Runden in Gesicherte Runden importieren.
+</p>
+
+<h3>Runden teilen</h3>
+<p>
+Teilen von Runden-Ergebnissen bedeutet eine Datei mit Runden-Daten an jemanden zu schicken. Das kann über eine Messenger App, E-Mail oder über andere Möglichkeiten Dateien zwischen iPhones auszutauschen erfolgen. 
+<p>
+Nur Runden die zuvor gesichert wurden können geteilt werden.
+<p>
+</p>
+
+<p>
+Du hast zwei Möglichkeiten Runden-Ergebnisse zu teilen. Die beiden Möglichkeiten unterscheiden sich im Format der geteilten Information.
+</p>
+
+<h4>Zusammenfassung einer Runde im PDF Format teilen</h4>
+<p>
+Das PDF Format ist weitverbreitet, und kann auf den meisten Geräten angezeigt werden.
+ Verwende diese Möglichkeit um eine Zusammenfassung der Ergebnisse einer Runde mit Personen zu teilen die Easy3DScore nicht verwenden.
+ Das PDF Format ist auch nützlich wenn Du Ergebnisse in einem druckbaren Format sichern möchtest.
+</p>
+<p>
+ Bitte beachten, PDF kann nicht in die App importiert werden, und du kannst jeweils nur eine Zusammenfassung verschicken.
+</p>
+
+<ul>
+<li>gehe zum Startbildschirm</li>
+<li>tippe auf 'Gesicherte Runden', die Liste der Runden erscheint</li>
+<li>tippe auf die Runde die du teilen möchtest, Ergebnis-Details erscheinen</li>
+<li>tippe auf 'Teilen', die Standard iOS App zum Teilen von Daten öffnet sich</li>
+<li>wähle wie Du die Datei verschicken, oder speichern, möchtest</li>
+<li>die Teilen App schliesst sich</li>
+</ul>
+<p>
+Die Datei die verschickt wird heisst <b>e3ds_runde_<i>datum</i>.json</b>, wobei <i>datum</i> das Datum der Runde ist.
+</p>
+
+<h4>Vollständige Runden-Information teilen</h4>
+<p>
+Verwende diese Option um vollständige Runden-Ergebnisse, von einer oder mehreren Runden, mit Personen zu teilen die Easy3DScore verwenden. Die Daten können in die App importiert werden, und tauchen dann unter Gesicherte Runden auf. Die geteilte Datei kann auch als Sicherungskopie Deiner Runden dienen.
+</p>
+<p>
+Bitte beachten, die so geteilten Daten können ohne die Easy3DScore App nicht angezeigt werden. Teile Ergebnisse im PDF Format (s.o.) wenn Du diese an Personen, die Easy3DScore nicht verwenden, schicken möchtest.
 </p>
 <ul>
 <li>gehe zum Startbildschirm</li>
-<li>tippe auf 'Gesicherte Runden', eine Liste der gesicherten Runden wird angezeigt. Die Einträge sind nach Datum sortiert, die neuesten Einträge stehen oben.
-<li>tippe auf eine Zeile um Details einer Runde anzuzeigen</li>
-<li>tippe auf 'Teilen' um die Runde zu teilen</li>
+<li>tippe auf Gesicherte Runden, die Liste der Runden erscheint. Die Liste ist nach Datum sortiert, die neueste Runde ist oben.</li>
+<li>tippe auf Bearbeiten, eine Auswahliste erscheint</li>
+<li>wähle einen oder mehrere Einträge durch tippen die Zeile</li> 
+<li>tippe auf 'Teilen', die Standard iOS App zum Teilen von Daten öffnet sich</li>
+<li>wähle wie Du die Datei verschicken, oder speichern, möchtest</li>
+<li>die Teilen App schliesst sich</li>
 </ul>
+<p>
+Die Datei die verschickt wird heisst <b>e3ds_runden.json</b>.
+</p>
+
+
+<p>
+<h4>Sicherungskopie deiner Runden erstellen</h4>
+<b>Mit 'Vollständige Runden-Information teilen' kannst Du eine Sicherungskopie aller oder einiger deiner Runden erstellen.</b>
+Folge den Anweisungen oben, wähle beim Teilen 'In Dateien sichern'. Wähle iCloud Drive als Speicherort. Du kannst ggfs. den Namen der Datei vor dem Speichern anpassen. Mit der Importieren-Funktion kannst die gesicherten Daten dann auf dem aktuellen, oder einem anderen Gerät vom iCloud Drive wiederherstellen.
+</p>
+
+<h3>Runden importieren</h3>
+<p>
+Runden importieren bedeutet eine Datei mit Daten von Runden in die App zu importieren. Die Datei muß sich auf deinem iPhone oder auf deinem iCloud Drive befinden. Du kannst die Datei über eine Messenger App, E-Mail oder andere Wege erhalten. Speichere die Datei auf deinem iPhone oder deinem iCloud Drive. Die Dateiendung '.json' muß erhalten bleiben. Merke dir wo du die Datei gespeichert hast und wie sie heisst. Du benötigst diese Information im nächsten Schritt.
+</p>
+<ul>
+<li>gehe zum Startbildschirm</li>
+<li>tippe auf 'Gesicherte Runden', die Liste der Runden erscheint</li>
+<li>tippe auf 'Bearbeiten', eine Auswahlliste erscheint</li>
+<li>stelle sicher das nichts ausgewählt ist</li>
+<li>tippe auf 'Importieren', der Bildschirm für den Import erscheint</li>
+<li>tippe auf das Order Symbol um eine Datei zu wählen, die iOS App 'Dateien' erscheint</li> 
+<li>navigiere zu der Datei mit den Daten und tippe darauf</li>
+<li>Daten aus der Datei werden angezeigt, das verschafft Dir einen Überblick was importiert wird</li>
+<li>tippe auf 'Importieren' um die Daten in die App zu importieren</li>
+</ul>
+<p>
+Import ersetzt niemals bereits vorhandene Runden. Es werden immer ein neue Runden angelegt. Importierte Runden bekommen (*) an den Namen angehängt. Das kannst du später ändern. 
+</p>
+
+
 
 <h2>Kann ich eine gesichert Runde noch verändern?</h2>
 <p>
 Du kannst ausgewählte Daten einer gesicherten Runde nachträglich anpassen. Der Name einer gesicherten Runde, die Namen der Schützen und deren Bogeninformation können nachträglich verändert werden.
-
 </p>
 <ul>
 <li>gehe zum Startbildschirm, tippe auf 'Gesicherte Runden', eine Liste der gesicherten Runden wird angezeigt.</li>
@@ -323,56 +436,26 @@ Du kannst ausgewählte Daten einer gesicherten Runde nachträglich anpassen. Der
 <li>um Schützen zu bearbeiten tippe auf die Zeile des Schützen</li>
 <ul>
 <li>gib einen neuen Namen und/oder neue Bogeninformation ein</li>
-<li>tippe auf 'Fertig' um die Änderungen zu übernehmen, 'Abbrechen' verwirft die Änderungen.</li>
+<li>tippe auf 'Speichern' um die Änderungen zu übernehmen, 'Abbrechen' verwirft die Änderungen</li>
+<li>der Bildschirm für die Bearbeitung von Schützen schliesst sich</li>
 </ul>
-<li>tippe auf 'Fertig' um alle Änderungen (auch die an Schützen) zu speichern, Abbrechen verwirft alle Änderungen.</li>
+<li><b>tippe nochmals auf 'Speichern' um alle Änderungen (auch die an Schützen) zu speichern</b>, Abbrechen verwirft alle Änderungen.</li>
 </ul>
 
 
-<h2>Was sind Erweiterte Einstellungen?</h2>
+<h2>Welche Wertungsarten gibt es?</h2> 
 <p>
-Erweiterte Einstellungen ermöglichen es das Verhalten der App anzupassen. Du kannst die erweiterten
-Einstellungen vor dem Start einer neuen Runde anpassen indem du auf das Stiftsymbol tippst. Der 
-Bildschirm für Erweiterte Einstellungen öffnet sich. Zum Schliessen auf 'Fertig' tippen.
-Die Einstellungen werden permanent gespeichert.
+Die Easy3DScore App enthält bereits ein Anzahl vordefinierter Wertungsarten für 3D Runden, und für das Schiessen auf Scheiben. Du kannst die vordefinierten Wertungsarten anpasssen, oder neue Wertungsarten anlegen.
 </p>
-Folgende Einstellungen gibt es
+<p>
+Die Wertungsart für eine Runde wird beim Start einer Runde ausgewählt. Die Auswahlliste beim Starten einer neuen Runde zeigt aber nur den Namen und eine Kurzbeschreibung der Wertungsart. Um alle Details zu den Wertungsarten zu sehen
+</p>
 <ul>
-<li>Vereinfachte Wertung</li>
-<li>Automatisch zum nächsten Ziel wechseln</li>
-<li>Sprachansagen</li>
+<li>gehe zum Startbildschirm</li>
+<li>tippe auf 'Wertung', die Liste der Wertungsarten erscheint</li>
+<li>tippe auf eine Zeile um die Details einer Wertungsart anzuzeigen</li>
 </ul>
-<p>
-<h3>Vereinfachte Wertung</h3>
-<p>
-Diese Option betrifft nur Wertungen mit mehreren Pfeilen pro Ziel/Passe. Sie hat keinen Einfluss auf Wertungen bei denen nur ein Pfeil geschossen wird.
-<br>
-Aktivierung der Option bewirkt dass nicht gewertete Pfeile automatisch als Fehlschuss gewertet werden. Die Anzahl der erforderlichen Eingaben wird dadurch minimiert, die App warnt dich aber nicht mehr bei vergessenen Trefferwertungen (da diese jetzt automatisch als Fehlschuss gewertet werden). 
-<br>
-<b>Bitte beachten:</b> es muss trotzdem weiterhin mindestens ein Pfeil pro Ziel/Passe gewertet werden.
-<br>
-Die Standardeinstellung für diese Option ist 'nicht aktiviert'.
-</p>
 
-<h3>Automatisch zum nächsten Ziel wechseln</h3>
-<p>
-Die Einstellung verändert das Verhalten der App wenn die Wertung des aktuellen Ziels abgeschlossen ist, d.h. Wertungen für alle Schützen eingegeben wurden. Bei Aktivierung wechselt die App automatisch zum nächsten Ziel sobald alle Schützen gewertet wurden. Du sparst einmal tippen um zum nächsten Ziel zu wechseln, kannst dafür aber die Wertungen vor dem Wechsel zum nächsten Ziel nicht mehr überprüfen. 
-Die Standardeinstellung für diese Option ist 'nicht aktiviert'.
-
-
-<h3>Sprachansagen</h3>
-<p>
-Die Einstellung aktiviert/deaktiviert die Sprachansage für Wertungen während einer Runde. 
-</p>
-<p>
-Bei Bedarf kann während einer Runde die Ansage zeitweise oder für den Rest der Runde deaktiviert werden. Tippe dazu auf die Fläche mit dem Lautsprechersymbol unten in der Mitte (auf dem Bildschirm auf dem das aktuelle Ziel mit den Schützen/Wertungen angezeigt wird). Durch nochmaliges tippen kannst du die Sprachansage wieder aktivieren. 
-Die Schaltfläche mit dem Lautsprechersymbol erscheint nur wenn Sprachansagen in den 'Erweiterte Einstellungen' zuvor aktiviert wurden.
-<br>
-Die Standardeinstellung für diese Option ist 'nicht aktiviert'.
-</p>
-<p>
-<b>Wichtig: </b>Sprachansage erfordert dass der Schalter "Klingeln/Lautlos" auf der linken Seite des iPhones auf "Klingeln" steht, d.h. die rote Markierung ist nicht zu sehen. Bitte die Position des Schalters überprüfen und die Lautstärke so einstellen dass die Ansage zu hören ist. Bei zu geringer Lautstärke und/oder falscher Schalterposition ist die Sprachansage nicht hörbar.
-</p>
 
 <h2>Wie passe ich eine Wertungsart an?</h2>
 <p>
@@ -384,7 +467,7 @@ den Namen der Wertungsart, Pfeilwertungen für Trefferzonen oder die Namen der T
 <li>gehe zum Startbildschirm und tippe auf 'Wertung', die Liste der Wertungsarten erscheint</li>
 <li>tippe auf eine Zeile um Details anzuzeigen, dann 'Bearbeiten'</li>
 <li>mache deine Änderungen</li>
-<li>tippe auf 'Fertig' um deine Änderungen zu übernehmen</li>
+<li>Speichern sichert deine Eingaben, Abbrechen verwirft die Änderungen</li>
 </ul>
 
 <p>
@@ -406,12 +489,12 @@ Die App erlaubt es neue Wertungsarten hinzuzufügen. Dabei kannst du alle Parame
 <li>Anzahl Trefferzonen: gibt an wieviele Wertungszonen die Ziele haben, die Voreinstellung ist 2</li>
 <li>Anzahl Pfeile pro Ziel: gibt an wieviele Pfeile auf jedes Ziel geschossen werden, die Voreinstellung ist 1</li>
 <li>Stopp nach erstem Treffer: legt fest ob alle Pfeile oder nur bis zum ersten Treffer geschossen wird. Die Voreinstellung ist 'alle Pfeile werden geschossen'</li>
-<li>Negative Wertung erlauben: ermöglicht die Eingabe negativer Wertungen. Die Voreinstellung erlaubt keine negativen Wertungen.</li>
+<li>Negative Wertung erlauben: ermöglicht die Eingabe negativer Pfeilwertungen. Die Voreinstellung erlaubt keine negativen Wertungen.</li>
 </ul>
 <li>überprüfe deine bisherigen Eingaben vor dem nächsten Schritt. Anzahl Pfeile/Wertungszonen können später nicht mehr geändert werden.</li>
 <li>tippe auf 'Pfeilwertungen hinzufügen', der Bereich für die Eingabe der Pfeilwertungen erscheint</li>
 <li>gib die Namen der Trefferzonen und deren Wertung für alle Pfeile ein. Namen der Wertungszonen müssen nur für den ersten Pfeil eingegeben werden. Die Punktzahl muss für alle Pfeile festgelegt werden.</li>
-<li>tippe auf 'Fertig' um die neue Wertungsart zu speichern</li>
+<li>Speichern sichert deine Eingaben, Abbrechen verwirft die Änderungen</li>
 </ul>
 <p>
 <b>Tipp:</b> Wenn eine neue Version der App mit angepassten/neuen Wertungsarten verfügbar ist (siehe Info zur Version im App Store) sind diese für dich nicht sichtbar wenn du bereits Wertungsarten angepasst, gelöscht, oder neue Wertungsarten angelegt hast. Die App verwendet weiter die von dir veränderten Wertungsarten. Falls du die neu enthaltenen Wertungsarten verwenden möchtest muss du die Wertungsarten zurücksetzen (s.u.). Deine Änderungen gehen dabei verloren.
@@ -429,9 +512,9 @@ App vorinstallierten Wertungsarten wiederhergestellt.
 
 <ul>
 <li>gehe zum Startbildschirm und tippe auf 'Wertung', die Liste der Wertungsarten wird angezeigt</li>
-<li>tippe auf 'Bearbeiten', dann 'Reihenfolge ändern/Löschen'</li>
+<li>tippe auf 'Bearbeiten', dann 'Anordner/Löschen'</li>
 <li>tippe auf das Minus ('-') Zeichen um eine Wertungsart zu löschen</li>
-<li>tippe auf 'Fertig'</li>
+<li>Speichern sichert deine Änderungen, Abbrechen verwirft die Änderungen</li>
 </ul>
 
 <h2>Kann ich die Reihenfolge der Wertungsarten ändern?</h2>
@@ -445,7 +528,7 @@ ist die Voreinstellung für neue Runden.
 <li>gehe zum Startbildschirm und tippe auf 'Wertung', die Liste der Wertungsarten wird angezeigt</li>
 <li>tippe auf 'Bearbeiten', dann 'Anordnen/Löschen'</li>
 <li>bewege die Einträge an die gewünschte Position (3-Linien Symbol rechts)</li>
-<li>tippe auf 'Fertig'</li> 
+<li>Speichern sichert deine Änderungen, Abbrechen verwirft die Änderungen</li>
 </ul>
 
 <h2>Wie teile/importiere ich Wertungsarten?</h2>
@@ -466,7 +549,7 @@ Teilen von Wertungsarten bedeutet eine Datei mit den Definitionen der Wertungsar
 <li>teile die Wertungen, die Teilen App schliesst sich</li>
 </ul>
 <p>
-Die Datei die geteilt wird heisst <b>e3ds_wertung.json</b>.
+Die Datei die geteilt wird heisst <b>e3ds_wertungen.json</b>.
 </p>
 <p>
 <h4>Sicherungskopie von Wertungsarten erstellen</h4>
@@ -495,8 +578,8 @@ Der Import von Wertungsarten ersetzt niemals vorhandene Wertungsarten. Es werden
 
 <h2>Kann ich die Wertungsarten zurücksetzen?</h2>
 <p>
-Die bei Installation in der App vorhandenen Wertungsarten können wiederhergestellt werden.
-<b>Alle von dir gemachten Anpassungen und von dir neu erstellte Wertungsarten gehen dabei verloren.</b>
+Die in der App vordefinierten Wertungsarten können bei Bedarf wiederhergestellt werden.
+<b>Alle von dir gemachten Anpassungen und alle von Dir neu erstellte Wertungsarten gehen dabei verloren.</b>
 </p>
 
 <ul>
@@ -508,16 +591,16 @@ Die bei Installation in der App vorhandenen Wertungsarten können wiederhergeste
 <p>
 Die App ist kostenlos ohne funktionale Einschränkungen im App Store verfügbar. Wenn Dir die App gefällt kannst Du etwas spenden um die Entwicklungsarbeit zu unterstützen. 
 <ul>
-<li>Gehe zum Startbildschirm und tippe auf 'Info'.</li>
-<li>Tippe auf 'Spende für die App-Entwicklung', ein neuer Bildschirm öffnet sich.</li>
-<li>Wähle einen Spendenbetrag. Bestätige den In-App-Kauf.</li>
+<li>Gehe zum Startbildschirm und tippe auf 'Spenden'.</li>
+<li>Wähle einen Spendenbetrag</li>
+<li>Bestätige den In-App-Kauf</li>
 </ul>
 Die App zeigt von Zeit zu Zeit einen Hinweis mit der Bitte um eine Spende zur Unterstützung der App-Entwicklung. Der Zeitpunkt hängt von der Nutzung der App ab. Wähle 'Spenden' wenn du spenden möchtest, wähle 'Später erinnern' um den Hinweis zu schliessen. Nach einer Spende erscheint der Hinweis nicht mehr.
 </p>
 
 <h2>Ich habe noch Fragen zur App. Wo bekomme ich Antworten?</h2>
 <p>
-Verwende die Kontakt E-Mail in der App für deine Fragen oder Kommentare zur App. 
+Verwende die Kontakt E-Mail in der App für Deine Fragen oder Kommentare zur App. 
 Gehe zum Startbildschirm und tippe auf 'Info'. Information über die App und die Kontakt E-Mail wird angezeigt. 
 </p>
 
