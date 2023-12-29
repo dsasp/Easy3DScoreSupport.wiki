@@ -318,7 +318,7 @@ Du kannst Zielinformation auch hinzufügen/ändern wenn du einen neuen Parcours 
 <li>Ziele am Ende der Liste hinzufügen (auf das + Symbol tippen)</li>
 <li>Ziele aus der Liste löschen (auf das - Symbol tippen)</li>
 <li>Ziele anordnen (auf das Pfeil auf/ab Symbol tippen)</li>
-<li>Ziele bearbeiten indem du auf das tippst</li>
+<li>Ziele bearbeiten indem du auf Ziel das tippst</li>
 <li>Speichern sichert die Ziele, Abbrechen verwirft die Änderungen</li>
 <li>der Bildschirm zur Zielbearbeitung schliesst sich</li>
 </ul>
@@ -512,7 +512,7 @@ App vorinstallierten Wertungsarten wiederhergestellt.
 
 <ul>
 <li>gehe zum Startbildschirm und tippe auf 'Wertung', die Liste der Wertungsarten wird angezeigt</li>
-<li>tippe auf 'Bearbeiten', dann 'Anordner/Löschen'</li>
+<li>tippe auf 'Bearbeiten', dann 'Anordnen/Löschen'</li>
 <li>tippe auf das Minus ('-') Zeichen um eine Wertungsart zu löschen</li>
 <li>Speichern sichert deine Änderungen, Abbrechen verwirft die Änderungen</li>
 </ul>
