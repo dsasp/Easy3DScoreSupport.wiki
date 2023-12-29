@@ -97,6 +97,7 @@ Die Nummer des aktuellen Ziels wird angezeigt. Die Liste der Schützen in der Ru
 <li>tippe auf Fertig</li>
 </ul>
 <p>
+Das Symbolbild vor dem Namen des Schützen wechselt von weiss auf grün sobald eine Wertung eingegeben wurde.
 Falls du in den Erweiterten Einstellungen 'Automatisch zum nächsten Ziel wechseln' gewählt hast wechselt die App zum nächsten Ziel sobald alle Schützen gewertet wurden. 
 </p>
 
@@ -108,7 +109,7 @@ Du kannst jederzeit zwischen Zielen wechseln.
 <p>
 Damit kannst Du Ergebnisse von vorherigen Zielen überprüfen und korrigieren, Ziele überspringen, oder die Runde an einem beliebigen Ziel starten.
 <br><br>
- Die Runde an einem beliegigen Ziel zu starten wird oft für 3D Turniere benötigt. Dort startest du meist nicht an Ziel 1. Wenn du am letzen Ziel der Turnier-Runde ankommst, wechselst Du durch mehrfaches tippen auf Ziel 1 zurück, und machst dort weiter bis alle Ziele geschossen wurden.
+ Die Runde an einem beliegigen Ziel zu starten wird oft für 3D Turniere benötigt. Dort startest du meist nicht an Ziel 1. Wenn du am letzten Ziel der Turnier-Runde ankommst, wechselst Du durch mehrfaches tippen auf Ziel 1 zurück, und machst dort weiter bis alle Ziele geschossen wurden.
 </p>
 
 <h3>Wechsel zum nächsten Ziel</h3>
