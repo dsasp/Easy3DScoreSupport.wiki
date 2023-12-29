@@ -100,7 +100,13 @@ Für [Häufig gestellte Fragen hier klicken](https://github.com/dsasp/Easy3DScor
   - Unterstützung für das Teilen/Importieren von Wertungsarten.
   - Unterstützung für das Teilen/Importieren von mehreren Parcours (frühere Version erlauben nur einen Parcours)  
   - Fehlerbehebungen und kleine Anpassungen der Benutzeroberfläche.
-  
+- v1.8.0
+  - Unterstützung für das Teilen vollständiger Runden Information (zusätzlich zum Teile einer PDF Zusammenfassung)
+  - Unterstützung für das Importieren vollständiger Runden Information
+  - Es können mit dieser Version Ziele an jeder Position im Parcours gelöscht werden (bisher nur das Letzte)
+  - Ziele in einem Parcours können mit dieser Version beliebig angeordnet werden
+  - Verbesserungen beim Anlegen/Bearbeiten von Wertungsarten
+  - Fehlerbehebungen und Verbesserungen der Benutzeroberfläche  
 
 # Wie geht's weiter mit der App?
 
