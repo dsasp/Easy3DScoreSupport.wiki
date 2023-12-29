@@ -37,11 +37,9 @@ Tippe auf die Zeile um eine Einstellung anzupassen.
 <p>
 Erweiterte Einstellungen ermöglichen es das Verhalten der App während einer Runde anzupassen. 
 </p>
-<li>Tippe auf dem Startbildschirm auf 'Neue Runde'</li>
-Einstellungen vor dem Start einer neuen Runde anpassen indem du auf das Stiftsymbol tippst. 
 <ul>
 <li>Tippe auf dem Startbildschirm auf 'Neue Runde'</li>
-<li>Tippe jetzt auf das Stiftsymbol bei Erweiterte Einstellungen. Der Bildschirm für Erweiterte Einstellungen öffnet sich.</li> 
+<li>Tippe auf das Stiftsymbol bei Erweiterte Einstellungen. Der Bildschirm für Erweiterte Einstellungen öffnet sich.</li> 
 <li>Wähle Deine Einstellungen</li>
 <li>Speichern sichert Deine Einstellungen, Abbrechen verwirft Änderunge.</li>
 </ul>
