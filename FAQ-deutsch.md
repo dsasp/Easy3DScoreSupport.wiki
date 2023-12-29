@@ -13,7 +13,7 @@ im <a href="https://github.com/dsasp/Easy3DScoreSupport/wiki/Deutsche-Version">E
 <li>tippe auf 'Neue Runde', der Bildschirm für die Einstellungen der Runde erscheint</li>
 </ul>
 <p>
-Tippe auf eine Zeile um eine Einstellung anzupassen.
+Tippe auf die Zeile um eine Einstellung anzupassen.
 </p>
 <ul>
 <li>verwende den vorgeschlagenen Rundennamen, oder passe ihn an</li> 
@@ -35,18 +35,27 @@ Tippe auf eine Zeile um eine Einstellung anzupassen.
 
 <h3>Was sind Erweiterte Einstellungen einer Runde?</h3>
 <p>
-Erweiterte Einstellungen ermöglichen es das Verhalten der App während einer Runde anzupassen. Du kannst die erweiterten
-Einstellungen vor dem Start einer neuen Runde anpassen indem du auf das Stiftsymbol tippst. Der 
-Bildschirm für Erweiterte Einstellungen öffnet sich. Zum Schliessen auf 'Speichern' tippen.
+Erweiterte Einstellungen ermöglichen es das Verhalten der App während einer Runde anzupassen. 
+</p>
+<li>Tippe auf dem Startbildschirm auf 'Neue Runde'</li>
+Einstellungen vor dem Start einer neuen Runde anpassen indem du auf das Stiftsymbol tippst. 
+<ul>
+<li>Tippe auf dem Startbildschirm auf 'Neue Runde'</li>
+<li>Tippe jetzt auf das Stiftsymbol bei Erweiterte Einstellungen. Der Bildschirm für Erweiterte Einstellungen öffnet sich.</li> 
+<li>Wähle Deine Einstellungen</li>
+<li>Speichern sichert Deine Einstellungen, Abbrechen verwirft Änderunge.</li>
+</ul>
+<p>
 Die Einstellungen werden permanent gespeichert.
 </p>
+<p>
 Folgende Einstellungen gibt es
+</p>
 <ul>
 <li>Vereinfachte Wertung</li>
 <li>Automatisch zum nächsten Ziel wechseln</li>
 <li>Sprachansagen</li>
 </ul>
-<p>
 
 <h4>Vereinfachte Wertung</h4>
 <p>
@@ -62,58 +71,57 @@ Die Standardeinstellung für diese Option ist 'nicht aktiviert'.
 
 <h4>Automatisch zum nächsten Ziel wechseln</h4>
 <p>
-Die Einstellung verändert das Verhalten der App wenn die Wertung des aktuellen Ziels abgeschlossen ist, d.h. Wertungen für alle Schützen eingegeben wurden. Bei Aktivierung wechselt die App automatisch zum nächsten Ziel sobald alle Schützen gewertet wurden. Du sparst einmal tippen um zum nächsten Ziel zu wechseln, kannst dafür aber die Wertungen vor dem Wechsel zum nächsten Ziel nicht mehr überprüfen. 
-Die Standardeinstellung für diese Option ist 'nicht aktiviert'.
+Die Einstellung verändert das Verhalten der App wenn die Wertung des aktuellen Ziels abgeschlossen ist, d.h. Wertungen für alle Schützen eingegeben wurden. Bei Aktivierung wechselt die App automatisch zum nächsten Ziel sobald alle Schützen gewertet wurden. Du sparst einmal tippen um zum nächsten Ziel zu wechseln, kannst dafür aber die Wertungen vor dem Wechsel zum nächsten Ziel nicht mehr überprüfen. Die Standardeinstellung für diese Option ist 'nicht aktiviert'.
+</p>
 
 <h4>Sprachansagen</h4>
 <p>
 Die Einstellung aktiviert/deaktiviert die Sprachansage für Wertungen während einer Runde. 
 </p>
 <p>
-Bei Bedarf kann während einer Runde die Ansage zeitweise oder für den Rest der Runde deaktiviert werden. Tippe dazu auf die Fläche mit dem Lautsprechersymbol unten in der Mitte (auf dem Bildschirm auf dem das aktuelle Ziel mit den Schützen/Wertungen angezeigt wird). Durch nochmaliges tippen kannst du die Sprachansage wieder aktivieren. 
-Die Schaltfläche mit dem Lautsprechersymbol erscheint nur wenn Sprachansagen in den 'Erweiterte Einstellungen' zuvor aktiviert wurden.
-<br>
-Die Standardeinstellung für diese Option ist 'nicht aktiviert'.
+Bei Bedarf kann während einer Runde die Ansage zeitweise oder für den Rest der Runde deaktiviert werden. Tippe dazu auf die Fläche mit dem Lautsprechersymbol unten in der Mitte (auf dem Bildschirm auf dem das aktuelle Ziel mit den Schützen/Wertungen angezeigt wird). Durch nochmaliges tippen kannst du die Sprachansage wieder aktivieren. Die Schaltfläche mit dem Lautsprechersymbol erscheint nur wenn Sprachansagen in den 'Erweiterte Einstellungen' zuvor aktiviert wurden. Die Standardeinstellung für diese Option ist 'nicht aktiviert'.
 </p>
 <p>
 <b>Wichtig: </b>Sprachansage erfordert dass der Schalter "Klingeln/Lautlos" auf der linken Seite des iPhones auf "Klingeln" steht, d.h. die rote Markierung ist nicht zu sehen. Bitte die Position des Schalters überprüfen und die Lautstärke so einstellen dass die Ansage zu hören ist. Bei zu geringer Lautstärke und/oder falscher Schalterposition ist die Sprachansage nicht hörbar.
 </p>
 
 
-
-
 <h2>Wie erfasse ich Treffer für ein Ziel?</h2>
 <p>
-Nach Beginn einer neuen Runde erscheint der Bildschirm für die
-Treffereingabe des ersten Ziels.
+Nach Beginn einer neuen Runde erscheint der Bildschirm für die Treffereingabe des ersten Ziels.
 </p>
 <p>
-Die Nummer des aktuellen Ziels wird angezeigt. Die Liste der Schützen
-in der Runde erscheint darunter. Die Liste zeigt den Namen und die Punktzahl des Schützen für das Ziel.
+Die Nummer des aktuellen Ziels wird angezeigt. Die Liste der Schützen in der Runde erscheint darunter. Die Liste zeigt den Namen und die Punktzahl des Schützen für das Ziel.
 </p>
 <ul>
-<li>tippe auf die Zeile eines Schützen um Treffer einzugeben</li>
-<li>wähle die passenden Treffer durch antippen, dann tippe auf 'Fertig'</li>
+<li>tippe auf den Schützen um Treffer einzugeben</li>
+<li>wähle den/die Treffer durch antippen
+<li>tippe auf Fertig</li>
 </ul>
-
 <p>
-Falls du in den Erweiterten Einstellungen für die Runde 'Automatisch zum nächsten Ziel wechseln' gewählt hast wechselt die App zum nächsten Ziel sobald alle Schützen gewertet wurden. 
+Falls du in den Erweiterten Einstellungen 'Automatisch zum nächsten Ziel wechseln' gewählt hast wechselt die App zum nächsten Ziel sobald alle Schützen gewertet wurden. 
 </p>
 
 
 <h2>Wie komme ich zum nächsten/vorherigen Ziel?</h2>
 <p>
-Du kannst jederzeit zwischen Zielen wechseln.
-Damit kannst du Ergebnisse von vorherigen Zielen überprüfen/korrigieren, Ziele überspringen, oder die Runde an einem beliebigen Ziel starten (nützlich wenn Du auf einem 3D Turnier bist).
+Du kannst jederzeit zwischen Zielen wechseln. 
 </p>
-Wechsel zum nächsten Ziel
-<ul>
+<p>
+Damit kannst Du Ergebnisse von vorherigen Zielen überprüfen und korrigieren, Ziele überspringen, oder die Runde an einem beliebigen Ziel starten.
+<br><br>
+ Die Runde an einem beliegigen Ziel zu starten wird oft für 3D Turniere benötigt. Dort startest du meist nicht an Ziel 1. Wenn du am letzen Ziel der Turnier-Runde ankommst, wechselst Du durch mehrfaches tippen auf Ziel 1 zurück, und machst dort weiter bis alle Ziele geschossen wurden.
+</p>
+
+<h3>Wechsel zum nächsten Ziel</h3>
+<p>
 <li>tippe auf den blauen Pfeil mit der Nummer des nächsten Ziels</li>
-</ul>
-Wechsel zum vorherigen Ziel
-<ul>
+</p>
+
+<h3>Wechsel zum vorherigen Ziel</h3>
+<p>
 <li>tippe auf den blauen Pfeil mit der Nummer des vorherigen Ziels</li>
-</ul>
+</p>
 
 
 <h2>Kann ich Zwischenergebnisse während der Runde anschauen?</h2>
@@ -433,27 +441,27 @@ Du kannst ausgewählte Daten einer gesicherten Runde nachträglich anpassen. Der
 <li>tippe auf eine Zeile, die Details der Runde werden angezeigt</li>
 <li>tippe auf 'Bearbeiten'</li>
 <li>gib, falls gewünscht, einen neuen Namen für die Runde ein</li>
-<li>um Schützen zu bearbeiten tippe auf die Zeile des Schützen</li>
+<li>um einen Schützen zu bearbeiten tippe auf die entsprechende Zeile</li>
 <ul>
-<li>gib einen neuen Namen und/oder neue Bogeninformation ein</li>
+<li>ändere den Namen und/oder die Bogeninformation</li>
 <li>tippe auf 'Speichern' um die Änderungen zu übernehmen, 'Abbrechen' verwirft die Änderungen</li>
 <li>der Bildschirm für die Bearbeitung von Schützen schliesst sich</li>
 </ul>
-<li><b>tippe nochmals auf 'Speichern' um alle Änderungen (auch die an Schützen) zu speichern</b>, Abbrechen verwirft alle Änderungen.</li>
+<li><b>tippe nochmals auf 'Speichern' um alle Änderungen, auch die an Schützen, zu speichern</b>, Abbrechen verwirft alle Änderungen.</li>
 </ul>
 
 
 <h2>Welche Wertungsarten gibt es?</h2> 
 <p>
-Die Easy3DScore App enthält bereits ein Anzahl vordefinierter Wertungsarten für 3D Runden, und für das Schiessen auf Scheiben. Du kannst die vordefinierten Wertungsarten anpasssen, oder neue Wertungsarten anlegen.
+Die Easy3DScore App enthält bereits einige vordefinierter Wertungsarten für 3D Bogenschiessen, und für das Bogenschiessen auf Scheiben. Du kannst die vordefinierten Wertungsarten anpassen, oder neue Wertungsarten anlegen.
 </p>
 <p>
-Die Wertungsart für eine Runde wird beim Start einer Runde ausgewählt. Die Auswahlliste beim Starten einer neuen Runde zeigt aber nur den Namen und eine Kurzbeschreibung der Wertungsart. Um alle Details zu den Wertungsarten zu sehen
+Die Wertungsart für eine Runde wird beim Start einer Runde ausgewählt. Die Auswahlliste beim Starten einer neuen Runde zeigt aber nur den Namen und eine Kurzbeschreibung der Wertungsart. Um alle Details einer Wertungsart anzuzeigen
 </p>
 <ul>
 <li>gehe zum Startbildschirm</li>
 <li>tippe auf 'Wertung', die Liste der Wertungsarten erscheint</li>
-<li>tippe auf eine Zeile um die Details einer Wertungsart anzuzeigen</li>
+<li>tippe auf eine Wertungsart um die Details anzuzeigen</li>
 </ul>
 
 
