@@ -147,7 +147,7 @@ Informationen über die Runde und Ergebnisse der Schützen werden angezeigt.
 </p>
 <ul>
 <li>ändere, falls gewünscht, den Rundennamen vor dem Sichern der Runde</li>
-<li>tippe auf eine Schützen um detaillierte Ergebnisse anzuzeigen</li>
+<li>tippe auf einen Schützen um detaillierte Ergebnisse anzuzeigen</li>
 <li>zum Fortsetzen der Runde auf 'Zurück' tippen</li>
 <li>zum Sichern der Runde auf Sichern tippen</li>
 <li>zum Verlassen der Runde auf 'Beenden' tippen</li>
