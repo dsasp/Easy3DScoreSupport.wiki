@@ -41,7 +41,7 @@ Erweiterte Einstellungen ermöglichen es das Verhalten der App während einer Ru
 <li>Tippe auf dem Startbildschirm auf 'Neue Runde'</li>
 <li>Tippe auf das Stiftsymbol bei Erweiterte Einstellungen. Der Bildschirm für Erweiterte Einstellungen öffnet sich.</li> 
 <li>Wähle Deine Einstellungen</li>
-<li>Speichern sichert Deine Einstellungen, Abbrechen verwirft Änderunge.</li>
+<li>Sichern sichert Deine Einstellungen, Abbrechen verwirft Änderungen.</li>
 </ul>
 <p>
 Die Einstellungen werden permanent gespeichert.
@@ -94,7 +94,7 @@ Die Nummer des aktuellen Ziels wird angezeigt. Die Liste der Schützen in der Ru
 <ul>
 <li>tippe auf den Schützen um Treffer einzugeben</li>
 <li>wähle den/die Treffer durch antippen
-<li>tippe auf Fertig</li>
+<li>tippe auf Sichern</li>
 </ul>
 <p>
 Das Symbolbild vor dem Namen des Schützen wechselt von weiss auf grün sobald eine Wertung eingegeben wurde.
@@ -146,12 +146,14 @@ Tippe auf 'Beenden' um die Runde zu verlassen.
 Informationen über die Runde und Ergebnisse der Schützen werden angezeigt.
 </p>
 <ul>
-<li>tippe auf eine Zeile um detaillierte Ergebnisse für einen Schützen anzuzeigen</li>
-<li>zum endgültigen beenden der Runde auf 'Beenden' tippen und bestätigen</li>
-<li>um mit der Runde fortzufahren links oben auf 'Zurück' tippen</li>
+<li>ändere, falls gewünscht, den Rundennamen vor dem Sichern der Runde</li>
+<li>tippe auf eine Schützen um detaillierte Ergebnisse anzuzeigen</li>
+<li>zum Fortsetzen der Runde auf 'Zurück' tippen</li>
+<li>zum Sichern der Runde auf Sichern tippen</li>
+<li>zum Verlassen der Runde auf 'Beenden' tippen</li>
 </ul>
 <p>
-<b>Beenden der Runde löscht alle Daten der Runde.</b> Tippe auf 'Speichern' um die Runde vor dem Verlassen zu sichern, danach nochmal auf 'Beenden' tippen.
+<b>Beenden der Runde löscht alle Daten der Runde.</b> Tippe auf 'Sichern' um die Runde vor dem Verlassen zu sichern, danach nochmal auf 'Beenden' tippen.
 </p>
 
 <h2>Kann ich eine Runde sichern?</h2>
@@ -174,7 +176,7 @@ beim Start einer neuen Runde angelegt werden.
 <li>beim ersten Aufruf ist die Liste leer</li>
 <li>tippe auf 'Neu' um einen Schützen hinzuzufügen</li> 
 <li>gibt die Daten ein</li> 
-<li>Speichern sichert deine Eingaben, Abbrechen verwirft die Änderungen</li>
+<li>Sichern sichert deine Eingaben, Abbrechen verwirft die Änderungen</li>
 </ul>
 <p>
 Der Schützenname muß eingetragen werden, die anderen Felder sind optional.
@@ -195,7 +197,7 @@ Du kannst die Reihenfolge ändern.
 <li>gehe zum Startbildschirm und tippe auf 'Schützen', die Liste der Schützen erscheint</li>
 <li>tippe auf 'Bearbeiten' um die Reihenfolge anzupassen oder Schützen zu löschen</li> 
 <li>bewege die Einträge an die gewünschte Position (Finger auf 3-Linien Symbol rechts legen und schieben)</li>
-<li>tippe auf 'Fertig' um deine Änderungen zu speichern</li>
+<li>tippe auf 'Fertig' um Änderungen zu übernehmen</li>
 </ul>
 <p>
 Tipp: Die voreingestellte Wertungsart für neue Runden lässt sich auch anpassen.
@@ -235,7 +237,7 @@ beim Start einer neuen Runde angelegt werden.
 <li>beim ersten Aufruf ist die Liste leer</li>
 <li>tippe auf 'Neu' um einen Parcours hinzuzufügen, tippe auf die Zeile um einen bereits angelegten Parcours zu bearbeiten</li>
 <li>mache deine Eingaben</li>
-<li>Speichern sichert deine Eingaben, Abbrechen verwirft die Änderungen</li>
+<li>Sichern sichert deine Eingaben, Abbrechen verwirft die Änderungen</li>
 </ul>
 <p>
 Der Parcoursname muß eingetragen werden. Die anderen Felder sind optional.
@@ -300,7 +302,7 @@ Zielinformation besteht aus einer Ziel-Beschreibung, der Entfernung und Notizen.
 <p>
 Es gibt mehrere Möglichkeiten Zielinformation zu einem Parcours hinzuzufügen bzw. zu bearbeiten.
 <br><br>
-Eine Möglichkeit ist die Zielinformation während einer Runde zu bearbeiten. Stelle sicher dass der Parcours für die Runde gewählt wurde, dann starte die Runde. Der Bildschirm für die Treffereingabe des ersten Ziels erscheint. Tippe auf 'Ziel 1', der Bildschirm für die Eingabe der Information für Ziel 1 öffnet sich. Mache deine Eingaben. Tippe auf 'Speichern' um die Eingaben zu speichern. 'Abbrechen' verwirft deine Änderungen.
+Eine Möglichkeit ist die Zielinformation während einer Runde zu bearbeiten. Stelle sicher dass der Parcours für die Runde gewählt wurde, dann starte die Runde. Der Bildschirm für die Treffereingabe des ersten Ziels erscheint. Tippe auf 'Ziel 1', der Bildschirm für die Eingabe der Information für Ziel 1 öffnet sich. Mache deine Eingaben. Tippe auf 'Sichern' um die Eingaben zu Sichern. 'Abbrechen' verwirft deine Änderungen.
 <br>
 Die Beschreibung des Ziels erscheint jetzt unter 'Ziel 1'. 
 <br>
@@ -326,10 +328,10 @@ Du kannst Zielinformation auch hinzufügen/ändern wenn du einen neuen Parcours 
 <li>Ziele aus der Liste löschen (auf das - Symbol tippen)</li>
 <li>Ziele anordnen (auf das Pfeil auf/ab Symbol tippen)</li>
 <li>Ziele bearbeiten indem du auf Ziel das tippst</li>
-<li>Speichern sichert die Ziele, Abbrechen verwirft die Änderungen</li>
+<li>Sichern sichert die Ziele, Abbrechen verwirft die Änderungen</li>
 <li>der Bildschirm zur Zielbearbeitung schliesst sich</li>
 </ul>
-<li><b>Tippe nochmals auf Speichern um Änderungen (einschliesslich Änderungen an Zielen) zu sichern</b>, Abbrechen verwirft alle Änderungen</li>
+<li><b>Tippe nochmals auf Sichern um Änderungen (einschliesslich Änderungen an Zielen) zu sichern</b>, Abbrechen verwirft alle Änderungen</li>
 </ul>
 <p>
 
@@ -443,10 +445,10 @@ Du kannst ausgewählte Daten einer gesicherten Runde nachträglich anpassen. Der
 <li>um einen Schützen zu bearbeiten tippe auf die entsprechende Zeile</li>
 <ul>
 <li>ändere den Namen und/oder die Bogeninformation</li>
-<li>tippe auf 'Speichern' um die Änderungen zu übernehmen, 'Abbrechen' verwirft die Änderungen</li>
+<li>tippe auf 'Sichern' um die Änderungen zu übernehmen, 'Abbrechen' verwirft die Änderungen</li>
 <li>der Bildschirm für die Bearbeitung von Schützen schliesst sich</li>
 </ul>
-<li><b>tippe nochmals auf 'Speichern' um alle Änderungen, auch die an Schützen, zu speichern</b>, Abbrechen verwirft alle Änderungen.</li>
+<li><b>tippe nochmals auf 'Sichern' um alle Änderungen, auch die an Schützen, zu speichern</b>, Abbrechen verwirft alle Änderungen.</li>
 </ul>
 
 
@@ -474,7 +476,7 @@ den Namen der Wertungsart, Pfeilwertungen für Trefferzonen oder die Namen der T
 <li>gehe zum Startbildschirm und tippe auf 'Wertung', die Liste der Wertungsarten erscheint</li>
 <li>tippe auf eine Zeile um Details anzuzeigen, dann 'Bearbeiten'</li>
 <li>mache deine Änderungen</li>
-<li>Speichern sichert deine Eingaben, Abbrechen verwirft die Änderungen</li>
+<li>Sichern sichert deine Eingaben, Abbrechen verwirft die Änderungen</li>
 </ul>
 
 <p>
@@ -501,7 +503,7 @@ Die App erlaubt es neue Wertungsarten hinzuzufügen. Dabei kannst du alle Parame
 <li>überprüfe deine bisherigen Eingaben vor dem nächsten Schritt. Anzahl Pfeile/Wertungszonen können später nicht mehr geändert werden.</li>
 <li>tippe auf 'Pfeilwertungen hinzufügen', der Bereich für die Eingabe der Pfeilwertungen erscheint</li>
 <li>gib die Namen der Trefferzonen und deren Wertung für alle Pfeile ein. Namen der Wertungszonen müssen nur für den ersten Pfeil eingegeben werden. Die Punktzahl muss für alle Pfeile festgelegt werden.</li>
-<li>Speichern sichert deine Eingaben, Abbrechen verwirft die Änderungen</li>
+<li>Sichern sichert deine Eingaben, Abbrechen verwirft die Änderungen</li>
 </ul>
 <p>
 <b>Tipp:</b> Wenn eine neue Version der App mit angepassten/neuen Wertungsarten verfügbar ist (siehe Info zur Version im App Store) sind diese für dich nicht sichtbar wenn du bereits Wertungsarten angepasst, gelöscht, oder neue Wertungsarten angelegt hast. Die App verwendet weiter die von dir veränderten Wertungsarten. Falls du die neu enthaltenen Wertungsarten verwenden möchtest muss du die Wertungsarten zurücksetzen (s.u.). Deine Änderungen gehen dabei verloren.
@@ -521,7 +523,7 @@ App vorinstallierten Wertungsarten wiederhergestellt.
 <li>gehe zum Startbildschirm und tippe auf 'Wertung', die Liste der Wertungsarten wird angezeigt</li>
 <li>tippe auf 'Bearbeiten', dann 'Anordnen/Löschen'</li>
 <li>tippe auf das Minus ('-') Zeichen um eine Wertungsart zu löschen</li>
-<li>Speichern sichert deine Änderungen, Abbrechen verwirft die Änderungen</li>
+<li>Sichern sichert deine Änderungen, Abbrechen verwirft die Änderungen</li>
 </ul>
 
 <h2>Kann ich die Reihenfolge der Wertungsarten ändern?</h2>
@@ -535,7 +537,7 @@ ist die Voreinstellung für neue Runden.
 <li>gehe zum Startbildschirm und tippe auf 'Wertung', die Liste der Wertungsarten wird angezeigt</li>
 <li>tippe auf 'Bearbeiten', dann 'Anordnen/Löschen'</li>
 <li>bewege die Einträge an die gewünschte Position (3-Linien Symbol rechts)</li>
-<li>Speichern sichert deine Änderungen, Abbrechen verwirft die Änderungen</li>
+<li>Sichern sichert deine Änderungen, Abbrechen verwirft die Änderungen</li>
 </ul>
 
 <h2>Wie teile/importiere ich Wertungsarten?</h2>
