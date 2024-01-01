@@ -156,14 +156,13 @@ Informationen über die Runde und Ergebnisse der Schützen werden angezeigt.
 <b>Beenden der Runde löscht alle Daten der Runde.</b> Tippe auf 'Sichern' um die Runde vor dem Verlassen zu sichern, danach nochmal auf 'Beenden' tippen.
 </p>
 
-<h2>Kann ich eine Runde sichern?</h2>
+<h2>Kann ich Ergebnisse einer Runde sichern?</h2>
 <p>
-Du kannst eine Runde vor dem Verlassen sichern. Die Daten der Runde werden dann lokal auf deinem Gerät gespeichert, und können später analysiert werden. Zum Sichern der aktuellen Runde musst du vor dem Verlassen der Runde auf 'Sichern' tippen. Die Runde erscheint nach dem Sichern in 'Gesicherte Runden'. Dort kannst Du, falls erforderlich, den Rundennamen oder ausgewählte Infomation der Schützen anpassen.
+Du kannst die Ergebnisse einer Runde vor dem Verlassen sichern. Die Ergebnisse werden dann lokal auf deinem Gerät gespeichert, und können später analysiert werden. Zum Sichern der Ergebnisse musst du vor dem Verlassen der Runde auf 'Sichern' tippen. Die Ergebnisse erscheinen nach dem Sichern in 'Gesicherte Runden'. Dort kannst Du, falls erforderlich, den Namen der Runde oder ausgewählte Information der Schützen anpassen.
 </p>
 <p>
-Nach dem Sichern der Runde nochmals auf Beenden tippen um die gesicherte Runde zu verlassen.
+Nach dem Sichern der Ergebnisse nochmals auf Beenden tippen um die gesicherte Runde zu verlassen.
 </p>
-
 
 
 <h2>Wie lege ich Schützen an?</h2>
@@ -341,36 +340,36 @@ Du kannst Zielinformation auch hinzufügen/ändern wenn du einen neuen Parcours 
 Du kannst gesicherte Runden durchsuchen.
 </p>
 <p>
- Öffne die Übersicht der gesicherten Runden. Ziehe die Liste nach unten, um eine Suchleiste einzublenden. Gib deinen Suchtext ein. Abbrechen beendet die Suche. Die Suche funktioniert auch beim Löschen von gesicherten Runden. Tippe auf Bearbeiten und gib dann einen Suchtext ein.
+Öffne die Übersicht der gesicherten Runden. Ziehe die Liste nach unten, um eine Suchleiste einzublenden. Gib deinen Suchtext ein. Abbrechen beendet die Suche. Die Suche funktioniert auch für das Löschen von gesicherten Runden. Tippe auf Bearbeiten und gib dann einen Suchtext ein.
 </p>
 
 
 <h2>Wie teile oder importiere ich Ergebnisse einer Runde?</h2>
 
 <p>
-Du kannst gesichert Runden mit Personen teilen, oder geteilte Runden in Gesicherte Runden importieren.
+Du kannst Ergebnisse mit Personen teilen, oder geteilte Ergebnisse in Gesicherte Runden importieren.
 </p>
 
-<h3>Runden teilen</h3>
+<h3>Ergebnisse teilen</h3>
 <p>
-Teilen von Runden-Ergebnissen bedeutet eine Datei mit Runden-Daten an jemanden zu schicken. Das kann über eine Messenger App, E-Mail oder über andere Möglichkeiten Dateien zwischen iPhones auszutauschen erfolgen. 
+Teilen von Ergebnissen bedeutet eine Datei mit Runden Ergebnissen an jemanden zu schicken. Das kann über eine Messenger App, E-Mail oder über andere Möglichkeiten Dateien zwischen iPhones auszutauschen erfolgen. 
 <p>
-Nur Runden die zuvor gesichert wurden können geteilt werden.
+Nur Ergebnisse die zuvor gesichert wurden können geteilt werden.
 <p>
 </p>
 
 <p>
-Du hast zwei Möglichkeiten Runden-Ergebnisse zu teilen. Die beiden Möglichkeiten unterscheiden sich im Format der geteilten Information.
+Du hast zwei Möglichkeiten Runden Ergebnisse zu teilen. Die beiden Möglichkeiten unterscheiden sich im Format der geteilten Information, und in der Anzahl an Runden Ergebnissen die du gleichzeitig teilen kannst.
 </p>
 
-<h4>Zusammenfassung einer Runde im PDF Format teilen</h4>
+<h4>Ergebnis Zusammenfassung im PDF Format teilen</h4>
 <p>
-Das PDF Format ist weitverbreitet, und kann auf den meisten Geräten angezeigt werden.
+Das PDF Format ist weit verbreitet, und kann auf den meisten Geräten angezeigt werden.
  Verwende diese Möglichkeit um eine Zusammenfassung der Ergebnisse einer Runde mit Personen zu teilen die Easy3DScore nicht verwenden.
  Das PDF Format ist auch nützlich wenn Du Ergebnisse in einem druckbaren Format sichern möchtest.
 </p>
 <p>
- Bitte beachten, PDF kann nicht in die App importiert werden, und du kannst jeweils nur eine Zusammenfassung verschicken.
+Bitte beachten, eine Zusammenfassung im PDF Format kann nicht in die App importiert werden, und du kannst jeweils nur eine Zusammenfassung verschicken.
 </p>
 
 <ul>
@@ -385,12 +384,12 @@ Das PDF Format ist weitverbreitet, und kann auf den meisten Geräten angezeigt w
 Die Datei die verschickt wird heisst <b>e3ds_runde_<i>datum</i>.json</b>, wobei <i>datum</i> das Datum der Runde ist.
 </p>
 
-<h4>Vollständige Runden-Information teilen</h4>
+<h4>Vollständige Ergebnisse teilen</h4>
 <p>
-Verwende diese Option um vollständige Runden-Ergebnisse, von einer oder mehreren Runden, mit Personen zu teilen die Easy3DScore verwenden. Die Daten können in die App importiert werden, und tauchen dann unter Gesicherte Runden auf. Die geteilte Datei kann auch als Sicherungskopie Deiner Runden dienen.
+Verwende diese Option um vollständige Runden Ergebnisse mit Personen zu teilen die Easy3DScore verwenden. Die Daten können in die App importiert werden, und sind dann unter Gesicherte Runden zu sehen. Die geteilte Datei kann auch als Sicherungskopie Deiner Ergebnisse dienen.
 </p>
 <p>
-Bitte beachten, die so geteilten Daten können ohne die Easy3DScore App nicht angezeigt werden. Teile Ergebnisse im PDF Format (s.o.) wenn Du diese an Personen, die Easy3DScore nicht verwenden, schicken möchtest.
+Bitte beachten, die so geteilten Daten können ohne die Easy3DScore App nicht angezeigt werden. Du kannst eine, oder mehrere Runden Ergebnisse gleichzeitig teilen. Teile Ergebnisse im PDF Format (s.o.) wenn Du diese an Personen, die Easy3DScore nicht verwenden, schicken möchtest. 
 </p>
 <ul>
 <li>gehe zum Startbildschirm</li>
