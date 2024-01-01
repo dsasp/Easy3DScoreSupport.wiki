@@ -327,7 +327,7 @@ You can search event history.
 Open the event history, tug the list downwards to reveal a search bar. Enter your search text, event records matching search text are shown. Tap Cancel to end search mode. Search also works for deleting records from event history. Tap Edit and enter a search text to find specific records to be deleted from event history.
 </p>
 
-<h2>How to share/import events?</h2>
+<h2>How to share/import event results?</h2>
 <p>
 You can share event results from event history, or import event results into event history.
 </p>
