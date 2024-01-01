@@ -104,12 +104,12 @@ Click here for [Frequently Asked Questions](https://github.com/dsasp/Easy3DScore
   - improved course editing
   - bug fixes and minor modification of user interface
 - v1.8.0
-  - support for sharing full event information (in addition to PDF summary sharing)
-  - support for importing event records
-  - support deletion of targets at any position from course
+  - support for sharing of full event results (previous version support sharing of PDF summary only).
+  - support for importing event result records
+  - support deletion of targets from any position in course (previous versions support removal of last target only).
   - support rearranging targets in course
   - improved editing of scoring systems
-  - bug fixes and user interface improvements
+  - user interface improvements and bug fixes
 
 # Outlook
 
