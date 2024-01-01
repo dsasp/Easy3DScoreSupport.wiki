@@ -139,11 +139,11 @@ General event information and archer results are shown.
 
 <h2>Can I save an event?</h2>
 <p>
-You can save an event to the event history. Event history is a persistent store for your event data which is kept on your device.
-Saving an event is done on the 'Event Exit' screen. Tap on 'Save' button to save current event to event history.
+You can save event results to event history. Event history is a persistent store for your event results which is kept on your device.
+Saving an event is done on the 'Event Exit' screen. Tap on 'Save' button to save event results to event history.
 </p>
 <p>
-Note: event history is deleted when removing the app from your device. See section 'Sharing events' below for backup instructions.
+Note: event history is deleted when removing the app from your device. See section 'Sharing events' further down for backup instructions.
 </p>
 
 
@@ -324,24 +324,24 @@ Adding course is optional. No course is need to start an event.
 You can search event history. 
 </p>
 <p>
-Open the event history, tug the list downwards to reveal a search bar. Enter your search text, event records matching search text are shown. Tap Cancel to end search. Search also works for deleting records from event history. Tap Edit and enter a search text to find specific records to be deleted from event history.
+Open the event history, tug the list downwards to reveal a search bar. Enter your search text, event records matching search text are shown. Tap Cancel to end search mode. Search also works for deleting records from event history. Tap Edit and enter a search text to find specific records to be deleted from event history.
 </p>
 
 <h2>How to share/import events?</h2>
 <p>
-You can share events from event history, or import events into event history.
+You can share event results from event history, or import event results into event history.
 </p>
 <h3>Sharing events</h3>
 <p>
-Sharing events means you share a file with event data. This can be done via messenger app, email or by any other means available for sharing information on your iPhone.
+Sharing event results means you share a file with event data. This can be done via messenger app, email or by any other means available for sharing information on your iPhone.
 </p>
 <p>
-You have two options to share events. The options differ in terms of the data format used when sharing the event information. 
+You have two options to share event results. The options differ in terms of the data format used, and the number of items you can share at a time. 
 </p>
 
-<h4>Share a summary of an event in PDF format</h4>
+<h4>Share event result summary in PDF format</h4>
 <p>
-PDF format is widely supported, and can be viewed on most devices. Use this option to share event summary with people not using Easy3DScore. PDF format is also useful to save a summary in a printable format. Please note, you cannot import PDF format into the app, and you can share only one event summary at a time.
+PDF format is widely supported, and can be viewed on most devices. Use this option to share a summary with people who do not use Easy3DScore. PDF format is also useful to save a summary in a printable format. Please note, you cannot import PDF summary into the app, and you can share only one event summary at a time.
 </p>
 <ul>
 <li>go to the start screen</li>
