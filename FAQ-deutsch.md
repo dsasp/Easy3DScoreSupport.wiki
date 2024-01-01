@@ -389,7 +389,7 @@ Die Datei die verschickt wird heisst <b>e3ds_runde_<i>datum</i>.json</b>, wobei 
 Verwende diese Option um vollständige Runden Ergebnisse mit Personen zu teilen die Easy3DScore verwenden. Die Daten können in die App importiert werden, und sind dann unter Gesicherte Runden zu sehen. Die geteilte Datei kann auch als Sicherungskopie Deiner Ergebnisse dienen.
 </p>
 <p>
-Bitte beachten, die so geteilten Daten können ohne die Easy3DScore App nicht angezeigt werden. Du kannst eine, oder mehrere Runden Ergebnisse gleichzeitig teilen. Teile Ergebnisse im PDF Format (s.o.) wenn Du diese an Personen, die Easy3DScore nicht verwenden, schicken möchtest. 
+Bitte beachten, die so geteilten Daten können ohne die Easy3DScore App nicht angezeigt werden. Du kannst das Ergebnis einer, oder mehrere Runden gleichzeitig teilen. Teile Ergebnisse im PDF Format (s.o.) wenn Du diese an Personen, die Easy3DScore nicht verwenden, schicken möchtest. 
 </p>
 <ul>
 <li>gehe zum Startbildschirm</li>
