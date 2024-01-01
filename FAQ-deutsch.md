@@ -406,14 +406,14 @@ Die Datei die verschickt wird heisst <b>e3ds_runden.json</b>.
 
 
 <p>
-<h4>Sicherungskopie deiner Runden erstellen</h4>
-<b>Mit 'Vollständige Runden-Information teilen' kannst Du eine Sicherungskopie aller oder einiger deiner Runden erstellen.</b>
+<h4>Sicherungskopie deiner Ergebnisse erstellen</h4>
+<b>Mit 'Vollständige Ergebnisse teilen' kannst Du eine Sicherungskopie aller oder einiger deiner Runden Ergebnisse erstellen.</b>
 Folge den Anweisungen oben, wähle beim Teilen 'In Dateien sichern'. Wähle iCloud Drive als Speicherort. Du kannst ggfs. den Namen der Datei vor dem Speichern anpassen. Mit der Importieren-Funktion kannst die gesicherten Daten dann auf dem aktuellen, oder einem anderen Gerät vom iCloud Drive wiederherstellen.
 </p>
 
-<h3>Runden importieren</h3>
+<h3>Ergebnisse von Runden importieren</h3>
 <p>
-Runden importieren bedeutet eine Datei mit Daten von Runden in die App zu importieren. Die Datei muß sich auf deinem iPhone oder auf deinem iCloud Drive befinden. Du kannst die Datei über eine Messenger App, E-Mail oder andere Wege erhalten. Speichere die Datei auf deinem iPhone oder deinem iCloud Drive. Die Dateiendung '.json' muß erhalten bleiben. Merke dir wo du die Datei gespeichert hast und wie sie heisst. Du benötigst diese Information im nächsten Schritt.
+Runden Ergebnisse importieren bedeutet eine Datei mit Ergebnis-Daten in die App zu importieren. Die Datei muß sich auf deinem iPhone oder auf deinem iCloud Drive befinden. Du kannst die Datei über eine Messenger App, E-Mail oder andere Wege erhalten. Speichere die Datei auf deinem iPhone oder deinem iCloud Drive. Die Dateiendung '.json' muß erhalten bleiben. Merke dir wo du die Datei gespeichert hast und wie sie heisst. Du benötigst diese Information im nächsten Schritt.
 </p>
 <ul>
 <li>gehe zum Startbildschirm</li>
@@ -427,9 +427,8 @@ Runden importieren bedeutet eine Datei mit Daten von Runden in die App zu import
 <li>tippe auf 'Importieren' um die Daten in die App zu importieren</li>
 </ul>
 <p>
-Import ersetzt niemals bereits vorhandene Runden. Es werden immer ein neue Runden angelegt. Importierte Runden bekommen (*) an den Namen angehängt. Das kannst du später ändern. 
+Import ersetzt niemals bereits vorhandene Runden Ergebnisse. Es werden immer neue Runden Ergebnisse angelegt. Importierte Runden Ergebnisse bekommen (*) an den Namen angehängt. Das kannst du später ändern. 
 </p>
-
 
 
 <h2>Kann ich eine gesichert Runde noch verändern?</h2>
