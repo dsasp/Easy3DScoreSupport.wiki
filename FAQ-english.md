@@ -355,9 +355,9 @@ PDF format is widely supported, and can be viewed on most devices. Use this opti
 The file being shared is named <b>e3ds_event_<i>date</i>.json</b>, where <i>date</i> is the event date.
 </p>
 
-<h4>Share full information of selected event(s) as file.</h4>
+<h4>Share full event result information</h4>
 <p>
-Use this option to share events with people using Easy3DScore app. The shared file can be imported into the app, or serve as backup of your events. You can share one or multiple events at a time.
+Use this option to share event result(s) with people using Easy3DScore app. The shared file can be imported into the app, or serve as backup of your events. You need to import shared file into Easy3DScore to display its content. You can share one or multiple events at a time.
 </p>
 <ul>
 <li>go to the start screen</li>
