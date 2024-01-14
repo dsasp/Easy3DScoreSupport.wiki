@@ -107,6 +107,12 @@ Für [Häufig gestellte Fragen hier klicken](https://github.com/dsasp/Easy3DScor
   - Ziele in einem Parcours können jetzt an beliebige Positionen verschoben werden.
   - Vereinfachung beim Anlegen/Bearbeiten von Wertungsarten (negative Werte können direkt eingegeben werden). 
   - Überarbeitung von Teilen der Benutzeroberfläche und Fehlerbehebungen.  
+- v1.8.1
+  - App Verwaltung mit folgenden Funktionen
+    - Sicherung aller App-Daten und Einstellungen in eine Datei.
+    - Wiederherstellung von App Daten und Einstellungen aus einer Datei.
+    - Einstellungen auf Standardwerte zurücksetzen (Daten bleiben erhalten).
+    - Vordefinierte Wertungsarten wiederherstellen.
 
 # Wie geht's weiter mit der App?
 

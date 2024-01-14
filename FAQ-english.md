@@ -177,12 +177,15 @@ The first archer in the list of archers is automatically pre-selected for new ev
 <ul>
 <li>go to the start screen</li>
 <li>tap on 'Archers', the list of archers is shown</li>
-<li>tap on 'Edit' to change order or to delete archer</li> 
+<li>tap on 'Edit' to rearrange or delete archers</li> 
 <li>put your finger on the three horizontal lines right to archer's name then shift entry up or down</li>
 <li>tap 'Done' to save your updates</li>
 </ul>
 <p>
-Hint: The default scoring system for new event can be changed in a similar manner.
+You can also swipe left to delete an item from the list, or tap and hold on to an item and drag up/down to rearrange.
+</p>
+<p>
+The default scoring system for new event can be changed in a similar manner.
 </p>
 
 <h2>Why using a course?</h2>
@@ -488,7 +491,7 @@ You can delete scoring systems.
 
 <ul>
 <li>go to the start screen, tap on 'Scoring', the list of scoring systems is shown</li>
-<li>tap on 'Edit', then 'Move/Delete'</li>
+<li>tap on 'Edit'</li>
 <li>tap on - to delete a scoring system</li>
 <li>tap 'Save' to save changes, 'Discard' to discard changes</li>
 </ul>
@@ -554,21 +557,65 @@ Move your favorite scoring system to the top of the list.
 
 <ul>
 <li>go to the start screen, tap on 'Scoring', the list of scoring systems is shown</li>
-<li>tap on 'Edit', then 'Move/Delete'</li>
+<li>tap on 'Edit'</li>
 <li>move entries as needed (put your finger 3-lines icon on the right and move it up/down)</li>
 <li>tap 'Save' to save changes, 'Discard' to discard changes</li> 
 </ul>
 
-<h2>Can I restores built-in scoring systems?</h2>
+<p>
+You can also swipe left to delete an item from the list, or tap and hold on to an item and drag up/down to rearrange.
+</p>
+
+<h2>Can I restore built-in scoring systems?</h2>
 <p>
 Easy3DScore ships with a set of built-in scoring systems. You can restore built-in scoring systems if needed.
-<b>Warning: this resets all your changes and removes any scoring systems you created.</b>
+<b>Warning: this resets all your changes and removes any scoring systems you created or imported.</b>
 </p>
 <ul>
-<li>go to the start screen, tap on 'Scoring'. Available scorings systems are shown.</li>
-<li>tap on 'Edit', then 'Reset'</li>
-<li>confirm reset</li>
+<li>go to the start screen</li>
+<li>tap on the gear wheel, the App Management screen is shown</li>
+<li>tap on 'Built-in scoring systems'</li>
+<li>confirm restoring built-in scoring systems</li>
 </ul>
+
+
+<h2>How do I create a backup of my app data and settings?</h2>
+<p>
+You can create a backup of all your app data and settings in a file. The backup file can be restored on current or another device. This allows to copy your data and settings to a new device, or restore it on current device if it was deleted by mistake.
+</p>
+<p>
+It is strongly recommended you <b>do not keep the backup file on your device</b>. Save it on iCloud Drive, or any other place accessible from your device for restore. If you are using e-mail on your device, you can e.g. share the file via e-mail to yourself, and keep it in your e-mail account.
+</p>
+<ul>
+<li>go to the start screen</li>
+<li>tap on the gear wheel, the App Management screen is shown</li>
+<li>tap on 'Backup'</li>
+<li>standard iOS sharing dialog opens</li>
+<li>choose 'Save to Files' and select a folder on your iCloud Drive</li>
+<li>tap Save, the sharing dialog closes</li>
+</ul>
+<p>
+The backup file is named <b>e3ds_backup.json</b>. You can change file name, but do not change '.json' file extension.
+</p>
+
+<h2>How do I restore a backup of my app data and settings?</h2>
+<p>
+You can restore previously saved app data and settings from a file. 
+The backup file needs to be on your iPhone or on your iCloud drive. Ensure file has '.json' file extension. 
+</p>
+<ul>
+<li>go to the start screen</li>
+<li>tap on the gear wheel, the App Management screen is shown</li>
+<li>tap on Restore and confirm restore operation</li>
+<li>tap on the Folder icon to select a file, the standard iOS Files app opens</li> 
+<li>navigate to the backup file and tap on the file</li>
+<li>backup info in file is shown for review</li>
+<li>tap Restore' to restore backup</li>
+</ul>
+<p>
+<b>Note: restoring a backup will replace current data and settings.</b>
+</p>
+
 
 <h2>How can I donate to support development?</h2>
 <p>

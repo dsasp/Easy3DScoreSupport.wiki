@@ -110,6 +110,12 @@ Click here for [Frequently Asked Questions](https://github.com/dsasp/Easy3DScore
   - support rearranging targets in course
   - improved editing of scoring systems
   - user interface improvements and bug fixes
+- v1.8.1
+  - introduces app manager
+    - create backup of app data and settings in a file
+    - restore app data and settings from a backup file
+    - reset settings (retaining app data)
+    - restore built-in scoring systems
 
 # Outlook
 
