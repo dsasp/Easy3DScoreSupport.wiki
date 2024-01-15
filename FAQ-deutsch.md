@@ -109,7 +109,8 @@ Du kannst jederzeit zwischen Zielen wechseln.
 <p>
 Damit kannst Du Ergebnisse von vorherigen Zielen überprüfen und korrigieren, Ziele überspringen, oder die Runde an einem beliebigen Ziel starten.
 <br><br>
- Die Runde an einem beliegigen Ziel zu starten wird oft für 3D Turniere benötigt. Dort startest du meist nicht an Ziel 1. Wenn du am letzten Ziel der Turnier-Runde ankommst, wechselst Du durch mehrfaches tippen auf Ziel 1 zurück, und machst dort weiter bis alle Ziele geschossen wurden.
+ Die Runde an einem beliebigen Ziel zu starten wird oft für 3D Turniere benötigt. Dort startest du meist nicht an Ziel 1. Wenn du am letzten Ziel der Turnier-Runde ankommst,
+  wechselst Du durch mehrfaches tippen zurück auf Ziel 1, und machst dort weiter bis alle Ziele geschossen wurden.
 </p>
 
 <h3>Wechsel zum nächsten Ziel</h3>
@@ -199,7 +200,10 @@ Du kannst die Reihenfolge ändern.
 <li>tippe auf 'Fertig' um Änderungen zu übernehmen</li>
 </ul>
 <p>
-Tipp: Die voreingestellte Wertungsart für neue Runden lässt sich auch anpassen.
+Hinweis: Du kannst in der Schützen-Liste auch direkt nach links wischen um einen Eintrag zu löschen, oder auf auf die Zeile tippen, gedrückt halten und nach oben/unten ziehen, um anzuordnen.
+</p>
+<p>
+Die voreingestellte Wertungsart für neue Runden lässt sich entsprechend anpassen.
 </p>
 
 
@@ -519,16 +523,19 @@ App vorinstallierten Wertungsarten wiederhergestellt.
 
 <ul>
 <li>gehe zum Startbildschirm und tippe auf 'Wertung', die Liste der Wertungsarten wird angezeigt</li>
-<li>tippe auf 'Bearbeiten', dann 'Anordnen/Löschen'</li>
+<li>tippe auf 'Bearbeiten'</li>
 <li>tippe auf das Minus ('-') Zeichen um eine Wertungsart zu löschen</li>
 <li>Sichern sichert deine Änderungen, Abbrechen verwirft die Änderungen</li>
 </ul>
+<p>
+Hinweis: Du kannst in der Liste auch direkt nach links wischen um einen Eintrag zu löschen.
+</p>
 
 <h2>Kann ich die Reihenfolge der Wertungsarten ändern?</h2>
 <p>
 Du kannst die Reihenfolge in der Liste der Wertungsarten anpassen. Damit kannst du
-auch die Voreinstellung für eine neue Runde ändern. Der erste Eintrag in der Liste
-ist die Voreinstellung für neue Runden.
+auch die Voreinstellung für eine neue Runde ändern. <b>Der erste Eintrag in der Liste
+ist die Voreinstellung für neue Runden.</b>
 </p>
 
 <ul>
@@ -537,6 +544,9 @@ ist die Voreinstellung für neue Runden.
 <li>bewege die Einträge an die gewünschte Position (3-Linien Symbol rechts)</li>
 <li>Sichern sichert deine Änderungen, Abbrechen verwirft die Änderungen</li>
 </ul>
+<p>
+Hinweis: Du kannst in der Liste auch direkt nach links wischen um einen Eintrag zu löschen, oder auf auf die Zeile tippen, gedrückt halten und nach oben/unten ziehen, um anzuordnen.
+</p>
 
 <h2>Wie teile/importiere ich Wertungsarten?</h2>
 <p>
@@ -590,9 +600,50 @@ Die in der App vordefinierten Wertungsarten können bei Bedarf wiederhergestellt
 </p>
 
 <ul>
-<li>gehe zum Startbildschirm und tippe auf 'Wertung', die Liste der Wertungsarten wird angezeigt</li>
-<li>tippe auf 'Bearbeiten', dann 'Zurücksetzen' und bestätige den Vorgang</li>
+<li>gehe zum Startbildschirm und tippe auf das Zahnrad-Symbol, der Bildschirm für App Verwaltung wird angezeigt</li>
+<li>tippe auf 'Vordefinierte Wertungsarten', und bestätige den Vorgang</li>
 </ul>
+
+
+
+<h2>Wie sichere ich meine Daten und Einstellungen?</h2>
+<p>
+Du kannst eine Sicherungskopie aller App-Daten und -Einstellungen als Datei erstellen. Die Sicherung kann auf dem aktuellen oder einem anderen Gerät wiederhergestellt werden. So kannst Du Daten und Einstellungen auf ein neues Gerät kopieren oder auf dem aktuellen Gerät wiederherstellen, wenn sie versehentlich gelöscht wurden.
+</p>
+<p>
+<b>Speichere die Sicherungsdatei möglichst nicht auf Deinem Gerät.</b> Speichere die Datei auf iCloud Drive oder an einem anderen Ort, auf den Du von Deinem Gerät aus zugreifen kannst, um sie wiederherzustellen. Wenn Du E-Mail auf Deinem Gerät verwendest, kannst Du Dir die Datei z.B. per E-Mail selbst zuschicken und sie in Deinem E-Mail-Konto aufbewahren.
+</p>
+<ul>
+<li>gehe zun Startbildschirm</li>
+<li>tippe auf das Zahnrad-Symbol, der Bildschirm für App Verwaltung wird angezeigt</li>
+<li>tippe auf 'Datensicherung', die iOS App zum Teilen von Daten öffnet sich</li>
+<li>wähle 'In Dateien sichern' dann wähle einen Ordner auf iCloud Drive</li>
+<li>tippe auf Sichern, der Teilen Dialog schliesst sich</li>
+</ul>
+<p>
+Die Datei mit der Sicherungskopie heisst <b>e3ds_backup.json</b>. Du kannst ggfs. den Namen der Datei ändern, die Dateiendung '.json' darf nicht geändert werden.
+</p>
+
+<h2>Wie kann ich gesicherte Daten und Einstellungen wiederherstellen?</h2>
+<p>
+Du kannst zuvor gesicherte Daten und Einstellungen aus einer Sicherungsdatei wiederherstellen.
+Die Sicherungsdatei muss sich auf Deinem Gerät oder iCloud Drive befinden.
+Die Datei muss die Endung '.json' haben.
+</p>
+<ul>
+<li>gehe zum Startbildschirm</li>
+<li>tippe auf das Zahnrad-Symbol, der Bildschirm für die App Verwaltung wird angezeigt</li>
+<li>tippe auf Wiederherstellen und bestätige die Aktion</li>
+<li>tippe auf das Ordnersymbol um die Sicherungsdatei auszuwählen, die Standard iOS Dateien App öffnet sich</li> 
+<li>navigiere zur Sicherungsdatei und tippe auf die Datei</li>
+<li>überprüfe die angezeigte Information</li>
+<li>tippe auf Wiederherstellen um die Sicherung wiederherzustellen</li>
+</ul>
+<p>
+<b>Hinweis: Beim Wiederherstellen einer Sicherung werden allen vorhandenen Daten und Einstellungen überschrieben.</b>
+</p>
+
+
 
 <h2>Kann ich die App-Entwicklung durch eine Spende unterstützen?</h2>
 <p>

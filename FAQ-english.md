@@ -98,13 +98,15 @@ Use Extended Setting (see below) 'Automatic target switch' if you want the app t
 
 <h2>How do I move to next/previous target?</h2>
 <p>
-You can move between targets at any time. This is useful to review/update scores of previous targets, to skip targets, or to start event at target other than target 1 (e.g. when on 3D tournament).
+You can move between targets at any time. This is useful to review/update scores of previous targets, to skip targets, or to start event at
+ target other than target 1. When you take part in a 3D archery tournament, you usually do not start at target 1.
 </p>
-Moving forward to next target
+
+<h3>Moving forward to next target</h3>
 <ul>
 <li>tap on the blue arrow showing the number of next target</li>
 </ul>
-Moving backward to previous target
+<h3>Moving backward to previous target</h3>
 <ul>
 <li>tap on the blue arrow showing the number of previous target</li>
 </ul>
