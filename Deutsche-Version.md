@@ -109,8 +109,8 @@ Für [Häufig gestellte Fragen hier klicken](https://github.com/dsasp/Easy3DScor
   - Überarbeitung von Teilen der Benutzeroberfläche und Fehlerbehebungen.  
 - v1.8.1
   - App Verwaltung mit folgenden Funktionen
-    - Sicherung aller App-Daten und Einstellungen in eine Datei.
-    - Wiederherstellung von App Daten und Einstellungen aus einer Datei.
+    - Sicherung aller Daten und Einstellungen in eine Datei.
+    - Wiederherstellung von Daten und Einstellungen aus einer Datei.
     - Einstellungen auf Standardwerte zurücksetzen (Daten bleiben erhalten).
     - Vordefinierte Wertungsarten wiederherstellen.
 
