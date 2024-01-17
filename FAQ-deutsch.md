@@ -614,14 +614,14 @@ Du kannst eine Sicherungskopie aller App-Daten und -Einstellungen als Datei erst
 <b>Speichere die Sicherungsdatei möglichst nicht auf Deinem Gerät.</b> Speichere die Datei auf iCloud Drive oder an einem anderen Ort, auf den Du von Deinem Gerät aus zugreifen kannst, um sie wiederherzustellen. Wenn Du E-Mail auf Deinem Gerät verwendest, kannst Du Dir die Datei z.B. per E-Mail selbst zuschicken und sie in Deinem E-Mail-Konto aufbewahren.
 </p>
 <ul>
-<li>gehe zun Startbildschirm</li>
+<li>gehe zum Startbildschirm</li>
 <li>tippe auf das Zahnrad-Symbol, der Bildschirm für App Verwaltung wird angezeigt</li>
 <li>tippe auf 'Datensicherung', die iOS App zum Teilen von Daten öffnet sich</li>
 <li>wähle 'In Dateien sichern' dann wähle einen Ordner auf iCloud Drive</li>
 <li>tippe auf Sichern, der Teilen Dialog schliesst sich</li>
 </ul>
 <p>
-Die Datei mit der Sicherungskopie heisst <b>e3ds_backup.json</b>. Du kannst ggfs. den Namen der Datei ändern, die Dateiendung '.json' darf nicht geändert werden.
+Die Datei mit der Sicherungskopie heisst <b>e3ds_backup.json</b>. Du kannst den Namen der Datei ändern, die Dateiendung '.json' darf nicht geändert werden.
 </p>
 
 <h2>Wie kann ich gesicherte Daten und Einstellungen wiederherstellen?</h2>
@@ -633,11 +633,11 @@ Die Datei muss die Endung '.json' haben.
 <ul>
 <li>gehe zum Startbildschirm</li>
 <li>tippe auf das Zahnrad-Symbol, der Bildschirm für die App Verwaltung wird angezeigt</li>
-<li>tippe auf Wiederherstellen und bestätige die Aktion</li>
+<li>tippe auf 'Wiederherstellen' und bestätige die Aktion</li>
 <li>tippe auf das Ordnersymbol um die Sicherungsdatei auszuwählen, die Standard iOS Dateien App öffnet sich</li> 
 <li>navigiere zur Sicherungsdatei und tippe auf die Datei</li>
 <li>überprüfe die angezeigte Information</li>
-<li>tippe auf Wiederherstellen um die Sicherung wiederherzustellen</li>
+<li>tippe auf 'Wiederherstellen' um die Sicherung wiederherzustellen</li>
 </ul>
 <p>
 <b>Hinweis: Beim Wiederherstellen einer Sicherung werden allen vorhandenen Daten und Einstellungen überschrieben.</b>
