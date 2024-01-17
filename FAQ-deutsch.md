@@ -109,8 +109,8 @@ Du kannst jederzeit zwischen Zielen wechseln.
 <p>
 Damit kannst Du Ergebnisse von vorherigen Zielen überprüfen und korrigieren, Ziele überspringen, oder die Runde an einem beliebigen Ziel starten.
 <br><br>
- Die Runde an einem beliebigen Ziel zu starten wird oft für 3D Turniere benötigt. Dort startest du meist nicht an Ziel 1. Wenn du am letzten Ziel der Turnier-Runde ankommst,
-  wechselst Du durch mehrfaches tippen zurück auf Ziel 1, und machst dort weiter bis alle Ziele geschossen wurden.
+ Die Runde an einem beliebigen Ziel zu starten wird oft für 3D Turniere benötigt. Dort startest du meist nicht an Ziel 1. Navigiere einfach zu dem Ziel an dem Du das Turnier startest und gib dann die Wertungen wie gewohnt ein. Wenn du am letzten Ziel der Turnier-Runde ankommst,
+  wechselst Du durch mehrfaches tippen zurück auf Ziel 1, und machst dort weiter bis alle Ziele gewertet wurden.
 </p>
 
 <h3>Wechsel zum nächsten Ziel</h3>
