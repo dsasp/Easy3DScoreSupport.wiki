@@ -53,6 +53,8 @@ Folgende Einstellungen gibt es
 <li>Vereinfachte Wertung</li>
 <li>Automatisch zum nächsten Ziel wechseln</li>
 <li>Sprachansagen</li>
+<li>Gesamtpunktzahl anzeigen</li>
+<li>Zielentfernung anzeigen</li>
 </ul>
 
 <h4>Vereinfachte Wertung</h4>
@@ -69,7 +71,10 @@ Die Standardeinstellung für diese Option ist 'nicht aktiviert'.
 
 <h4>Automatisch zum nächsten Ziel wechseln</h4>
 <p>
-Die Einstellung verändert das Verhalten der App wenn die Wertung des aktuellen Ziels abgeschlossen ist, d.h. Wertungen für alle Schützen eingegeben wurden. Bei Aktivierung wechselt die App automatisch zum nächsten Ziel sobald alle Schützen gewertet wurden. Du sparst einmal tippen um zum nächsten Ziel zu wechseln, kannst dafür aber die Wertungen vor dem Wechsel zum nächsten Ziel nicht mehr überprüfen. Die Standardeinstellung für diese Option ist 'nicht aktiviert'.
+Die Einstellung verändert das Verhalten der App wenn die Wertung des aktuellen Ziels abgeschlossen ist, d.h. Wertungen
+ für alle Schützen eingegeben wurden. Bei Aktivierung wechselt die App automatisch zum nächsten Ziel sobald alle
+  Schützen gewertet wurden. Du sparst einmal tippen um zum nächsten Ziel zu wechseln, kannst dafür aber die Wertungen
+   vor dem Wechsel zum nächsten Ziel nicht mehr überprüfen. Die Standardeinstellung für diese Option ist 'nicht aktiviert'.
 </p>
 
 <h4>Sprachansagen</h4>
@@ -81,6 +86,20 @@ Bei Bedarf kann während einer Runde die Ansage zeitweise oder für den Rest der
 </p>
 <p>
 <b>Wichtig: </b>Sprachansage erfordert dass der Schalter "Klingeln/Lautlos" auf der linken Seite des iPhones auf "Klingeln" steht, d.h. die rote Markierung ist nicht zu sehen. Bitte die Position des Schalters überprüfen und die Lautstärke so einstellen dass die Ansage zu hören ist. Bei zu geringer Lautstärke und/oder falscher Schalterposition ist die Sprachansage nicht hörbar.
+</p>
+
+<h4>Gesamtpunktzahl anzeigen</h4>
+<p>
+Aktiviere die Einstellung um auf dem Bildschirm für die Treffereingabe zusätzlich zur Punktzahl für das Ziel auch die Gesamtpunktzahl
+der Schützen anzuzeigen. Die Standardeinstellung ist 'nicht aktiviert'.
+</p>
+
+<h4>Zielentfernung anzeigen</h4>
+<p>
+Aktiviere die Einstellung um auf dem Bildschirm für die Treffereingabe die Zielentfernung zusätzlich zur Zielbeschreibung anzuzeigen.
+Die Anzeige der Zielentfernung erfordert dass Du einen Parcours für die Runde verwendest (siehe Parcours unten). Dieser muss Zielbeschreibung
+und Zielentfernung enthalten. Die Zielbeschreibung wird, sofern vorhanden, immer automatisch angezeigt.
+Die Standardeinstellung ist 'nicht aktiviert'.
 </p>
 
 
@@ -596,19 +615,21 @@ Der Import von Wertungsarten ersetzt niemals vorhandene Wertungsarten. Es werden
 <h2>Kann ich die Wertungsarten zurücksetzen?</h2>
 <p>
 Die in der App vordefinierten Wertungsarten können bei Bedarf wiederhergestellt werden.
-<b>Alle von dir gemachten Anpassungen und alle von Dir neu erstellte Wertungsarten gehen dabei verloren.</b>
+<b>Alle von Dir vorgenommenen Anpassungen, neu erstellte und importierte Wertungsarten gehen verloren.</b>
 </p>
 
 <ul>
 <li>gehe zum Startbildschirm und tippe auf das Zahnrad-Symbol, der Bildschirm für App Verwaltung wird angezeigt</li>
-<li>tippe auf 'Vordefinierte Wertungsarten', und bestätige den Vorgang</li>
+<li>tippe auf 'Vordefinierte Wertungsarten', bestätige den Vorgang</li>
 </ul>
 
 
 
 <h2>Wie sichere ich meine Daten und Einstellungen?</h2>
 <p>
-Du kannst eine Sicherungskopie aller App-Daten und -Einstellungen als Datei erstellen. Die Sicherung kann auf dem aktuellen oder einem anderen Gerät wiederhergestellt werden. So kannst Du Daten und Einstellungen auf ein neues Gerät kopieren oder auf dem aktuellen Gerät wiederherstellen, wenn sie versehentlich gelöscht wurden.
+Du kannst eine Sicherungskopie aller Daten und Einstellungen als Datei erstellen. Die Sicherung kann auf dem aktuellen
+ oder einem anderen Gerät wiederhergestellt werden. So kannst Du Daten und Einstellungen auf ein neues Gerät kopieren
+  oder auf dem aktuellen Gerät wiederherstellen, wenn sie versehentlich gelöscht wurden.
 </p>
 <p>
 <b>Speichere die Sicherungsdatei möglichst nicht auf Deinem Gerät.</b> Speichere die Datei auf iCloud Drive oder an einem anderen Ort, auf den Du von Deinem Gerät aus zugreifen kannst, um sie wiederherzustellen. Wenn Du E-Mail auf Deinem Gerät verwendest, kannst Du Dir die Datei z.B. per E-Mail selbst zuschicken und sie in Deinem E-Mail-Konto aufbewahren.
@@ -658,8 +679,8 @@ Die App zeigt von Zeit zu Zeit einen Hinweis mit der Bitte um eine Spende zur Un
 
 <h2>Ich habe noch Fragen zur App. Wo bekomme ich Antworten?</h2>
 <p>
-Verwende die Kontakt E-Mail in der App für Deine Fragen oder Kommentare zur App. 
-Gehe zum Startbildschirm und tippe auf 'Info'. Information über die App und die Kontakt E-Mail wird angezeigt. 
+Verwende die Kontakt E-Mail in der App für Deine Fragen oder Kommentare zur App. Über die Kontakt E-Mail kannst Du
+auch Fehler melden. Gehe zum Startbildschirm und tippe auf 'Info'. Information über die App und die Kontakt E-Mail wird angezeigt. 
 </p>
 
 <h2>Was ist mit Datenschutz?</h2>

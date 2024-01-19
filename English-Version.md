@@ -116,6 +116,10 @@ Click here for [Frequently Asked Questions](https://github.com/dsasp/Easy3DScore
     - restore app data and settings from a backup file
     - reset settings (retaining app data)
     - restore built-in scoring systems
+  - new event settings
+    - show target distance on scoring screen
+    - show archer totals on scoring screen
+  - fix issue in PDF event summary reports
 
 # Outlook
 

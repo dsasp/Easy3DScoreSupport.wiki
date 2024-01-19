@@ -113,6 +113,10 @@ Für [Häufig gestellte Fragen hier klicken](https://github.com/dsasp/Easy3DScor
     - Wiederherstellung von App Daten und Einstellungen aus einer Datei.
     - Einstellungen auf Standardwerte zurücksetzen (Daten bleiben erhalten).
     - Vordefinierte Wertungsarten wiederherstellen.
+  - Neue Einstellungen Runde
+    - Zielentfernung anzeigen
+    - Gesamtpunktzahl Schützen anzeigen
+  - Fehler in PDF Report behoben
 
 # Wie geht's weiter mit der App?
 
