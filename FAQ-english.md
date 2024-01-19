@@ -46,6 +46,8 @@ The following extended settings are available
 <li>Accelerated Scoring</li>
 <li>Automatic target switch</li>
 <li>Voice announcement</li>
+<li>Show total score</li>
+<li>Show target distance</li>
 </ul>
 
 <h4>Accelerated Scoring</h4>
@@ -55,14 +57,12 @@ Option affects scoring systems w/ multiple arrows per target/end only.
 If enabled, open scores are automatically scored as 'miss'. Option can help minimize no. of taps required to complete scoring, but also disables score completeness checks. Warnings for missing scores are disabled (because these are considered 'miss').
 <br>
 Please note that you still need to score at least one arrow per target/end. 
-<br>
 Default for this setting is 'off'.
 </p>
 
 <h4>Automatic target switch</h4>
 <p>
 Setting changes app behaviour when scoring of current target is completed, i.e. scores for all archers have been set. If enabled, the app will automatically switch to next target when scoring is completed. You save one tap. The disadvantage is you cannot review scores before moving on. 
-<br>
 Default for this setting is 'off'.
 </p>
 
@@ -73,13 +73,29 @@ Setting enables voice announcement of scores.
 <p>
 You can switch off voice announcements at any time during an event. Tap on the button with the speaker icon (bottom center of screen) while on the screen showing current target and archers with scores. Tap again to switch it on. 
 The button does only show if voice announcement has been enabled in Extended Settings. 
-<br>
 Default for this setting is 'off'.
 </p>
 <p>
 <b>Important: </b>Voice announcement requires 'Ring'/'Silent' switch on the iPhone set to 'Ring', i.e. read marker on the switch not visible.
 Check position of the switch and adjust audio volume settings. If switch position is 'Silent' and/or volume is too low you cannot hear voice announcements. 
 </p>
+
+<h4>Show total score</h4>
+<p>
+Setting controls visibility of archer total scores on target scoring screen. 
+Switch 'on' to display total scores in addition to target scores.
+Default for this setting is 'off'.
+</p>
+
+<h4>Show target distance</h4>
+<p>
+Setting controls visibility of target distance on target scoring screen. Switch 'on' to display target distance in addition to target description.
+In order to display target description and target distance, you must use a course which has both, target descriptions and target distances included.
+Target description, if available, is displayed automatically.
+Default for this setting is 'off'.
+</p>
+
+
 
 <h2>How do I track scores for a target?</h2>
 <p>
