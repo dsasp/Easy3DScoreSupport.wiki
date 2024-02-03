@@ -37,7 +37,7 @@ scoring systems in the list. <b>Move your preferred scoring system to the top of
 <h3>Event Extended Settings</h2>
 <p>
 Extended settings allow to configure certain aspects of app behavior.
-You can change extended settings on the 'New Event' screen. Tap on the
+Change extended settings on the 'New Event' screen. Tap on the
 pencil icon to open the Extended Settings screen. Make you changes, then
 tap 'Save'. Settings are persistent.
 </p>
@@ -45,10 +45,17 @@ The following extended settings are available
 <ul>
 <li>Accelerated Scoring</li>
 <li>Automatic target switch</li>
-<li>Voice announcement</li>
+<li>Voice announcements</li>
 <li>Show total score</li>
 <li>Show target distance</li>
 </ul>
+
+<p>
+<b>Hint:</b> You can change settings during an event, except for <b>Voice announcements</b>, which <b>must be activated before event begins</b>. To change settings 
+while event is in progress, tap on the gearwheel icon show at the bottom of the target scoring screen. 
+</p>
+
+
 
 <h4>Accelerated Scoring</h4>
 <p>
@@ -71,8 +78,8 @@ Default for this setting is 'off'.
 Setting enables voice announcement of scores.
 </p>
 <p>
-You can switch off voice announcements at any time during an event. Tap on the button with the speaker icon (bottom center of screen) while on the screen showing current target and archers with scores. Tap again to switch it on. 
-The button does only show if voice announcement has been enabled in Extended Settings. 
+<b>Voice announcements must be activated before you start the event</b>, but you can mute/unmute voice announcements at any time during the event. 
+Tap on the gearwheel icon shown at bottom center of target scoring screen. Tap 'Mute voice announcements' to mute, tap again to unmute.
 Default for this setting is 'off'.
 </p>
 <p>
@@ -94,7 +101,6 @@ In order to display target description and target distance, you must use a cours
 Target description, if available, is displayed automatically.
 Default for this setting is 'off'.
 </p>
-
 
 
 <h2>How do I track scores for a target?</h2>

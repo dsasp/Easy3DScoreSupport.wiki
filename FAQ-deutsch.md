@@ -57,6 +57,14 @@ Folgende Einstellungen gibt es
 <li>Zielentfernung anzeigen</li>
 </ul>
 
+<p>
+<b>Tipp:</b> Einstellungen, ausser Sprachansagen, können während einer Runde verändert werden. 
+Sprachansagen müssen vor Beginn einer neuen Runde aktiviert werden. 
+Tippe zur Anpassung der Einstellungen während einer Runde auf das Zahnradsymbol welches
+auf dem Bildschirm für die Treffereingabe unten in der Mitte zu sehen ist.
+</p>
+
+
 <h4>Vereinfachte Wertung</h4>
 <p>
 Diese Option betrifft nur Wertungen mit mehreren Pfeilen pro Ziel/Passe. Sie hat keinen Einfluss auf Wertungen bei denen nur ein Pfeil geschossen wird.
@@ -81,9 +89,11 @@ Die Einstellung verändert das Verhalten der App wenn die Wertung des aktuellen 
 <p>
 Die Einstellung aktiviert/deaktiviert die Sprachansage für Wertungen während einer Runde. 
 </p>
-<p>
-Bei Bedarf kann während einer Runde die Ansage zeitweise oder für den Rest der Runde deaktiviert werden. Tippe dazu auf die Fläche mit dem Lautsprechersymbol unten in der Mitte (auf dem Bildschirm auf dem das aktuelle Ziel mit den Schützen/Wertungen angezeigt wird). Durch nochmaliges tippen kannst du die Sprachansage wieder aktivieren. Die Schaltfläche mit dem Lautsprechersymbol erscheint nur wenn Sprachansagen in den 'Erweiterte Einstellungen' zuvor aktiviert wurden. Die Standardeinstellung für diese Option ist 'nicht aktiviert'.
+Sprachansagen müssen immer vor Beginn einer neuen Runde aktiviert werden. Du kannst die Ansage aber während der Runde stumm schalten.
+Tippe dazu auf das Zahnradsymbol welches auf dem Bildschirm für die Treffereingabe unten in der Mitte zu sehen ist.
+Tippe auf 'Sprachansagen stumm schalten' um die Ansage stumm zu schalten, nochmaliges tippen aktiviert die Ansage wieder.
 </p>
+
 <p>
 <b>Wichtig: </b>Sprachansage erfordert dass der Schalter "Klingeln/Lautlos" auf der linken Seite des iPhones auf "Klingeln" steht, d.h. die rote Markierung ist nicht zu sehen. Bitte die Position des Schalters überprüfen und die Lautstärke so einstellen dass die Ansage zu hören ist. Bei zu geringer Lautstärke und/oder falscher Schalterposition ist die Sprachansage nicht hörbar.
 </p>
