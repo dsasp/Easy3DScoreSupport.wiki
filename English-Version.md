@@ -120,6 +120,9 @@ Click here for [Frequently Asked Questions](https://github.com/dsasp/Easy3DScore
     - show target distance on scoring screen
     - show archer totals on scoring screen
   - fix issue in PDF event summary reports
+- v1.8.2
+  - support change of settings during event
+  - fix crash when running app on MacOS (systems w/ Apple Silicon CPU only)
 
 # Outlook
 
