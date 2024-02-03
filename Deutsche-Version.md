@@ -117,6 +117,9 @@ Für [Häufig gestellte Fragen hier klicken](https://github.com/dsasp/Easy3DScor
     - Zielentfernung anzeigen
     - Gesamtpunktzahl Schützen anzeigen
   - Fehler in PDF Report behoben
+- V1.8.2
+  - Erlaubt Anpassung der Einstellungen während einer Runde
+  - Absturz der App auf Systemen mit MacOS (Apple-Silicon CPU) behoben
 
 # Wie geht's weiter mit der App?
 
