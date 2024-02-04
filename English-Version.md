@@ -5,11 +5,11 @@ Easy3DScore is a archery scoring app. Use your iPhone as scoresheet for target a
 App includes built-in 3D archery scoring systems ( IFAA, IBO, ASA ) and scoring systems for WA, FITA and NFAA target faces.
 Built-in scoring systems can be modified to fit your needs. New scoring systems can be easily added.
 
-Events can be saved to event history for later review/analysis. Event summary can be shared as PDF file which are can be displayed on most devices, or you can share full event results with other people using the app.
+Events can be saved to event history for later review/analysis. Event summary can be shared as PDF file which are can be displayed on most devices, or you can share full event results for import into the app.
 
-You can create courses in the app. Course data includes course name, address and target information (description, distance, notes). Target info is displayed when scoring a target. Share course data with others using the app. App also supports importing courses you shared by others. 
+You can create courses in the app. Course data includes course name, address and target information (description, distance, notes). Target info is displayed when scoring a target. You can easily share courses with other archers, and import courses shared by others. 
 
-Courses are not only useful for 3D archery, but are also useful when shooting indoor targets. Create a course, add a target for every end and include target distance information. Use the course for your indoor shots to get statistics by target distance.
+Courses are not only useful for 3D archery, but are also useful when shooting indoor targets. Create a course, add a target for every end and include target distance information. Use the course for your indoor shots to get statistics by target distance. You can share courses, and import courses shared by others.
 
 The app provides detailed statistics for every archer. Statistics are available by scoring zone, target, and target distance. Statistics for target distance require use of a course with target distance information included.
 
