@@ -15,7 +15,7 @@ App supports backup of all app data and settings to a file. Backup files can be 
 
 App was built with focus on 3D archery but you can use it to track scores for almost any kind of target. Just create your own scoring in the app.
 
-App runs on iOS devices with iOS 15.5 or higher. The app is optimized for use on iPhones (landscape mode is not supported, app does not use larger screen sizes on iPad).
+App runs on iOS devices with iOS 15.5 or higher, but is optimized for use on iPhones (landscape mode is not supported, app does not leverage larger screen sizes on iPad). 
 
 No internet connection is needed. FAQs are built-into the app.
 
