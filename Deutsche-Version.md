@@ -7,9 +7,9 @@ Ergebnisse können dauerhaft gespeichert werden. Eine Zusammenfassung der Ergebn
 
 Die App enthält einige vordefinierter Wertungsarten für 3D Bogenschützen (IFAA,DFBV,IBO,ASA) sowie Wertungsarten für das Schiessen auf Scheiben (WA,FITA,DFBV). Enthaltene Wertungsarten können angepasst werden. Neue Wertungsarten können bei Bedarf ganz einfach hinzugefügt werden. Damit kann die App für die Dokumentation von Ergebnissen mit nahezu beliebigen Wertungsarten eingesetzt werden. Wertungsarten können geteilt und in die App importieren werden.
 
-Erstelle dir ganz einfach einen Parcours in der App. Du kannst Name, Anschrift und Information zu Zielen (Beschreibung, Entfernung, Notizen) des Parcours erfassen. Der von Dir erstellte Parcours kann aus der App geteilt werden. Die App unterstützt auch das Importieren von Parcours. Damit kannst du von Anderen Personen erstellte Parcours in die App laden und verwenden.
+Die App erlaubt das Erstellen eines Parcours. Du kannst Parcours Name, Anschrift und Information zu den Zielen (Beschreibung, Entfernung, Notizen) erfassen. Ein von Dir erstellter Parcours kann geteilt, und von anderen Schützen in die App importiert werden. 
 
-Anmerkung: die App wurde mit Schwerpunkt 3D Bogenschiessen entwickelt, kann aber auch beim Schiessen auf Scheiben verwendet werden. Lege dir
+Die App wurde mit Schwerpunkt 3D Bogenschiessen entwickelt, kann aber auch beim Schiessen auf Scheiben verwendet werden. Lege dir
 einfach in der App die für dich passende Wertungsart an.
 
 Die App läuft auf iOS Geräten ab iOS 15.5, ist aber für iPhones optimiert. 
