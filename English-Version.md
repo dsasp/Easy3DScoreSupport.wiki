@@ -1,11 +1,11 @@
 # What is Easy3DScore app?
 
-A simple archery scoring app. Use your iPhone as scoresheet for target and 3D archery.
+Easy3DScore is a archery scoring app. Use your iPhone as scoresheet for target and 3D archery.
 
 App includes built-in 3D archery scoring systems ( IFAA, IBO, ASA ) and scoring systems for WA, FITA and NFAA target faces.
 Built-in scoring systems can be modified to fit your needs. New scoring systems can be easily added.
 
-Events can be saved to event history for later review/analysis. Event summary can be exported as PDF file on your device, or be shared with others.
+Events can be saved to event history for later review/analysis. Event summary can be shared as PDF file which are can be displayed on most devices, or you can share full event results with other people using the app.
 
 You can create courses in the app. Course data includes course name, address and target information (description, distance, notes). Target info is displayed when scoring a target. Share course data with others using the app. App also supports importing courses you shared by others. 
 
@@ -13,9 +13,11 @@ Courses are not only useful for 3D archery, but are also useful when shooting in
 
 The app provides detailed statistics for every archer. Statistics are available by scoring zone, target, and target distance. Statistics for target distance require use of a course with target distance information included.
 
+App supports backup of all app data and settings to a file. Backup files can be restored on current or new device.
+
 App was built with focus on 3D archery but you can use it to track scores for almost any kind of target. Just create your own scoring in the app.
 
-App is available for iOS devices with iOS 15.5 or higher. The app is optimized for use on iPhones (landscape mode is not supported, app does not use larger screen sizes on iPad).
+App runs on iOS devices with iOS 15.5 or higher. The app is optimized for use on iPhones (landscape mode is not supported, app does not use larger screen sizes on iPad).
 
 No internet connection is needed. FAQs are built-into the app.
 
