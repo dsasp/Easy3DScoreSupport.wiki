@@ -1,22 +1,18 @@
 # Was ist die Easy3DScore App?
 
-Eine einfache App für Bogenschützen. Verwende dein Gerät zur Dokumentation und Auswertung von Ergebnissen auf einem 3D Parcours oder
-beim Schiessen auf Scheiben.
+Easy3DScore eine App für Bogenschützen. Verwende die App zur Dokumentation und Auswertung von Ergebnissen auf einem 3D Parcours oder
+beim Schiessen auf Scheiben. Die App erstellt detaillierte Auswertungen der Treffer pro Schütze. Auswertung erfolgt nach Trefferzone, Ziel, und Entfernung. Die Auswertung nach Entfernung benötigt einen Parcours in dem Zielentfernungen hinterlegt sind.
 
-Die App enthält einige vordefinierter Wertungsarten für 3D Bogenschützen (IFAA,DFBV,IBO,ASA) sowie Wertungsarten für das Schiessen auf Scheiben (WA,FITA,DFBV).
+Ergebnisse einer Runde können dauerhaft gespeichert werden. Eine Zusammenfassung der Ergebnisse einer Runde kann als PDF Datei mit Freunden geteilt werden. Die PDF Datei kann auf fast allen Geräten angeschaut werden. Du kannst aber auch vollständige Ergebnisse teilen. Diese können in die App importiert werden.
 
-Enthaltene Wertungsarten können angepasst werden. Neue Wertungsarten können bei Bedarf ganz einfach hinzugefügt werden. Damit kann die App für die Dokumentation von Ergebnissen mit nahezu beliebigen Wertungsarten eingesetzt werden.
+Die App enthält einige vordefinierter Wertungsarten für 3D Bogenschützen (IFAA,DFBV,IBO,ASA) sowie Wertungsarten für das Schiessen auf Scheiben (WA,FITA,DFBV). Enthaltene Wertungsarten können angepasst werden. Neue Wertungsarten können bei Bedarf ganz einfach hinzugefügt werden. Damit kann die App für die Dokumentation von Ergebnissen mit nahezu beliebigen Wertungsarten eingesetzt werden. Wertungsarten können geteilt und in die App importieren werden.
 
-Erstelle dir einen Parcours in der App. Du kannst Name, Anschrift und Information zu Zielen (Beschreibung, Entfernung, Notizen) des Parcours erfassen. Der Parcours kann aus der App geteilt werden. Die App unterstützt auch das Importieren von Parcours. Damit kannst du von Anderen erstellte Parcours in die App laden und verwenden.
-
-Die App erstellt detaillierte Auswertungen der Treffer pro Schütze. Auswertungen erfolgen nach Trefferzone, Ziel, und Entfernung. Die Auswertung nach Entfernung benötigt einen Parcours in dem Zielentfernungen hinterlegt sind.
-
-Ergebnisse einer Runde können dauerhaft gespeichert werden. Eine Zusammenfassung der Ergebnisse einer Runde kann als PDF Datei exportiert und/oder mit Freunden geteilt werden.
+Erstelle dir ganz einfach einen Parcours in der App. Du kannst Name, Anschrift und Information zu Zielen (Beschreibung, Entfernung, Notizen) des Parcours erfassen. Der von Dir erstellte Parcours kann aus der App geteilt werden. Die App unterstützt auch das Importieren von Parcours. Damit kannst du von Anderen Personen erstellte Parcours in die App laden und verwenden.
 
 Anmerkung: die App wurde mit Schwerpunkt 3D Bogenschiessen entwickelt, kann aber auch beim Schiessen auf Scheiben verwendet werden. Lege dir
 einfach in der App die für dich passende Wertungsart an.
 
-Die App läuft auf iOS Geräten ab iOS 15.5, ist aber für iPhones optimiert. Querformat ist nicht unterstützt und der Bildschirm auf iPads wird nicht voll ausgenützt.
+Die App läuft auf iOS Geräten ab iOS 15.5, ist aber für iPhones optimiert. 
 
 Es wird keine Internetverbindung benötigt. Hilfe ist in die App integriert.
 
