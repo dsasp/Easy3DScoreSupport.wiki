@@ -5,13 +5,11 @@ Easy3DScore is a scoring app for target and 3D archery.
 App includes built-in 3D archery scoring systems ( IFAA, IBO, ASA ) and scoring systems for WA, FITA and NFAA target faces.
 Built-in scoring systems can be modified to fit your needs. New scoring systems can be easily added.
 
-Events can be saved to event history for later review/analysis. Event summary can be shared as PDF file which are can be displayed on most devices, or you can share full event results for import into the app.
+Events can be saved to event history for later review/analysis. The app provides detailed statistics for every archer. Statistics are available by scoring zone, target, and target distance. Statistics for target distance require use of a course with target distance information included. Event summary can be shared as PDF file which are can be displayed on most devices, or you can share full event results for import into the app.
 
 You can create courses in the app. Course data includes course name, address and target information (description, distance, notes). Target info is displayed when scoring a target. You can easily share courses with other archers, and import courses shared by others. 
 
 Courses are not only useful for 3D archery, but are also useful when shooting indoor targets. Create a course, add a target for every end and include target distance information. Use the course for your indoor shots to get statistics by target distance.
-
-The app provides detailed statistics for every archer. Statistics are available by scoring zone, target, and target distance. Statistics for target distance require use of a course with target distance information included.
 
 App supports backup of all app data and settings to a file. Backup files can be restored on current or new device.
 
