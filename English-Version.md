@@ -124,6 +124,9 @@ Click here for [Frequently Asked Questions](https://github.com/dsasp/Easy3DScore
   - support change of settings during event
   - fix crash when running app on MacOS (systems w/ Apple Silicon CPU only)
 
+- v1.9.0
+  - improve bow information, support adding multiple bows w/ more detailed bow info per archers
+
 # Outlook
 
 I am continually improving Easy3DScore on a best-can-do basis. 
