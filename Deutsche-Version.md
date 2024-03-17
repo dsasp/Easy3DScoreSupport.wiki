@@ -118,6 +118,9 @@ Für [Häufig gestellte Fragen hier klicken](https://github.com/dsasp/Easy3DScor
 - V1.8.2
   - Erlaubt Anpassung der Einstellungen während einer Runde
   - Absturz der App auf Systemen mit MacOS (Apple-Silicon CPU) behoben
+- V1.9.0
+  - Verbesserte Bogeninformation. Es können jetzt mehrere Bögen, mit mehr Bogeninformation, pro Schütze definiert werden.
+
 
 # Wie geht's weiter mit der App?
 
