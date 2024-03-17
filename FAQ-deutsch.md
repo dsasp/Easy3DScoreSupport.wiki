@@ -217,6 +217,34 @@ Tippe auf 'Bearbeiten' um Schützen zu löschen oder die Reihenfolge in der List
 dann bist du bei jeder Runde automatisch dabei.</b>
 </p>
 
+<h2>Wie lege ich Bogeninformation an?</h2>
+<p>
+Du kannst für jeden Schützen Information über einen oder mehrere Bögen anlegen. 
+Die Bogeninformation enthält Name/Beschreibung, Zuggewicht, Bogenstil und Bemerkungen zum Bogen.
+Die App unterstützt die DFBV/IFAA Stilarten.
+</p>
+<p>
+Um Bogeninformation zu bearbeiten
+</p>
+<ul>
+<li>gehe zum Startbildschirm und tippe auf 'Schützen', die Liste der Schützen erscheint</li>
+<li>tippe auf einen Schützen um diesen zu bearbeiten</li>
+<li>tippe auf 'Bogen hinzufügen' um einen neuen Bogen (ohne Information) hinzuzufügen</li>
+<li>tippe auf einen vorhandenen Bogen um diesen zu bearbeiten</li>
+<li>gibt die Daten ein, dann auf 'Fertig' tippen</li> 
+<li>Sichern sichert deine Eingaben, Abbrechen verwirft alle Änderungen</li>
+</ul>
+</p>
+<p>
+Der Bogenname ist erforderlich, die anderen Informationen sind optional.
+</p>
+<p>
+Der erste Bogen in der Liste ist die Vorauswahl für neue Runden. Schiebe Deinen Favoriten an die erste Stelle. 
+Du kannst beim Start einer neuen Runde den verwendeten Bogen anpassen. Hat eine Schütze mehrere Bögen
+kannst Du einen der vorhandenen Bögen für die Runde auswählen. 
+</p>
+
+
 <h2>Wie ändere ich den Standard Schützen für eine neue Runde?</h2>
 <p>
 Der erste Schütze in der Schützenliste wird automatisch für eine neue Runde vorausgewählt. 

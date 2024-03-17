@@ -181,7 +181,6 @@ when starting a new event.
 <li>go to the start screen</li>
 <li>tap on 'Archers', the list of archers is shown, the list is empty when using the app for the first time</li>
 <li>tap on 'New' to add an archer, enter archer information</li>
-<li>tap on 'Add bow' to add a new bow. Tap on a bow to edit bow information. Tap Done when ready.</li> 
 <li>tap 'Save' to save your input, 'Cancel' to discard changes.</li>
 </ul>
 
@@ -197,7 +196,7 @@ in the list is automatically pre-selected for new event.</b>
 <h2>How to specify Bow Information?</h2>
 <p>
 You can add bow information to an archer. Bow information includes a bow name/description, bow draw weight, bow style and bow notes.
-App supports IFAA bow styles only. An archer can have multiple bows.
+App supports IFAA bow styles. An archer can have multiple bows.
 </p>
 <p>
 To edit bow information
@@ -205,8 +204,8 @@ To edit bow information
 <ul>
 <li>go to the start screen</li>
 <li>tap on 'Archers', the list of archers is shown</li>
-<li>tap on an archer to edit archer, this includes editing bow information</li>
-<li>tap 'Add bow' to add new, empty bow</li> 
+<li>tap on an archer to edit</li>
+<li>tap 'Add bow' to add new bow w/o information</li> 
 <li>tap on a bow to edit bow information</li> 
 <li>enter bow information, then tap 'Done' </li>
 <li>tap 'Save' to save your input, 'Cancel' to discard changes.</li>
@@ -216,10 +215,9 @@ To edit bow information
 You must enter bow name, other data is optional.
 </p>
 <p>
-The first bow in the list will be used as default when starting a new event. 
-You can rearrange bows to move your favorite bow to the top of the list, or you pick a bow when selecting the archer for an event.
+The first bow in the list will be used as default when starting a new event. Move you favorite bow to the top of the list.
+In case an archer has multiple bows, you can select a bow when adding the archer to an event.
 </p>
-
 
 
 
