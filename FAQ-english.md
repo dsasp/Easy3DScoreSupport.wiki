@@ -195,8 +195,7 @@ in the list is automatically pre-selected for new event.</b>
 
 <h2>How to specify Bow Information?</h2>
 <p>
-You can add bow information to an archer. Bow information includes a bow name/description, bow draw weight, bow style and bow notes.
-App supports IFAA bow styles. An archer can have multiple bows.
+You can add information about one or multiple bows to an archer. Bow information includes a bow name/description, bow draw weight, bow style and bow notes. The App supports IFAA bow styles.
 </p>
 <p>
 To edit bow information
@@ -215,8 +214,8 @@ To edit bow information
 You must enter bow name, other data is optional.
 </p>
 <p>
-The first bow in the list will be used as default when starting a new event. Move you favorite bow to the top of the list.
-In case an archer has multiple bows, you can select a bow when adding the archer to an event.
+The first bow in the list is the default bow when starting a new event. Move your favorite bow to the top of the list.
+In case an archer has multiple bows, you can select a bow when adding the archer to a new event.
 </p>
 
 
