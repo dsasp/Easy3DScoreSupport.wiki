@@ -31,6 +31,41 @@ Fragen/Antworten in diesem Wiki werden bei Bedarf aktualisiert und können desha
 
 Für [Häufig gestellte Fragen hier klicken](https://github.com/dsasp/Easy3DScoreSupport/wiki/FAQ-deutsch). 
 
+# Wie geht's weiter mit der App?
+
+Ich arbeite weiter an Verbesserungen von Easy3DScore. Die Erstellung und Unterstützung der App findet in meiner Freizeit
+statt. Antworten, Verbesserungen oder Fehlerbehebungen können deshalb manchmal etwas länger dauern.
+
+Danke für deine Geduld.
+
+# Hinweise zum Datenschutz
+Alle Daten werden lokal auf dem Gerät gespeichert. Diese können vom Nutzer jederzeit gelöscht werden. 
+Mit der Deinstallation der App werden alle Nutzerdaten gelöscht. 
+Es gibt keinen automatisierten Austausch von Daten mit anderen Geräten. 
+Ausgewählte Daten können aber vom Nutzer manuell auf andere Geräte übertragen werden oder in die App geladen werden.
+Die App benötigt keinen Internetzugriff *).
+
+*) Die App funktioniert auch offline. Die Verwendung von In-App-Käufen oder die In-App-Bewertung erfordert eine Internetverbindung.
+
+# Probleme melden
+<p>
+Falls die App nicht wie erwartet funktioniert gibt es 2 Möglichkeiten Probleme zu melden.
+</p>
+<p>
+<ul>
+<li>Verwende die Kontakt E-Mail die Du unter 'Info' auf dem Startbildschirm findest, oder</li>
+<li>Öffne einen Issue in diesem GitHub repository (falls du mit GitHub vertraut bist)</li>
+</ul>
+</p>
+Folgenden Information wird zur Bearbeitung eines Fehlers benötigt:
+<ul>
+<li>Beschreibung des Problems, und das Szenario (Abfolge von Aktionen) welches zum Fehler führt.</li>
+<li>App Version (tippe auf 'Info' auf dem Startbildschirm)</li>
+<li>iOS/iPadOS Version (Einstellungen -> Allgemein -> Info -> iOS Version)</li>
+</ul>
+
+
+
 # Versionen
 - v1.0.0 erste Version, verfügbar im App Store
 - v1.0.1 Fehler korrigiert
@@ -122,18 +157,3 @@ Für [Häufig gestellte Fragen hier klicken](https://github.com/dsasp/Easy3DScor
   - Verbesserte Bogeninformation. Es können jetzt mehrere Bögen, mit mehr Bogeninformation, pro Schütze definiert werden.
 
 
-# Wie geht's weiter mit der App?
-
-Ich arbeite weiter an Verbesserungen von Easy3DScore. Die Erstellung und Unterstützung der App findet in meiner Freizeit
-statt. Antworten, Verbesserungen oder Fehlerbehebungen können deshalb manchmal etwas länger dauern.
-
-Danke für deine Geduld.
-
-# Hinweise zum Datenschutz
-Alle Daten werden lokal auf dem Gerät gespeichert. Diese können vom Nutzer jederzeit gelöscht werden. 
-Mit der Deinstallation der App werden alle Nutzerdaten gelöscht. 
-Es gibt keinen automatisierten Austausch von Daten mit anderen Geräten. 
-Ausgewählte Daten können aber vom Nutzer manuell auf andere Geräte übertragen werden oder in die App geladen werden.
-Die App benötigt keinen Internetzugriff *).
-
-*) Die App funktioniert auch offline. Die Verwendung von In-App-Käufen oder die In-App-Bewertung erfordert eine Internetverbindung.
