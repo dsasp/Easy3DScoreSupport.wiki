@@ -230,9 +230,9 @@ Um Bogeninformation zu bearbeiten
 <li>gehe zum Startbildschirm und tippe auf 'Schützen', die Liste der Schützen erscheint</li>
 <li>tippe auf einen Schützen um diesen zu bearbeiten</li>
 <li>tippe auf 'Bogen hinzufügen' um einen neuen Bogen (ohne Information) hinzuzufügen</li>
-<li>tippe auf einen vorhandenen Bogen um diesen zu bearbeiten</li>
+<li>tippe auf einen Bogen um diesen zu bearbeiten</li>
 <li>gibt die Daten ein, dann auf 'Fertig' tippen</li> 
-<li>Sichern sichert deine Eingaben, Abbrechen verwirft alle Änderungen</li>
+<li>Sichern sichert alle Eingaben, Abbrechen verwirft alle Änderungen</li>
 </ul>
 </p>
 <p>
@@ -240,8 +240,8 @@ Der Bogenname ist erforderlich, die anderen Informationen sind optional.
 </p>
 <p>
 Der erste Bogen in der Liste ist die Vorauswahl für neue Runden. Schiebe Deinen Favoriten an die erste Stelle. 
-Du kannst beim Start einer neuen Runde den verwendeten Bogen anpassen. Hat eine Schütze mehrere Bögen
-kannst Du einen der vorhandenen Bögen für die Runde auswählen. 
+Du kannst beim jedem Start einer neuen Runde den verwendeten Bogen anpassen. Hat ein Schütze mehrere Bögen
+hinterlegt, kannst Du einen der Bögen für die Runde auswählen.
 </p>
 
 
