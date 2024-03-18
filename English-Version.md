@@ -30,6 +30,39 @@ Check it out to understand features of the app. FAQs are also built-into the app
 
 Click here for [Frequently Asked Questions](https://github.com/dsasp/Easy3DScoreSupport/wiki/FAQ-english).
 
+# Outlook
+
+I am continually improving Easy3DScore on a best-can-do basis. 
+App development and support is taking place in my spare time, i.e. 
+responses or bug fixes may take some time.
+
+Thank you for your patience
+
+# Privacy Information
+
+All data is stored locally on the device. User can delete data at any time. Removing the app does erase all user data.
+There is no automated transfer of data to other devices, but user can manually transfer selected data to
+other devices, or import data into the app. App does not require internet access *).
+
+*) App can be used offline w/o any restrictions. Using in-app-purchases or in-app-rating requires internet access. 
+
+# Reporting Issues
+<p>
+In case app does not work as expected there are 2 options to report an issue.
+</p>
+<p>
+<ul>
+<li>Use the contact E-Mail available from the app 'About' screen, or</li>
+<li>Open an issue in this GitHub repository (if you know how to use GitHub)</li>
+</ul>
+</p>
+Please put the following information into the email / issue:
+<ul>
+<li>Description of issue along w/ a description of the scenario (flow of actions) causing the issue.</li>
+<li>App version (see About screen)</li>
+<li>iOS/iPadOS version (Settings -> General -> About -> iOS version)</li>
+</ul>
+
 # Change History
 
 - v1.0.0 initial version, published in App Store on 2022/12/17
@@ -126,19 +159,3 @@ Click here for [Frequently Asked Questions](https://github.com/dsasp/Easy3DScore
 
 - v1.9.0
   - improve bow information, support adding multiple bows, w/ more detailed bow info, per archer
-
-# Outlook
-
-I am continually improving Easy3DScore on a best-can-do basis. 
-App development and support is taking place in my spare time, i.e. 
-responses or bug fixes may take some time.
-
-Thank you for your patience
-
-# Privacy Information
-
-All data is stored locally on the device. User can delete data at any time. Removing the app does erase all user data.
-There is no automated transfer of data to other devices, but user can manually transfer selected data to
-other devices, or import data into the app. App does not require internet access *).
-
-*) App can be used offline w/o any restrictions. Using in-app-purchases or in-app-rating requires internet access. 
