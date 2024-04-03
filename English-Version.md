@@ -158,6 +158,7 @@ Please put the following information into the email / issue:
   - fix crash when running app on MacOS (systems w/ Apple Silicon CPU only)
 - v1.9.0
   - improve bow information, support adding multiple bows, w/ more detailed bow info, per archer
+  - fix crash when selecting a country while editing a course (does not happen on all devices).
 - v1.9.1
   - improve archer statistics for target zones. Stats now showing hits in a zone per arrow.
 
