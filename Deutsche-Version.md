@@ -155,5 +155,7 @@ Folgenden Information wird zur Bearbeitung eines Fehlers benötigt:
   - Absturz der App auf Systemen mit MacOS (Apple-Silicon CPU) behoben
 - V1.9.0
   - Verbesserte Bogeninformation. Es können jetzt mehrere Bögen, mit mehr Bogeninformation, pro Schütze definiert werden.
+- V1.9.1
+  - Statistik für Runden-Ergebnis verbessert. Es gibt jetzt zusätzlich eine Auswertung der Treffer in einer Zone pro Pfeil.
 
 
