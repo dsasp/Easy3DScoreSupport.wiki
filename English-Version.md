@@ -156,6 +156,8 @@ Please put the following information into the email / issue:
 - v1.8.2
   - support change of settings during event
   - fix crash when running app on MacOS (systems w/ Apple Silicon CPU only)
-
 - v1.9.0
   - improve bow information, support adding multiple bows, w/ more detailed bow info, per archer
+- v1.9.1
+  - improve archer statistics for target zones. Stats now showing hits in a zone per arrow.
+
