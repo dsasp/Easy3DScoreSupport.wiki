@@ -158,5 +158,9 @@ Folgenden Information wird zur Bearbeitung eines Fehlers benötigt:
   - Fehler bei der Auswahl des Landes beim Bearbeiten eines Parcours behoben (tritt nicht auf allen Geräten auf).
 - V1.9.1
   - Statistik für Runden-Ergebnis verbessert. Es gibt jetzt zusätzlich eine Auswertung der Treffer in einer Zone pro Pfeil.
-
+- v1.9.2
+  - Anpassungen der Benutzeroberfläche
+    - Länder für Parcours werden jetzt in alphabetischer Reihenfolge angezeigt
+    - Bemerkungen für Ziele in Parcours können mehrzeilig sein
+    - Information beim Beenden einer Runde überarbeitet 
 
