@@ -161,4 +161,5 @@ Please put the following information into the email / issue:
   - fix crash when selecting a country while editing a course (does not happen on all devices).
 - v1.9.1
   - improve archer statistics for target zones. Stats now showing hits in a zone per arrow.
-
+- v1.9.2
+  - user interface improvements (country selection for course, multiline target notes, event exit dialog) 
