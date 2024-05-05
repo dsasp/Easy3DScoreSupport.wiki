@@ -121,8 +121,7 @@ Das ermöglicht die Wertung von Zielen welche nicht in das normale Wertungsschem
 Du kannst Sonderwertungen für mehrere Ziel verwenden, musst dies aber pro Ziel aktivieren.
 </p>
 <p>
-Hinweis: bei Verwendung von Sonderwertungen, für ein oder mehrere Ziele, werden
-Prozentwerte (von Gesamtpunkten) in der Rundenstatistik nicht mehr angezeigt.
+Hinweis: Sonderwertung erlaubt beliebige Wertungen für bis zu 3 Pfeile. Diese Wertungen sind keinen Wertungszonen zugeordnet und die Anzahl der Pfeile pro Ziel kann von der normalen Wertung abweichen. Dieser Ansatz bietet zwar größtmögliche Freiheit bei der Eingabe von Wertungen, hat aber auch Nachteile. Einige Runden-Statistiken müssen weggelassen werden oder sind unvollständig falls Sonderwertungen verwendet werden.
 </p>
 
 
