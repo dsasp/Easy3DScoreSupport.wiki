@@ -163,4 +163,6 @@ Folgenden Information wird zur Bearbeitung eines Fehlers benötigt:
     - Länder für Parcours werden jetzt in alphabetischer Reihenfolge angezeigt
     - Bemerkungen für Ziele in Parcours können mehrzeilig sein
     - Information beim Beenden einer Runde überarbeitet 
+- v1.9.3
+  - Unterstützung für Sonderwertungen
 
