@@ -55,11 +55,12 @@ Folgende Einstellungen gibt es
 <li>Sprachansagen</li>
 <li>Gesamtpunktzahl anzeigen</li>
 <li>Zielentfernung anzeigen</li>
+<li>Sonderwertung</li>
 </ul>
 
 <p>
 <b>Tipp:</b> Einstellungen, ausser Sprachansagen, können während einer Runde verändert werden. 
-Sprachansagen müssen vor Beginn einer neuen Runde aktiviert werden. 
+Sprachansagen müssen vor Beginn einer neuen Runde aktiviert werden. Sonderwertung ist nur während einer Runde verfügbar.
 Tippe zur Anpassung der Einstellungen während einer Runde auf das Zahnradsymbol welches
 auf dem Bildschirm für die Treffereingabe unten in der Mitte zu sehen ist.
 </p>
@@ -110,6 +111,18 @@ Aktiviere die Einstellung um auf dem Bildschirm für die Treffereingabe die Ziel
 Die Anzeige der Zielentfernung erfordert dass Du einen Parcours für die Runde verwendest (siehe Parcours unten). Dieser muss Zielbeschreibung
 und Zielentfernung enthalten. Die Zielbeschreibung wird, sofern vorhanden, immer automatisch angezeigt.
 Die Standardeinstellung ist 'nicht aktiviert'.
+</p>
+
+<h4>Sonderwertung</h4>
+<p>
+Sonderwertung erlaubt die Eingabe beliebiger Wertungen für bis zu 3 Pfeile. 
+Das ermöglicht die Wertung von Zielen die nicht in das normal Wertungsschema passen. 
+<b>Die Option ist nur während einer Runde verfügbar</b> und gilt jeweils für das aktuelle Ziel. 
+Du kannst Sonderwertung für mehrere Ziel verwenden, musst dies aber pro Ziel aktivieren.
+</p>
+<p>
+Hinweis: bei Verwendung von Sonderwertungen, für ein oder mehrere Ziele, werden
+Prozentwerte (von Gesamtpunkten) in der Rundenstatistik nicht mehr angezeigt.
 </p>
 
 
