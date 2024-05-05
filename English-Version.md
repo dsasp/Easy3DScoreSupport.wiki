@@ -163,3 +163,5 @@ Please put the following information into the email / issue:
   - improve archer statistics for target zones. Stats now showing hits in a zone per arrow.
 - v1.9.2
   - user interface improvements (country selection for course, multiline target notes, event exit dialog) 
+- v1.9.3
+  - support special scoring
