@@ -48,10 +48,11 @@ The following extended settings are available
 <li>Voice announcements</li>
 <li>Show total score</li>
 <li>Show target distance</li>
+<li>Special scoring</li>
 </ul>
 
 <p>
-<b>Hint:</b> You can change settings during an event, except for <b>Voice announcements</b>, which <b>must be activated before event begins</b>. To change settings 
+<b>Hint:</b> You can change settings during an event, except for <b>Voice announcements</b>, which <b>must be activated before event begins</b>. <b>Special scoring is available while event is in progress only</b>. To change settings 
 while event is in progress, tap on the gearwheel icon show at the bottom of the target scoring screen. 
 </p>
 
@@ -102,6 +103,17 @@ Target description, if available, is displayed automatically.
 Default for this setting is 'off'.
 </p>
 
+<h4>Special scoring</h4>
+<p>
+Special scoring supports entering arbitrary scores for up to 3 arrows. 
+This allows scoring of targets that do not fit into the normal scoring scheme.
+<b>The option is only available during a round</b> and applies to the current target only.
+You can use special scoring for multiple targets but need to explicitly switch it on by target.
+</p>
+<p>
+Note: some statistical event data (percentage of total values) is no longer available
+when using special scoring for target(s) in a round.
+</p>
 
 <h2>How do I track scores for a target?</h2>
 <p>
