@@ -111,8 +111,10 @@ This allows scoring of targets that do not fit into the normal scoring scheme.
 You can use special scoring for multiple targets but need to explicitly switch it on by target.
 </p>
 <p>
-Note: some statistical event data (percentage of total values) is no longer available
-when using special scoring for target(s) in a round.
+Note: Special scoring does allow arbitrary scores for up to 3 arrows. 
+These scores are not assigned to scoring zones and the number of actual shots per target can be different from normal scoring. 
+While this approach provides a lot of freedom in entering scores, it has some drawbacks. 
+Some event statistics have to be omitted or are incomplete.
 </p>
 
 <h2>How do I track scores for a target?</h2>
