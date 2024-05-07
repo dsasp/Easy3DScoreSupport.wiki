@@ -109,11 +109,12 @@ Special scoring supports entering arbitrary, positive scores for up to 3 arrows.
 This allows scoring of targets that do not fit into the normal scoring scheme.
 <b>The option is only available during a round</b> and applies to the current target only.
 You can use special scoring for multiple targets but need to explicitly switch it on by target.
+Default for this setting is 'off'.
 </p>
 <p>
-Note: Special scoring does allow arbitrary scores, scores are not assigned to scoring zones,
+Note: Special scoring does allow arbitrary, positive scores, scores are not assigned to scoring zones,
 and the number of arrows per target can be different from normal scoring. 
-While this approach provides a lot of flexibility, i.e. does cover a variety of special scoring scenarios, it has some drawbacks. 
+While this approach provides a lot of flexibility, i.e. does cover a variety of special scoring scenarios, it also has some drawbacks. 
 Some event statistics have to be omitted or are incomplete if special scoring is used for some targets in a round.
 </p>
 
