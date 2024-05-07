@@ -121,7 +121,11 @@ Das ermöglicht die Wertung von Zielen welche nicht in das normale Wertungsschem
 Du kannst Sonderwertungen für mehrere Ziel verwenden, musst dies aber pro Ziel aktivieren.
 </p>
 <p>
-Hinweis: Sonderwertung erlaubt beliebige Wertungen für bis zu 3 Pfeile. Diese Wertungen sind keinen Wertungszonen zugeordnet und die Anzahl der Pfeile pro Ziel kann von der normalen Wertung abweichen. Dieser Ansatz bietet zwar größtmögliche Freiheit bei der Eingabe von Wertungen, hat aber auch Nachteile. Einige Runden-Statistiken müssen weggelassen werden oder sind unvollständig falls Sonderwertungen verwendet werden.
+Hinweis: Sonderwertung erlaubt beliebige, positive Wertungen für bis zu 3 Pfeile. Diese Wertungen sind keinen Wertungszonen zugeordnet und die Anzahl der Pfeile pro Ziel kann von der normalen Wertung abweichen. Dieser Ansatz bietet zwar größtmögliche Freiheit bei der Eingabe von Wertungen, hat aber auch Nachteile. Einige Runden-Statistiken müssen weggelassen werden oder sind unvollständig falls Sonderwertungen verwendet werden.
+
+Hinweis: Sonderwertung erlaubt beliebige Pfeil-Wertungen, die Wertungen sind keiner Wertungszone zugeordnet,
+und die Anzahl der Pfeile pro Ziel kann sich von der Standard-Wertung der Runde unterscheiden. 
+Dieser Ansatz bietet zwar viel Flexibilität, d.h. er deckt eine Vielzahl von speziellen Wertungs-Szenarien ab, aber er hat auch einige Nachteile. Einige Runden-Statistiken müssen weggelassen werden oder sind unvollständig falls Sonderwertungen verwendet werden.
 </p>
 
 
