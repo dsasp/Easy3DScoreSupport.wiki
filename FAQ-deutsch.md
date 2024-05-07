@@ -119,6 +119,7 @@ Sonderwertung erlaubt die Eingabe beliebiger, positiver Wertungen für bis zu 3 
 Das ermöglicht die Wertung von Zielen welche nicht in das normale Wertungsschema für die Runde passen. 
 <b>Die Option ist nur während einer Runde verfügbar</b> und gilt jeweils für das aktuelle Ziel. 
 Du kannst Sonderwertungen für mehrere Ziel verwenden, musst dies aber pro Ziel aktivieren.
+Die Standardeinstellung für diese Option ist 'nicht aktiviert'.
 </p>
 <p>
 Hinweis: Sonderwertung erlaubt beliebige Pfeil-Wertungen, die Wertungen sind keiner Wertungszone zugeordnet,
