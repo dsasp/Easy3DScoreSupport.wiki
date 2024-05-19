@@ -601,7 +601,7 @@ modify scoring system name and description, arrow scores by scoring area, and ad
 <b>Hint:</b> In case a new version of the app includes new/updated scoring systems (see version info in App Store), you will
 not be able to use them if you updated/delete existing or created new scoring systems. The app maintains your changes and you can continue to
 use them. However, if you want to use latest scoring systems shipped, you have to reset to built-in scoring systems (see below).
-Your changes will be lost.
+Your changes will be lost on reset. Ensure to save your changes and import them after reset.
 </p>
 
 <h2 id="create_scoring_system">How do I create a new scoring system?</h2>
@@ -720,7 +720,8 @@ You can also swipe left to delete an item from the list, or tap and hold on to a
 <h2 id="restore_scoring_systems">Can I restore built-in scoring systems?</h2>
 <p>
 Easy3DScore ships with a set of built-in scoring systems. You can restore built-in scoring systems if needed.
-<b>Warning: this resets all your changes and removes any scoring systems you created or imported.</b>
+<b>Warning: this resets all your changes and removes any scoring systems you created or imported.</b> 
+Ensure to save you changes before restoring built-in scoring systems. See section <a href="#backup_scoring">How to backup scoring systems?</a>. for details.
 </p>
 <ul>
 <li>go to the start screen</li>
