@@ -109,7 +109,7 @@ Please see section <a href="#preselect_scoring_system">Can I change scoring syst
 <p>
 Extended settings allow to configure certain aspects of app behavior.
 Change extended settings on the 'New Event' screen. Tap on the
-pencil icon to open the Extended Settings screen. Make you changes, then
+pencil icon to open the Extended Settings configuration screen. Make you changes, then
 tap 'Save'. Settings are persistent.
 </p>
 The following extended settings are available
@@ -123,10 +123,13 @@ The following extended settings are available
 </ul>
 
 <p>
-<b>Hint:</b> You can change settings during an event, except for <b>Voice announcements</b>, which <b>must be activated before event begins</b>. <b>Special scoring is available while event is in progress only</b>. To change settings 
-while event is in progress, tap on the gearwheel icon show at the bottom of the target scoring screen. 
+You can change most settings during an event, except for <b>Voice announcements</b>, which <b>must be activated before event begins.
+<b>Special scoring is available while event is in progress only</b>. 
 </p>
 
+<p>
+To change settings while event is in progress, tap on the gearwheel icon show at the bottom of the target scoring screen. 
+</p>
 
 
 <h4 id="accelerated_scoring">Accelerated Scoring</h4>
