@@ -357,7 +357,7 @@ Importing events means you import a file containing event data in an app-specifi
 <li>tap 'Import' to load data into the app</li>
 </ul>
 <p>
-Import does never replace existing event records. A new one is created for every import. Imported records are marked with (*) at the end of the name. You can edit names after import. 
+<b>Import does never replace existing event records.</b> A new event record is created for every import. Imported records are marked with (*) at the end of the name. You can edit event record names after import. 
 </p>
 
 <h2 id="backup_ev">How to backup event history?</h2>
@@ -570,7 +570,7 @@ The file needs to be on your iPhone or on your iCloud drive. You may receive the
 <li>tap 'Import' to load data into the app</li>
 </ul>
 <p>
-Import does never replace existing courses. A new one is created for every import. Imported courses are marked with (*) at the end of the course name. You can edit names after import. 
+<b>Import does never replace existing courses.</b> A new course is created for every import. Imported courses are marked with (*) at the end of the course name. You can edit course names after import. 
 </p>
 
 
