@@ -346,6 +346,7 @@ Import does never replace existing event records. A new one is created for every
 </p>
 
 <h2 id="backup_ev">How to backup event history?</h2>
+<p>
 Use functionality <a href="#share_ev_full">Share full event result information</a> to backup all or parts of your event history.
 Follow sharing instructions and select 'Save to Files' in sharing dialog, and choose a folder on iCloud Drive.
 You can optionally change the default filename before saving. 
