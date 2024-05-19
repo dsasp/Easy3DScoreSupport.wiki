@@ -199,12 +199,13 @@ Special scoring is not available if the scoring system selected for the round re
 <p>
 When starting a new event, the scoring screen for the first target is shown. 
 Screen shows the number of the current target, navigation buttons to move to next/previous target, and the list of archers set for the event.
-Every row has archer's name and archer's score for the target. Archer's total score is shown optionally (see section 
+Every row does show archer's name and score for the target. Archer's total score is shown optionally (see section 
 <a href="#show_total_score">Show total score</a>).
 </p>
 <ul>
-<li>tap on a row to enter archer's score</li>
-<li>select scores, when ready tap 'Done'</li>
+<li>tap on a row to enter archer's score, the scoring screen is shown</li>
+<li>select scores</li>
+<li>tap 'Done' to save scores, tap 'Cancel' to cancel changes</li>
 </ul>
 
 <p>
