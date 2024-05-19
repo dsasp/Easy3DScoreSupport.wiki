@@ -25,13 +25,6 @@
 	<li><a href="#runde_sichern">Wie sichere ich eine Runde?</a></li>
         <li><a href="#gesicherte_runde_aendern">Kann ich eine gesichert Runde noch verändern?</a></li>
         <li><a href="#runde_durchsuchen">Kann ich gesicherte Runden durchsuchen?</a></li>
-	<li><a href="#schuetze_anlegen">Wie lege ich Schützen an?</a></li>
-	<li><a href="#bogen_anlegen">Wie lege ich Bogeninformation an?</a></li>
-	<li><a href="#standard_schuetze">Wie ändere ich den Standard Schützen für eine neue Runde?</a></li>
-	<li><a href="#parcours_anlegen">Wie lege ich einen Parcours an?</a></li>
-	<li><a href="#parcours_teilen_importieren">Wie teile/importiere ich Parcours?</a></li>
-	<li><a href="#parcours_sichern">Wie sichere ich meine Parcours?</a></li>
-	<li><a href="#parcours_ziele">Wie kann ich Zielinformation zu einem Parcours hinzufügen?</a></li>
 	<li><a href="#teilen_importieren_ergebnis">Wie teile/importiere ich Ergebnisse einer Runde?</a>
 		<ul>
 			<li><a href="#teilen_ergebnis_pdf">Ergebnis Zusammenfassung im PDF Format teilen</a></li>
@@ -40,6 +33,13 @@
 		</ul>
 	</li>
 	<li><a href="#sicherung_ergebnis">Wie erstelle ich eine Sicherungskopie von Runden-Ergebnissen?</a></li>
+	<li><a href="#schuetze_anlegen">Wie lege ich Schützen an?</a></li>
+	<li><a href="#bogen_anlegen">Wie lege ich Bogeninformation an?</a></li>
+	<li><a href="#standard_schuetze">Wie ändere ich den Standard Schützen für eine neue Runde?</a></li>
+	<li><a href="#parcours_anlegen">Wie lege ich einen Parcours an?</a></li>
+	<li><a href="#parcours_teilen_importieren">Wie teile/importiere ich Parcours?</a></li>
+	<li><a href="#parcours_sichern">Wie sichere ich meine Parcours?</a></li>
+	<li><a href="#parcours_ziele">Wie kann ich Zielinformation zu einem Parcours hinzufügen?</a></li>
 	<li><a href="#wertungsarten">Welche Wertungsarten gibt es?</a></li> 
 	<li><a href="#wertung_anpassen">Wie passe ich eine Wertungsart an?</a></li>
 	<li><a href="#wertung_anlegen">Wie lege ich eine neue Wertungsart an?</a></li>
