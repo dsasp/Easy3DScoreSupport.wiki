@@ -29,7 +29,6 @@
   <li><a href="#save_event">Can I save an event?</a></li>
   <li><a href="#update_er">Can I update records in event history?</a></li>
   <li><a href="#search_eh">Can I search event history?</a></li>
-  <li><a href="#add_target_info_to_course">How to add target information to a course?</a></li>
   <li><a href="#share_import_results">How to share/import event results?</a>
     <ul>
      <li><a href="#share_ev">Sharing events</a>
@@ -47,6 +46,7 @@
   <li><a href="#change_def_archer_for_event">Can I change the default archer for new event?</a></li>
   <li><a href="#why_using_course">Why using a course?</a></li>
   <li><a href="#create_course">How do I create/edit a course?</a></li>
+  <li><a href="#add_target_info_to_course">How to add target information to a course?</a></li>
   <li><a href="#share_import_course">How to share/import courses?</a>
   	<ul>
       <li><a href="#share_courses">Sharing courses</a></li>
