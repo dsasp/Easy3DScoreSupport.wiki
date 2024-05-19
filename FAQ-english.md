@@ -254,8 +254,9 @@ You can exit an event at any time. Tap on 'Exit' to leave the event.
 General event information and archer results are shown.
 </p>
 <ul>
-<li>tap on a row for archer details</li>
-<li>tap 'Exit' again, you will have to confirm exit again if event has not been saved</li>
+<li>tap on a row to review archer details (optional)</li>
+<li>tap 'Save' then 'Exit' to save and exit event</li>
+<li>tap 'Exit' to exit w/o saving. You will have to confirm exit again if event has not been saved.</li>
 <li>to continue event, tap on '< Back' in top left corner</li>
 </ul>
 <p>
