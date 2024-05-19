@@ -29,11 +29,6 @@
   <li><a href="#save_event">Can I save an event?</a></li>
   <li><a href="#update_er">Can I update records in event history?</a></li>
   <li><a href="#search_eh">Can I search event history?</a></li>
-  <li><a href="#add_archer">How to add an archer?</a></li>
-  <li><a href="#bow_info">How to specify Bow Information?</a></li>
-  <li><a href="#change_def_archer_for_event">Can I change the default archer for new event?</a></li>
-  <li><a href="#why_using_course">Why using a course?</a></li>
-  <li><a href="#create_course">How do I create/edit a course?</a></li>
   <li><a href="#share_import_course">How to share/import courses?</a>
   	<ul>
       <li><a href="#share_courses">Sharing courses</a></li>
@@ -54,6 +49,11 @@
      <li><a href="#import_ev">Importing events</a></li>
     </ul>
   </li>
+  <li><a href="#add_archer">How to add an archer?</a></li>
+  <li><a href="#bow_info">How to specify Bow Information?</a></li>
+  <li><a href="#change_def_archer_for_event">Can I change the default archer for new event?</a></li>
+  <li><a href="#why_using_course">Why using a course?</a></li>
+  <li><a href="#create_course">How do I create/edit a course?</a></li>
   <li><a href="#scoring_systems">Which scorings systems are available?</a></li> 
   <li><a href="#mod_scoring_systems">How do I modify a scoring system?</a></li>
   <li><a href="#create_scoring_system">How do I create a new scoring system?</a></li>
@@ -65,7 +65,6 @@
   <li><a href="#restore">How do I restore a backup of my app data and settings?</a></li>
   <li><a href="#donate">How can I donate to support development?</a></li>
   <li><a href="#more">More questions?</a></li>
-  
 </ul>
 </div>
 
