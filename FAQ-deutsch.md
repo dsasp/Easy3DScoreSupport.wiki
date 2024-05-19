@@ -23,6 +23,7 @@
 	<li><a href="#zwischen_erg">Kann ich Zwischenergebnisse während der Runde anschauen?</a></li>
 	<li><a href="#runde_beenden">Wie beende ich die Runde?</a></li>
 	<li><a href="#runde_sichern">Wie sichere ich eine Runde?</a></li>
+        <li><a href="#gesicherte_runde_aendern">Kann ich eine gesichert Runde noch verändern?</a></li>
 	<li><a href="#schuetze_anlegen">Wie lege ich Schützen an?</a></li>
 	<li><a href="#bogen_anlegen">Wie lege ich Bogeninformation an?</a></li>
 	<li><a href="#standard_schuetze">Wie ändere ich den Standard Schützen für eine neue Runde?</a></li>
@@ -39,7 +40,6 @@
 		</ul>
 	</li>
 	<li><a href="#sicherung_ergebnis">Wie erstelle ich eine Sicherungskopie von Runden-Ergebnissen?</a></li>
-	<li><a href="#gesicherte_runde_aendern">Kann ich eine gesichert Runde noch verändern?</a></li>
 	<li><a href="#wertungsarten">Welche Wertungsarten gibt es?</a></li> 
 	<li><a href="#wertung_anpassen">Wie passe ich eine Wertungsart an?</a></li>
 	<li><a href="#wertung_anlegen">Wie lege ich eine neue Wertungsart an?</a></li>
@@ -270,6 +270,24 @@ Du kannst die Ergebnisse einer Runde vor dem Verlassen sichern. Die Ergebnisse w
 <p>
 Nach dem Sichern der Ergebnisse nochmals auf Beenden tippen um die gesicherte Runde zu verlassen.
 </p>
+
+<h2 id="gesicherte_runde_aendern">Kann ich eine gesichert Runde noch verändern?</h2>
+<p>
+Du kannst ausgewählte Daten einer gesicherten Runde nachträglich anpassen. Der Name einer gesicherten Runde, die Namen der Schützen und deren Bogeninformation können nachträglich verändert werden.
+</p>
+<ul>
+<li>gehe zum Startbildschirm, tippe auf 'Gesicherte Runden', eine Liste der gesicherten Runden wird angezeigt.</li>
+<li>tippe auf eine Zeile, die Details der Runde werden angezeigt</li>
+<li>tippe auf 'Bearbeiten'</li>
+<li>gib, falls gewünscht, einen neuen Namen für die Runde ein</li>
+<li>um einen Schützen zu bearbeiten tippe auf die entsprechende Zeile</li>
+<ul>
+<li>ändere den Namen und/oder die Bogeninformation</li>
+<li>tippe auf 'Sichern' um die Änderungen zu übernehmen, 'Abbrechen' verwirft die Änderungen</li>
+<li>der Bildschirm für die Bearbeitung von Schützen schliesst sich</li>
+</ul>
+<li><b>tippe nochmals auf 'Sichern' um alle Änderungen, auch die an Schützen, zu speichern</b>, Abbrechen verwirft alle Änderungen.</li>
+</ul>
 
 
 <h2 id="schuetze_anlegen">Wie lege ich Schützen an?</h2>
@@ -573,23 +591,6 @@ Mit der Importieren-Funktion kannst die gesicherten Daten dann auf dem aktuellen
 Alternativ kannst du auch eine Sicherungskopie aller Daten und Einstellungen machen (siehe <a href="#datensicherung">Wie sichere ich meine Daten und Einstellungen?</a>).
 </p>
 
-<h2 id="gesicherte_runde_aendern">Kann ich eine gesichert Runde noch verändern?</h2>
-<p>
-Du kannst ausgewählte Daten einer gesicherten Runde nachträglich anpassen. Der Name einer gesicherten Runde, die Namen der Schützen und deren Bogeninformation können nachträglich verändert werden.
-</p>
-<ul>
-<li>gehe zum Startbildschirm, tippe auf 'Gesicherte Runden', eine Liste der gesicherten Runden wird angezeigt.</li>
-<li>tippe auf eine Zeile, die Details der Runde werden angezeigt</li>
-<li>tippe auf 'Bearbeiten'</li>
-<li>gib, falls gewünscht, einen neuen Namen für die Runde ein</li>
-<li>um einen Schützen zu bearbeiten tippe auf die entsprechende Zeile</li>
-<ul>
-<li>ändere den Namen und/oder die Bogeninformation</li>
-<li>tippe auf 'Sichern' um die Änderungen zu übernehmen, 'Abbrechen' verwirft die Änderungen</li>
-<li>der Bildschirm für die Bearbeitung von Schützen schliesst sich</li>
-</ul>
-<li><b>tippe nochmals auf 'Sichern' um alle Änderungen, auch die an Schützen, zu speichern</b>, Abbrechen verwirft alle Änderungen.</li>
-</ul>
 
 
 <h2 id="wertungsarten">Welche Wertungsarten gibt es?</h2> 
