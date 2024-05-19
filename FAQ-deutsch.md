@@ -1,11 +1,4 @@
 
-
-
-
-
-
-
-
 <h1>Häufig gestellte Fragen</h1>
 
 <h2>Inhalt</h2>
@@ -29,7 +22,7 @@
 	<li><a href="#ziel_nav">Wie komme ich zum nächsten/vorherigen Ziel?</a></li>
 	<li><a href="#zwischen_erg">Kann ich Zwischenergebnisse während der Runde anschauen?</a></li>
 	<li><a href="#runde_beenden">Wie beende ich die Runde?</a></li>
-	<li><a href="#runde_sichern">Wie sichere ich Ergebnisse einer Runde?</a></li>
+	<li><a href="#runde_sichern">Wie sichere ich eine Runde?</a></li>
 	<li><a href="#schuetze_anlegen">Wie lege ich Schützen an?</a></li>
 	<li><a href="#bogen_anlegen">Wie lege ich Bogeninformation an?</a></li>
 	<li><a href="#standard_schuetze">Wie ändere ich den Standard Schützen für eine neue Runde?</a></li>
@@ -45,7 +38,7 @@
 			<li><a href="#importieren_ergebnis">Ergebnisse von Runden importieren</a></li>
 		</ul>
 	</li>
-	<li><a href="#sicherung_ergebnis">Wie sichere ich meine Runden-Ergebnisse?</a></li>
+	<li><a href="#sicherung_ergebnis">Kann ich eine Runde sichern?</a></li>
 	<li><a href="#gesicherte_runde_aendern">Kann ich eine gesichert Runde noch verändern?</a></li>
 	<li><a href="#wertungsarten">Welche Wertungsarten gibt es?</a></li> 
 	<li><a href="#wertung_anpassen">Wie passe ich eine Wertungsart an?</a></li>
@@ -270,7 +263,7 @@ Informationen über die Runde und Ergebnisse der Schützen werden angezeigt.
 <b>Beenden der Runde löscht alle Daten der Runde.</b> Tippe auf 'Sichern' um die Runde vor dem Verlassen zu sichern, danach nochmal auf 'Beenden' tippen.
 </p>
 
-<h2 id="runde_sichern">Wie sichere ich Ergebnisse einer Runde?</h2>
+<h2 id="runde_sichern">Wie sichere ich eine Runde?</h2>
 <p>
 Du kannst die Ergebnisse einer Runde vor dem Verlassen sichern. Die Ergebnisse werden dann lokal auf deinem Gerät gespeichert, und können später analysiert werden. Zum Sichern der Ergebnisse musst du vor dem Verlassen der Runde auf 'Sichern' tippen. Die Ergebnisse erscheinen nach dem Sichern in 'Gesicherte Runden'. Dort kannst Du, falls erforderlich, den Namen der Runde oder ausgewählte Information der Schützen anpassen.
 </p>
