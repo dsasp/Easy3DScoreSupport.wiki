@@ -38,7 +38,7 @@
 			<li><a href="#importieren_ergebnis">Ergebnisse von Runden importieren</a></li>
 		</ul>
 	</li>
-	<li><a href="#sicherung_ergebnis">Kann ich eine Runde sichern?</a></li>
+	<li><a href="#sicherung_ergebnis">Wie erstelle ich eine Sicherungskopie von Runden-Ergebnissen?</a></li>
 	<li><a href="#gesicherte_runde_aendern">Kann ich eine gesichert Runde noch verändern?</a></li>
 	<li><a href="#wertungsarten">Welche Wertungsarten gibt es?</a></li> 
 	<li><a href="#wertung_anpassen">Wie passe ich eine Wertungsart an?</a></li>
@@ -565,7 +565,7 @@ Import ersetzt niemals bereits vorhandene Runden Ergebnisse. Es werden immer neu
 </p>
 
 
-<h2 id="sicherung_ergebnis">Wie sichere ich meine Runden-Ergebnisse?</h2>
+<h2 id="sicherung_ergebnis">Wie erstelle ich eine Sicherungskopie von Runden-Ergebnissen?</h2>
 Verwende die Funktion 'Vollständige Ergebnisse teilen' (s.o) um eine eine Sicherungskopie aller oder einiger deiner Runden Ergebnisse zu erstellen.</b>
 Folge den Anweisungen oben, wähle beim Teilen 'In Dateien sichern'. Wähle iCloud Drive als Speicherort. Du kannst ggfs. den Namen der Datei vor dem Speichern anpassen.
 Mit der Importieren-Funktion kannst die gesicherten Daten dann auf dem aktuellen, oder einem anderen Gerät vom iCloud Drive wiederherstellen.
