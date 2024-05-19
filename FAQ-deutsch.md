@@ -297,6 +297,96 @@ Du kannst gesicherte Runden durchsuchen.
 Öffne die Übersicht der gesicherten Runden. Ziehe die Liste nach unten, um eine Suchleiste einzublenden. Gib deinen Suchtext ein. Abbrechen beendet die Suche. Die Suche funktioniert auch für das Löschen von gesicherten Runden. Tippe auf Bearbeiten und gib dann einen Suchtext ein.
 </p>
 
+<h2 id="teilen_importieren_ergebnis">Wie teile/importiere ich Ergebnisse einer Runde?</h2>
+
+<p>
+Du kannst Ergebnisse mit Personen teilen, oder geteilte Ergebnisse in Gesicherte Runden importieren.
+</p>
+
+<h3 id="teilen_ergebnis">Ergebnisse teilen</h3>
+<p>
+Teilen von Ergebnissen bedeutet eine Datei mit Runden Ergebnissen an jemanden zu schicken. Das kann über eine Messenger App, E-Mail oder über andere Möglichkeiten Dateien zwischen iPhones auszutauschen erfolgen. 
+<p>
+Nur Ergebnisse die zuvor gesichert wurden können geteilt werden.
+<p>
+</p>
+
+<p>
+Du hast zwei Möglichkeiten Runden Ergebnisse zu teilen. Die beiden Möglichkeiten unterscheiden sich im Format der geteilten Information, und in der Anzahl an Runden Ergebnissen die du gleichzeitig teilen kannst.
+</p>
+
+<h4 id="teilen_ergebnis_pdf">Ergebnis Zusammenfassung im PDF Format teilen</h4>
+<p>
+Das PDF Format ist weit verbreitet, und kann auf den meisten Geräten angezeigt werden.
+ Verwende diese Möglichkeit um eine Zusammenfassung der Ergebnisse einer Runde mit Personen zu teilen die Easy3DScore nicht verwenden.
+ Das PDF Format ist auch nützlich wenn Du Ergebnisse in einem druckbaren Format sichern möchtest.
+</p>
+<p>
+Bitte beachten, eine Zusammenfassung im PDF Format kann nicht in die App importiert werden, und du kannst jeweils nur eine Zusammenfassung verschicken.
+</p>
+
+<ul>
+<li>gehe zum Startbildschirm</li>
+<li>tippe auf 'Gesicherte Runden', die Liste der Runden erscheint</li>
+<li>tippe auf die Runde die du teilen möchtest, Ergebnis-Details erscheinen</li>
+<li>tippe auf 'Teilen', die Standard iOS App zum Teilen von Daten öffnet sich</li>
+<li>wähle wie Du die Datei verschicken, oder speichern, möchtest</li>
+<li>die Teilen App schliesst sich</li>
+</ul>
+<p>
+Die Datei die verschickt wird heisst <b>e3ds_runde_<i>datum</i>.json</b>, wobei <i>datum</i> das Datum der Runde ist.
+</p>
+
+<h4 id="teilen_ergebnis_voll">Vollständige Ergebnisse teilen</h4>
+<p>
+Verwende diese Option um vollständige Runden Ergebnisse mit Personen zu teilen die Easy3DScore verwenden. Die Daten können in die App importiert werden, und sind dann unter Gesicherte Runden zu sehen. Die geteilte Datei kann auch als Sicherungskopie Deiner Ergebnisse dienen.
+</p>
+<p>
+Bitte beachten, die so geteilten Daten können ohne die Easy3DScore App nicht angezeigt werden. Du kannst das Ergebnis einer, oder mehrere Runden gleichzeitig teilen. Teile Ergebnisse im PDF Format (s.o.) wenn Du diese an Personen, die Easy3DScore nicht verwenden, schicken möchtest. 
+</p>
+<ul>
+<li>gehe zum Startbildschirm</li>
+<li>tippe auf Gesicherte Runden, die Liste der Runden erscheint. Die Liste ist nach Datum sortiert, die neueste Runde ist oben.</li>
+<li>tippe auf Bearbeiten, eine Auswahliste erscheint</li>
+<li>wähle einen oder mehrere Einträge durch tippen die Zeile</li> 
+<li>tippe auf 'Teilen', die Standard iOS App zum Teilen von Daten öffnet sich</li>
+<li>wähle wie Du die Datei verschicken, oder speichern, möchtest</li>
+<li>die Teilen App schliesst sich</li>
+</ul>
+<p>
+Die Datei die verschickt wird heisst <b>e3ds_runden.json</b>.
+</p>
+
+
+<h3 id="importieren_ergebnis">Ergebnisse von Runden importieren</h3>
+<p>
+Runden Ergebnisse importieren bedeutet eine Datei mit Ergebnis-Daten in die App zu importieren. Die Datei muß sich auf deinem iPhone oder auf deinem iCloud Drive befinden. Du kannst die Datei über eine Messenger App, E-Mail oder andere Wege erhalten. Speichere die Datei auf deinem iPhone oder deinem iCloud Drive. Die Dateiendung '.json' muß erhalten bleiben. Merke dir wo du die Datei gespeichert hast und wie sie heisst. Du benötigst diese Information im nächsten Schritt.
+</p>
+<ul>
+<li>gehe zum Startbildschirm</li>
+<li>tippe auf 'Gesicherte Runden', die Liste der Runden erscheint</li>
+<li>tippe auf 'Bearbeiten', eine Auswahlliste erscheint</li>
+<li>stelle sicher das nichts ausgewählt ist</li>
+<li>tippe auf 'Importieren', der Bildschirm für den Import erscheint</li>
+<li>tippe auf das Order Symbol um eine Datei zu wählen, die iOS App 'Dateien' erscheint</li> 
+<li>navigiere zu der Datei mit den Daten und tippe darauf</li>
+<li>Daten aus der Datei werden angezeigt, das verschafft Dir einen Überblick was importiert wird</li>
+<li>tippe auf 'Importieren' um die Daten in die App zu importieren</li>
+</ul>
+<p>
+Import ersetzt niemals bereits vorhandene Runden Ergebnisse. Es werden immer neue Runden Ergebnisse angelegt. Importierte Runden Ergebnisse bekommen (*) an den Namen angehängt. Das kannst du später ändern. 
+</p>
+
+<h2 id="sicherung_ergebnis">Wie erstelle ich eine Sicherungskopie von Runden-Ergebnissen?</h2>
+Verwende die Funktion 'Vollständige Ergebnisse teilen' (s.o) um eine Sicherungskopie aller oder einiger deiner Runden Ergebnisse zu erstellen.</b>
+Folge den Anweisungen oben, wähle beim Teilen 'In Dateien sichern'. Wähle iCloud Drive als Speicherort. Du kannst ggfs. den Namen der Datei vor dem Speichern anpassen.
+Mit der Importieren-Funktion kannst die gesicherten Daten dann auf dem aktuellen, oder einem anderen Gerät vom iCloud Drive wiederherstellen.
+<p>
+Alternativ kannst du auch eine Sicherungskopie aller Daten und Einstellungen machen (siehe <a href="#datensicherung">Wie sichere ich meine Daten und Einstellungen?</a>).
+</p>
+
+
+
 <h2 id="schuetze_anlegen">Wie lege ich Schützen an?</h2>
 <p>
 Schützen können entweder vom Startbildschirm oder in der Auswahlliste
@@ -501,94 +591,6 @@ Du kannst Zielinformation auch hinzufügen/ändern wenn du einen neuen Parcours 
 
 
 
-<h2 id="teilen_importieren_ergebnis">Wie teile/importiere ich Ergebnisse einer Runde?</h2>
-
-<p>
-Du kannst Ergebnisse mit Personen teilen, oder geteilte Ergebnisse in Gesicherte Runden importieren.
-</p>
-
-<h3 id="teilen_ergebnis">Ergebnisse teilen</h3>
-<p>
-Teilen von Ergebnissen bedeutet eine Datei mit Runden Ergebnissen an jemanden zu schicken. Das kann über eine Messenger App, E-Mail oder über andere Möglichkeiten Dateien zwischen iPhones auszutauschen erfolgen. 
-<p>
-Nur Ergebnisse die zuvor gesichert wurden können geteilt werden.
-<p>
-</p>
-
-<p>
-Du hast zwei Möglichkeiten Runden Ergebnisse zu teilen. Die beiden Möglichkeiten unterscheiden sich im Format der geteilten Information, und in der Anzahl an Runden Ergebnissen die du gleichzeitig teilen kannst.
-</p>
-
-<h4 id="teilen_ergebnis_pdf">Ergebnis Zusammenfassung im PDF Format teilen</h4>
-<p>
-Das PDF Format ist weit verbreitet, und kann auf den meisten Geräten angezeigt werden.
- Verwende diese Möglichkeit um eine Zusammenfassung der Ergebnisse einer Runde mit Personen zu teilen die Easy3DScore nicht verwenden.
- Das PDF Format ist auch nützlich wenn Du Ergebnisse in einem druckbaren Format sichern möchtest.
-</p>
-<p>
-Bitte beachten, eine Zusammenfassung im PDF Format kann nicht in die App importiert werden, und du kannst jeweils nur eine Zusammenfassung verschicken.
-</p>
-
-<ul>
-<li>gehe zum Startbildschirm</li>
-<li>tippe auf 'Gesicherte Runden', die Liste der Runden erscheint</li>
-<li>tippe auf die Runde die du teilen möchtest, Ergebnis-Details erscheinen</li>
-<li>tippe auf 'Teilen', die Standard iOS App zum Teilen von Daten öffnet sich</li>
-<li>wähle wie Du die Datei verschicken, oder speichern, möchtest</li>
-<li>die Teilen App schliesst sich</li>
-</ul>
-<p>
-Die Datei die verschickt wird heisst <b>e3ds_runde_<i>datum</i>.json</b>, wobei <i>datum</i> das Datum der Runde ist.
-</p>
-
-<h4 id="teilen_ergebnis_voll">Vollständige Ergebnisse teilen</h4>
-<p>
-Verwende diese Option um vollständige Runden Ergebnisse mit Personen zu teilen die Easy3DScore verwenden. Die Daten können in die App importiert werden, und sind dann unter Gesicherte Runden zu sehen. Die geteilte Datei kann auch als Sicherungskopie Deiner Ergebnisse dienen.
-</p>
-<p>
-Bitte beachten, die so geteilten Daten können ohne die Easy3DScore App nicht angezeigt werden. Du kannst das Ergebnis einer, oder mehrere Runden gleichzeitig teilen. Teile Ergebnisse im PDF Format (s.o.) wenn Du diese an Personen, die Easy3DScore nicht verwenden, schicken möchtest. 
-</p>
-<ul>
-<li>gehe zum Startbildschirm</li>
-<li>tippe auf Gesicherte Runden, die Liste der Runden erscheint. Die Liste ist nach Datum sortiert, die neueste Runde ist oben.</li>
-<li>tippe auf Bearbeiten, eine Auswahliste erscheint</li>
-<li>wähle einen oder mehrere Einträge durch tippen die Zeile</li> 
-<li>tippe auf 'Teilen', die Standard iOS App zum Teilen von Daten öffnet sich</li>
-<li>wähle wie Du die Datei verschicken, oder speichern, möchtest</li>
-<li>die Teilen App schliesst sich</li>
-</ul>
-<p>
-Die Datei die verschickt wird heisst <b>e3ds_runden.json</b>.
-</p>
-
-
-<h3 id="importieren_ergebnis">Ergebnisse von Runden importieren</h3>
-<p>
-Runden Ergebnisse importieren bedeutet eine Datei mit Ergebnis-Daten in die App zu importieren. Die Datei muß sich auf deinem iPhone oder auf deinem iCloud Drive befinden. Du kannst die Datei über eine Messenger App, E-Mail oder andere Wege erhalten. Speichere die Datei auf deinem iPhone oder deinem iCloud Drive. Die Dateiendung '.json' muß erhalten bleiben. Merke dir wo du die Datei gespeichert hast und wie sie heisst. Du benötigst diese Information im nächsten Schritt.
-</p>
-<ul>
-<li>gehe zum Startbildschirm</li>
-<li>tippe auf 'Gesicherte Runden', die Liste der Runden erscheint</li>
-<li>tippe auf 'Bearbeiten', eine Auswahlliste erscheint</li>
-<li>stelle sicher das nichts ausgewählt ist</li>
-<li>tippe auf 'Importieren', der Bildschirm für den Import erscheint</li>
-<li>tippe auf das Order Symbol um eine Datei zu wählen, die iOS App 'Dateien' erscheint</li> 
-<li>navigiere zu der Datei mit den Daten und tippe darauf</li>
-<li>Daten aus der Datei werden angezeigt, das verschafft Dir einen Überblick was importiert wird</li>
-<li>tippe auf 'Importieren' um die Daten in die App zu importieren</li>
-</ul>
-<p>
-Import ersetzt niemals bereits vorhandene Runden Ergebnisse. Es werden immer neue Runden Ergebnisse angelegt. Importierte Runden Ergebnisse bekommen (*) an den Namen angehängt. Das kannst du später ändern. 
-</p>
-
-
-<h2 id="sicherung_ergebnis">Wie erstelle ich eine Sicherungskopie von Runden-Ergebnissen?</h2>
-Verwende die Funktion 'Vollständige Ergebnisse teilen' (s.o) um eine eine Sicherungskopie aller oder einiger deiner Runden Ergebnisse zu erstellen.</b>
-Folge den Anweisungen oben, wähle beim Teilen 'In Dateien sichern'. Wähle iCloud Drive als Speicherort. Du kannst ggfs. den Namen der Datei vor dem Speichern anpassen.
-Mit der Importieren-Funktion kannst die gesicherten Daten dann auf dem aktuellen, oder einem anderen Gerät vom iCloud Drive wiederherstellen.
-<p>
-Alternativ kannst du auch eine Sicherungskopie aller Daten und Einstellungen machen (siehe <a href="#datensicherung">Wie sichere ich meine Daten und Einstellungen?</a>).
-</p>
 
 
 
