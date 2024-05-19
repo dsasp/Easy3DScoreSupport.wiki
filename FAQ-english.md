@@ -29,13 +29,6 @@
   <li><a href="#save_event">Can I save an event?</a></li>
   <li><a href="#update_er">Can I update records in event history?</a></li>
   <li><a href="#search_eh">Can I search event history?</a></li>
-  <li><a href="#share_import_course">How to share/import courses?</a>
-  	<ul>
-      <li><a href="#share_courses">Sharing courses</a></li>
-      <li><a href="#import_courses">Importing courses</a></li>
-      <li><a href="#backup_courses">Backup your courses</a></li>
-    </ul>
-  </li>
   <li><a href="#add_target_info_to_course">How to add target information to a course?</a></li>
   <li><a href="#share_import_results">How to share/import event results?</a>
     <ul>
@@ -54,6 +47,13 @@
   <li><a href="#change_def_archer_for_event">Can I change the default archer for new event?</a></li>
   <li><a href="#why_using_course">Why using a course?</a></li>
   <li><a href="#create_course">How do I create/edit a course?</a></li>
+  <li><a href="#share_import_course">How to share/import courses?</a>
+  	<ul>
+      <li><a href="#share_courses">Sharing courses</a></li>
+      <li><a href="#import_courses">Importing courses</a></li>
+      <li><a href="#backup_courses">Backup your courses</a></li>
+    </ul>
+  </li>
   <li><a href="#scoring_systems">Which scorings systems are available?</a></li> 
   <li><a href="#mod_scoring_systems">How do I modify a scoring system?</a></li>
   <li><a href="#create_scoring_system">How do I create a new scoring system?</a></li>
