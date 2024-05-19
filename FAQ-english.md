@@ -258,6 +258,103 @@ Saving an event is done on the 'Event Exit' screen. Tap on 'Save' button to save
 Note: event history is deleted when removing the app from your device. See section 'Sharing events' further down for backup instructions.
 </p>
 
+<h2 id="search_eh">Can I search event history?</h2>
+<p>
+You can search event history. 
+</p>
+<p>
+Open the event history, tug the list downwards to reveal a search bar. Enter your search text, event records matching search text are shown. Tap Cancel to end search mode. Search also works for deleting records from event history. Tap Edit and enter a search text to find specific records to be deleted from event history.
+</p>
+
+<h2 id="share_import_results">How to share/import event results?</h2>
+<p>
+You can share event results from event history, or import event results into event history.
+</p>
+<h3 id="share_ev">Sharing events</h3>
+<p>
+Sharing event results means you share a file with event data. This can be done via messenger app, email or by any other means available for sharing information on your iPhone.
+</p>
+<p>
+You have two options to share event results. The options differ in terms of the data format used, and the number of items you can share at a time. 
+</p>
+
+<h4 id="share_ev_pdf">Share event result summary in PDF format</h4>
+<p>
+PDF format is widely supported, and can be viewed on most devices. Use this option to share a summary with people who do not use Easy3DScore. PDF format is also useful to save a summary in a printable format. Please note, you cannot import PDF summary into the app, and you can share only one event summary at a time.
+</p>
+<ul>
+<li>go to the start screen</li>
+<li>tap on 'Event History', a list of event records is show. List is sorted by date, newest event is at the top of the list.</li>
+<li>tap on a row, event details are shown</li>
+<li>tap 'Share', the standard iOS share dialog opens</li>
+<li>choose how you want to share the file</li>
+<li>iOS sharing dialog closes when done</li>
+</ul>
+<p>
+The file being shared is named <b>e3ds_event_<i>date</i>.json</b>, where <i>date</i> is the event date.
+</p>
+
+<h4 id="share_ev_full">Share full event result information</h4>
+<p>
+Use this option to share event result(s) with people using Easy3DScore app. The shared file can be imported into the app, or serve as backup of your events. You need to import shared file into Easy3DScore to display its content. You can share one or multiple events at a time.
+</p>
+<ul>
+<li>go to the start screen</li>
+<li>tap on 'Event History', a list of event records is show. List is sorted by date, newest event is at the top of the list.</li>
+<li>tap on 'Share', a selection list is shown</li>
+<li>select item(s) by tapping on a row</li> 
+<li>tap 'Share', the standard iOS share dialog opens</li>
+<li>choose how you want to share the file</li>
+<li>iOS sharing dialog closes when done</li>
+</ul>
+<p>
+The file being shared is named <b>e3ds_events.json</b>.
+</p>
+<p>
+<h4 id="backup_ev">Backup event history</h4>
+<b>Use <b>Sharing of full information</b> to backup all or parts of your event history.</b>
+Follow sharing instructions above, select 'Save to Files' in sharing dialog, and choose a folder on iCloud Drive.
+You can optionally change the default filename before saving. 
+Use the Import function to restore event history from iCloud Drive on current or on a new device.
+</p>
+
+
+<h3 id="import_ev">Importing events</h3>
+<p>
+Importing events means you import a file containing event data in an app-specific format. The file needs to be on your iPhone or on your iCloud drive. You may receive the file via messenger, email or other means. Ensure to save the file on your iPhone or on your iCloud Drive. Do not change '.json' file extension when saving. Remember location and name of saved file.
+</p>
+<ul>
+<li>go to the start screen</li>
+<li>tap on 'Event history', the list of event records is shown</li>
+<li>tap on 'Import', the import screen is shown</li>
+<li>tap on the Folder icon to select a file, the iOS Files app opens</li> 
+<li>navigate to the file holding course data and tap on the file</li>
+<li>data read from the file is shown for review</li>
+<li>tap 'Import' to load data into the app</li>
+</ul>
+<p>
+Import does never replace existing event records. A new one is created for every import. Imported records are marked with (*) at the end of the name. You can edit names after import. 
+</p>
+
+
+<h2 id="update_er">Can I update records in event history?</h2>
+<p>
+You can update selected event properties in event history. Editable properties include name of the event, name of archers in the event, and archer's bow information.
+</p>
+<ul>
+<li>go to the start screen, tap on Event History, a list of saved events is show</li>
+<li>tap on the event you want to update, event details are shown</li>
+<li>tap on Edit</li>
+<li>to change event name enter a new event name</li>
+<li>to update archer information tap on archer's row</li>
+<ul>
+<li>enter new name and/or bow information</li>
+<li>tap Save to save changes, Cancel to discard changes.</li>
+</ul>
+<li><b>tap Save again</b> to save all changes (incl. updates to archers), Cancel to discard all changes.</li>
+</ul>
+
+
 
 <h2 id="add_archer">How to add an archer?</h2>
 <p>
@@ -460,101 +557,6 @@ Adding course is optional. No course is need to start an event.
 </p>
 
 
-<h2 id="search_eh">Can I search event history?</h2>
-<p>
-You can search event history. 
-</p>
-<p>
-Open the event history, tug the list downwards to reveal a search bar. Enter your search text, event records matching search text are shown. Tap Cancel to end search mode. Search also works for deleting records from event history. Tap Edit and enter a search text to find specific records to be deleted from event history.
-</p>
-
-<h2 id="share_import_results">How to share/import event results?</h2>
-<p>
-You can share event results from event history, or import event results into event history.
-</p>
-<h3 id="share_ev">Sharing events</h3>
-<p>
-Sharing event results means you share a file with event data. This can be done via messenger app, email or by any other means available for sharing information on your iPhone.
-</p>
-<p>
-You have two options to share event results. The options differ in terms of the data format used, and the number of items you can share at a time. 
-</p>
-
-<h4 id="share_ev_pdf">Share event result summary in PDF format</h4>
-<p>
-PDF format is widely supported, and can be viewed on most devices. Use this option to share a summary with people who do not use Easy3DScore. PDF format is also useful to save a summary in a printable format. Please note, you cannot import PDF summary into the app, and you can share only one event summary at a time.
-</p>
-<ul>
-<li>go to the start screen</li>
-<li>tap on 'Event History', a list of event records is show. List is sorted by date, newest event is at the top of the list.</li>
-<li>tap on a row, event details are shown</li>
-<li>tap 'Share', the standard iOS share dialog opens</li>
-<li>choose how you want to share the file</li>
-<li>iOS sharing dialog closes when done</li>
-</ul>
-<p>
-The file being shared is named <b>e3ds_event_<i>date</i>.json</b>, where <i>date</i> is the event date.
-</p>
-
-<h4 id="share_ev_full">Share full event result information</h4>
-<p>
-Use this option to share event result(s) with people using Easy3DScore app. The shared file can be imported into the app, or serve as backup of your events. You need to import shared file into Easy3DScore to display its content. You can share one or multiple events at a time.
-</p>
-<ul>
-<li>go to the start screen</li>
-<li>tap on 'Event History', a list of event records is show. List is sorted by date, newest event is at the top of the list.</li>
-<li>tap on 'Share', a selection list is shown</li>
-<li>select item(s) by tapping on a row</li> 
-<li>tap 'Share', the standard iOS share dialog opens</li>
-<li>choose how you want to share the file</li>
-<li>iOS sharing dialog closes when done</li>
-</ul>
-<p>
-The file being shared is named <b>e3ds_events.json</b>.
-</p>
-<p>
-<h4 id="backup_ev">Backup event history</h4>
-<b>Use <b>Sharing of full information</b> to backup all or parts of your event history.</b>
-Follow sharing instructions above, select 'Save to Files' in sharing dialog, and choose a folder on iCloud Drive.
-You can optionally change the default filename before saving. 
-Use the Import function to restore event history from iCloud Drive on current or on a new device.
-</p>
-
-
-<h3 id="import_ev">Importing events</h3>
-<p>
-Importing events means you import a file containing event data in an app-specific format. The file needs to be on your iPhone or on your iCloud drive. You may receive the file via messenger, email or other means. Ensure to save the file on your iPhone or on your iCloud Drive. Do not change '.json' file extension when saving. Remember location and name of saved file.
-</p>
-<ul>
-<li>go to the start screen</li>
-<li>tap on 'Event history', the list of event records is shown</li>
-<li>tap on 'Import', the import screen is shown</li>
-<li>tap on the Folder icon to select a file, the iOS Files app opens</li> 
-<li>navigate to the file holding course data and tap on the file</li>
-<li>data read from the file is shown for review</li>
-<li>tap 'Import' to load data into the app</li>
-</ul>
-<p>
-Import does never replace existing event records. A new one is created for every import. Imported records are marked with (*) at the end of the name. You can edit names after import. 
-</p>
-
-
-<h2 id="update_er">Can I update records in event history?</h2>
-<p>
-You can update selected event properties in event history. Editable properties include name of the event, name of archers in the event, and archer's bow information.
-</p>
-<ul>
-<li>go to the start screen, tap on Event History, a list of saved events is show</li>
-<li>tap on the event you want to update, event details are shown</li>
-<li>tap on Edit</li>
-<li>to change event name enter a new event name</li>
-<li>to update archer information tap on archer's row</li>
-<ul>
-<li>enter new name and/or bow information</li>
-<li>tap Save to save changes, Cancel to discard changes.</li>
-</ul>
-<li><b>tap Save again</b> to save all changes (incl. updates to archers), Cancel to discard all changes.</li>
-</ul>
 
 
 <h2 id="scoring_systems">Which scorings systems are available?</h2> 
