@@ -351,6 +351,9 @@ Follow sharing instructions and select 'Save to Files' in sharing dialog, and ch
 You can optionally change the default filename before saving. 
 Use the Import function to restore event history from iCloud Drive on current or on a new device.
 </p>
+<p>
+Please see <a href="#backup">How do I create a backup of my app data and settings?</a> for instructions how to backup all app data and settings. Full backup includes event history.
+</p>
 
 
 <h2 id="add_archer">How to add an archer?</h2>
