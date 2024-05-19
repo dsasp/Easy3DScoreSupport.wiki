@@ -222,7 +222,7 @@ You can move between targets at any time. This is useful to review/update scores
 target other than target 1. 
 </p>
 <p>
-<b>Hint:</b> In a 3D archery tournament, you usually do not start at target 1. Move forward until the target number of your first target in the tournament round is show. Enter scores as usual until you scored the last target in the course. Now tap on the Back button until your reach target 1. Continue scoring until done.
+<b>Hint:</b> In a 3D archery tournament, you usually do not start at target 1. Tap on the 'forward arrow' until the target number of your first target in the tournament round appears. Now, start entering scores as usual. When last target in the course has been scored, tap on the 'backward arrow' until your are at target 1. Continue scoring until done.
 </p>
 
 <h3>Moving forward to next target</h3>
