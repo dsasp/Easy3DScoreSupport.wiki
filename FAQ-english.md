@@ -198,13 +198,18 @@ Special scoring is not available if the scoring system selected for the round re
 <h2 id="how_do_i_track_scores">How do I track scores for a target?</h2>
 <p>
 When starting a new event, the scoring screen for the first target is shown. 
-Screen shows the number of the current target and the list of archers set for the event.
-Every row has archer's name and archer's score for the target.
+Screen shows the number of the current target, navigation buttons to move to next/previous target, and the list of archers set for the event.
+Every row has archer's name and archer's score for the target. Archer's total score is shown optionally (see section 
+<a href="#show_total_score">Show total score</a>).
 </p>
 <ul>
 <li>tap on a row to enter archer's score</li>
 <li>select scores, when ready tap 'Done'</li>
 </ul>
+
+<p>
+The icon in front of archer's name does change to green and has a checkmark if scoring for the archer is completed.
+</p>
 
 <p>
 Use Extended Setting (see below) 'Automatic target switch' if you want the app to automatically switch to next target when scoring is completed, i.e. score for all archers has been set.
