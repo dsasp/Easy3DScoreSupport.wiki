@@ -165,4 +165,6 @@ Folgenden Information wird zur Bearbeitung eines Fehlers benötigt:
     - Information beim Beenden einer Runde überarbeitet 
 - v1.9.3
   - Sonderwertungen
+- v1.9.4
+  - interne Verbesserungen, Inhaltsverzeichnis für häufige Fragen hinzugefügt
 
