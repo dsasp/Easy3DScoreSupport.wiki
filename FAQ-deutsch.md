@@ -24,6 +24,7 @@
 	<li><a href="#runde_beenden">Wie beende ich die Runde?</a></li>
 	<li><a href="#runde_sichern">Wie sichere ich eine Runde?</a></li>
         <li><a href="#gesicherte_runde_aendern">Kann ich eine gesichert Runde noch verändern?</a></li>
+        <li><a href="#runde_durchsuchen">Kann ich gesicherte Runden durchsuchen?</a></li>
 	<li><a href="#schuetze_anlegen">Wie lege ich Schützen an?</a></li>
 	<li><a href="#bogen_anlegen">Wie lege ich Bogeninformation an?</a></li>
 	<li><a href="#standard_schuetze">Wie ändere ich den Standard Schützen für eine neue Runde?</a></li>
@@ -31,7 +32,6 @@
 	<li><a href="#parcours_teilen_importieren">Wie teile/importiere ich Parcours?</a></li>
 	<li><a href="#parcours_sichern">Wie sichere ich meine Parcours?</a></li>
 	<li><a href="#parcours_ziele">Wie kann ich Zielinformation zu einem Parcours hinzufügen?</a></li>
-	<li><a href="#runde_durchsuchen">Kann ich gesicherte Runden durchsuchen?</a></li>
 	<li><a href="#teilen_importieren_ergebnis">Wie teile/importiere ich Ergebnisse einer Runde?</a>
 		<ul>
 			<li><a href="#teilen_ergebnis_pdf">Ergebnis Zusammenfassung im PDF Format teilen</a></li>
@@ -289,6 +289,13 @@ Du kannst ausgewählte Daten einer gesicherten Runde nachträglich anpassen. Der
 <li><b>tippe nochmals auf 'Sichern' um alle Änderungen, auch die an Schützen, zu speichern</b>, Abbrechen verwirft alle Änderungen.</li>
 </ul>
 
+<h2 id="runde_durchsuchen">Kann ich gesicherte Runden durchsuchen?</h2>
+<p>
+Du kannst gesicherte Runden durchsuchen.
+</p>
+<p>
+Öffne die Übersicht der gesicherten Runden. Ziehe die Liste nach unten, um eine Suchleiste einzublenden. Gib deinen Suchtext ein. Abbrechen beendet die Suche. Die Suche funktioniert auch für das Löschen von gesicherten Runden. Tippe auf Bearbeiten und gib dann einen Suchtext ein.
+</p>
 
 <h2 id="schuetze_anlegen">Wie lege ich Schützen an?</h2>
 <p>
@@ -492,14 +499,6 @@ Du kannst Zielinformation auch hinzufügen/ändern wenn du einen neuen Parcours 
 </ul>
 <p>
 
-
-<h2 id="runde_durchsuchen">Kann ich gesicherte Runden durchsuchen?</h2>
-<p>
-Du kannst gesicherte Runden durchsuchen.
-</p>
-<p>
-Öffne die Übersicht der gesicherten Runden. Ziehe die Liste nach unten, um eine Suchleiste einzublenden. Gib deinen Suchtext ein. Abbrechen beendet die Suche. Die Suche funktioniert auch für das Löschen von gesicherten Runden. Tippe auf Bearbeiten und gib dann einen Suchtext ein.
-</p>
 
 
 <h2 id="teilen_importieren_ergebnis">Wie teile/importiere ich Ergebnisse einer Runde?</h2>
