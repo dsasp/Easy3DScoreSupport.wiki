@@ -213,7 +213,7 @@ The icon in front of archer's name does change to green and has a checkmark if s
 </p>
 
 <p>
-Use Extended Setting (see below) 'Automatic target switch' if you want the app to automatically switch to next target when scoring is completed, i.e. score for all archers has been set.
+Use Extended Setting <a href="#automatic_target_switch">Automatic target switch</a> if you want the app to automatically switch to next target when scoring is completed, i.e. score for all archers has been set.
 </p>
 
 <h2 id="target_nav">How do I move to next/previous target?</h2>
