@@ -571,7 +571,7 @@ Use the Import function to restore courses from iCloud Drive on current or on a 
 
 <h2 id="scoring_systems">Which scorings systems are available?</h2> 
 <p>
-The app comes with a set of built-in scoring systems. This includes scoring systems for 3D archery as well as scoring systems suitable for shooting target faces. You can modify built-in scorings system, or create your own, new scoring systems.
+The app comes with a set of built-in scoring systems. This includes scoring systems for 3D archery, field archery and target archery. You can modify built-in scorings system, or create your own, new scoring systems.
 </p>
 <p>
 You select a scoring system from the selection screen when starting a new event.
