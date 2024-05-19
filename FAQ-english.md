@@ -110,7 +110,7 @@ Please see section <a href="#preselect_scoring_system">Can I change scoring syst
 Extended settings allow to configure certain aspects of app behavior.
 Change extended settings on the 'New Event' screen. Tap on the
 pencil icon to open the Extended Settings configuration screen. Make you changes, then
-tap 'Save'. Settings are persistent.
+tap 'Save'. Settings are persistent, i.e. the app will remember your settings.
 </p>
 The following extended settings are available
 <ul>
