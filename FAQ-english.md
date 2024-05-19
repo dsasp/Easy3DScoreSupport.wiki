@@ -59,7 +59,7 @@
   <li><a href="#create_scoring_system">How do I create a new scoring system?</a></li>
   <li><a href="#del_scoring_systems">Can I delete unused scoring systems?</a></li>
   <li><a href="#share_import_scoring_systems">How to share/import scoring systems?</a></li>
-  <li><a href="#backup_scoring">Backup Scoring Systems</a></li>
+  <li><a href="#backup_scoring">How to backup scoring systems?</a></li>
   <li><a href="#preselect_scoring_system">Can I change scoring system pre-selected for new event?</a></li>
   <li><a href="#restore_scoring_systems">Can I restore built-in scoring systems?</a></li>
   <li><a href="#backup">How do I create a backup of my app data and settings?</a></li>
@@ -686,7 +686,7 @@ The file needs to be on your iPhone or on your iCloud drive. You may receive the
 Import does never replace existing scoring systems. A new one is created for every import. Imported scoring systems are marked with (*) at the end of the name. You can edit names after import. 
 </p>
 
-<h2 id="backup_scoring">Backup Scoring Systems</h2>
+<h2 id="backup_scoring">How to backup scoring systems?</h2>
 <b>Use the share functionality to backup your scoring systems.</b>
 Follow sharing instructions above, select 'Save to Files' in sharing dialog, and choose a folder on iCloud Drive.
 You can optionally change the default filename before saving. 
