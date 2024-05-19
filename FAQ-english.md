@@ -48,12 +48,12 @@
   <li><a href="#create_course">How do I create/edit a course?</a></li>
   <li><a href="#add_target_info_to_course">How to add target information to a course?</a></li>
   <li><a href="#share_import_course">How to share/import courses?</a>
-  	<ul>
+    <ul>
       <li><a href="#share_courses">Sharing courses</a></li>
       <li><a href="#import_courses">Importing courses</a></li>
-      <li><a href="#backup_courses">Backup your courses</a></li>
     </ul>
   </li>
+  <li><a href="#backup_courses">Backup your courses</a></li>
   <li><a href="#scoring_systems">Which scorings systems are available?</a></li> 
   <li><a href="#mod_scoring_systems">How do I modify a scoring system?</a></li>
   <li><a href="#create_scoring_system">How do I create a new scoring system?</a></li>
@@ -546,13 +546,6 @@ Sharing courses means you send a file with course data. This can be done via mes
 <p>
 The file being shared is named <b>e3ds_courses.json</b>.
 </p>
-<h4 id="backup_courses">Backup your courses</h4>
-<p>
-<b>Use the share functionality to backup courses.</b>
-Follow sharing instructions above, select 'Save to Files' in sharing dialog, and choose a folder on iCloud Drive.
-You can optionally change the default filename before saving. 
-Use the Import function to restore courses from iCloud Drive on current or on a new device.
-</p>
 
 
 <h3 id="import_courses">Importing courses</h3>
@@ -573,8 +566,12 @@ The file needs to be on your iPhone or on your iCloud drive. You may receive the
 <b>Import does never replace existing courses.</b> A new course is created for every import. Imported courses are marked with (*) at the end of the course name. You can edit course names after import. 
 </p>
 
-
-
+<h2 id="backup_courses">Backup your courses</h2>
+<p>
+<b>Use the share functionality to backup courses.</b>
+Follow instructions in section <a href="share_courses">Sharing courses</a>, select 'Save to Files' in sharing dialog, and choose a folder on iCloud Drive. You can optionally change the default filename before saving. 
+Use the Import function to restore courses from iCloud Drive on current or on a new device.
+</p>
 
 
 <h2 id="scoring_systems">Which scorings systems are available?</h2> 
