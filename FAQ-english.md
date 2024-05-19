@@ -213,13 +213,13 @@ The icon in front of archer's name does change to green and has a checkmark if s
 </p>
 
 <p>
-Use Extended Setting <a href="#automatic_target_switch">Automatic target switch</a> if you want the app to automatically switch to next target when scoring is completed, i.e. score for all archers has been set.
+Use Extended Setting <a href="#automatic_target_switch">Automatic target switch</a> if you want the app to automatically switch to next target when scoring is completed, i.e. scores for all archers have been set.
 </p>
 
 <h2 id="target_nav">How do I move to next/previous target?</h2>
 <p>
 You can move between targets at any time. This is useful to review/update scores of previous targets, to skip targets, or to start event at
- target other than target 1. When you take part in a 3D archery tournament, you usually do not start at target 1.
+target other than target 1. When you take part in a 3D archery tournament, you usually do not start at target 1. Move forward until the target number of your first target in the round is show. Enter scores as usual. When reaching the end of the course, tap on the Back button until your reach target 1, and continue scoring until done.
 </p>
 
 <h3>Moving forward to next target</h3>
