@@ -1,13 +1,10 @@
-
 <h1>Frequently Asked Questions</h1>
 
 <h2>Table of contents</h2>
 
-<div>
 <ul>
   <li><a href="#where_do_i_get_info">Where do I get info about the app?</a></li>
-  <li>
-    <a href="#how_to_start_an_event">How to start an event?</a>
+  <li><a href="#how_to_start_an_event">How to start an event?</a>
     <ul>
       <li><a href="#extended_event_settings">Extended event settings</a></li>
           <ul>
@@ -21,7 +18,6 @@
       </li>
     </ul>
   </li>
-  
   <li><a href="#how_do_i_track_scores">How do I track scores for a target?</a></li>
   <li><a href="#target_nav">How do I move to next/previous target?</a></li>
   <li><a href="#i_results">Can I look at intermediate results during the event?</a></li>
@@ -67,7 +63,6 @@
   <li><a href="#donate">How can I donate to support development?</a></li>
   <li><a href="#more">More questions?</a></li>
 </ul>
-</div>
 
 
 <h2 id="where_do_i_get_info">Where do I get info about the app?</h2>
