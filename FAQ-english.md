@@ -187,6 +187,9 @@ and the number of arrows per target can be different from normal scoring.
 While this approach provides a lot of flexibility, i.e. does cover a variety of special scoring scenarios, it also has some drawbacks. 
 Some event statistics have to be omitted or are incomplete if special scoring is used for some targets in a round.
 </p>
+<p>
+Special scoring is only available if the scoring system selected for the round does not allow more than 3 arrows per target.
+</p>
 
 <h2 id="how_do_i_track_scores">How do I track scores for a target?</h2>
 <p>
