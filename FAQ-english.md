@@ -37,10 +37,10 @@
         <li><a href="#share_ev_full">Share full event result information</a></li>
       </ul>
      </li>
-     <li><a href="#backup_ev">Backup event history</a></li>
      <li><a href="#import_ev">Importing events</a></li>
     </ul>
   </li>
+  <li><a href="#backup_ev">How to backup event history?</a></li>
   <li><a href="#add_archer">How to add an archer?</a></li>
   <li><a href="#bow_info">How to specify Bow Information?</a></li>
   <li><a href="#change_def_archer_for_event">Can I change the default archer for new event?</a></li>
@@ -327,13 +327,6 @@ Use this option to share event result(s) with people using Easy3DScore app. The 
 The file being shared is named <b>e3ds_events.json</b>.
 </p>
 <p>
-<h4 id="backup_ev">Backup event history</h4>
-<b>Use <b>Sharing of full information</b> to backup all or parts of your event history.</b>
-Follow sharing instructions above, select 'Save to Files' in sharing dialog, and choose a folder on iCloud Drive.
-You can optionally change the default filename before saving. 
-Use the Import function to restore event history from iCloud Drive on current or on a new device.
-</p>
-
 
 <h3 id="import_ev">Importing events</h3>
 <p>
@@ -352,9 +345,12 @@ Importing events means you import a file containing event data in an app-specifi
 Import does never replace existing event records. A new one is created for every import. Imported records are marked with (*) at the end of the name. You can edit names after import. 
 </p>
 
-
-
-
+<h2 id="backup_ev">How to backup event history?</h2>
+<b>Use <b>Sharing of full information</b> to backup all or parts of your event history.</b>
+Follow sharing instructions above, select 'Save to Files' in sharing dialog, and choose a folder on iCloud Drive.
+You can optionally change the default filename before saving. 
+Use the Import function to restore event history from iCloud Drive on current or on a new device.
+</p>
 
 
 <h2 id="add_archer">How to add an archer?</h2>
