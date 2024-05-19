@@ -258,6 +258,23 @@ Saving an event is done on the 'Event Exit' screen. Tap on 'Save' button to save
 Note: event history is deleted when removing the app from your device. See section 'Sharing events' further down for backup instructions.
 </p>
 
+<h2 id="update_er">Can I update records in event history?</h2>
+<p>
+You can update selected event properties in event history. Editable properties include name of the event, name of archers in the event, and archer's bow information.
+</p>
+<ul>
+<li>go to the start screen, tap on Event History, a list of saved events is show</li>
+<li>tap on the event you want to update, event details are shown</li>
+<li>tap on Edit</li>
+<li>to change event name enter a new event name</li>
+<li>to update archer information tap on archer's row</li>
+<ul>
+<li>enter new name and/or bow information</li>
+<li>tap Save to save changes, Cancel to discard changes.</li>
+</ul>
+<li><b>tap Save again</b> to save all changes (incl. updates to archers), Cancel to discard all changes.</li>
+</ul>
+
 <h2 id="search_eh">Can I search event history?</h2>
 <p>
 You can search event history. 
@@ -337,22 +354,7 @@ Import does never replace existing event records. A new one is created for every
 </p>
 
 
-<h2 id="update_er">Can I update records in event history?</h2>
-<p>
-You can update selected event properties in event history. Editable properties include name of the event, name of archers in the event, and archer's bow information.
-</p>
-<ul>
-<li>go to the start screen, tap on Event History, a list of saved events is show</li>
-<li>tap on the event you want to update, event details are shown</li>
-<li>tap on Edit</li>
-<li>to change event name enter a new event name</li>
-<li>to update archer information tap on archer's row</li>
-<ul>
-<li>enter new name and/or bow information</li>
-<li>tap Save to save changes, Cancel to discard changes.</li>
-</ul>
-<li><b>tap Save again</b> to save all changes (incl. updates to archers), Cancel to discard all changes.</li>
-</ul>
+
 
 
 
