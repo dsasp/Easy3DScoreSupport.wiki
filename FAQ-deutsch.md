@@ -1,12 +1,75 @@
+
+
+
+
+
+
+
+
 <h1>Häufig gestellte Fragen</h1>
 
-<h2>Wo gibt es Info zur App?</h2>
+<h2>Inhalt</h2>
+
+<div>
+<ul>
+	<li><a href="#app_info">Wo gibt es Info zur App?</a></li>
+	<li><a href="#start_runde">Wie starte ich eine Runde?</a>
+	  <ul>
+		<li><a href="#erweiterte_einstellungen">Was sind Erweiterte Einstellungen einer Runde?</a>
+	   	  <ul>
+			<li><a href="#vereinfachte_wertung">Vereinfachte Wertung</a></li>
+			<li><a href="#auto_wechsel">Automatisch zum nächsten Ziel wechseln</a></li>
+			<li><a href="#sprachansage">Sprachansagen</a></li>
+			<li><a href="#entf_anzeigen">Zielentfernung anzeigen</a></li>
+			<li><a href="#sonderwertung">Sonderwertung</a></li>
+		  </ul>
+	    </li>
+      </ul>
+	<li><a href="#treffererfassung">Wie erfasse ich Treffer für ein Ziel?</a></li>
+	<li><a href="#ziel_nav">Wie komme ich zum nächsten/vorherigen Ziel?</a></li>
+	<li><a href="#zwischen_erg">Kann ich Zwischenergebnisse während der Runde anschauen?</a></li>
+	<li><a href="#runde_beenden">Wie beende ich die Runde?</a></li>
+	<li><a href="#runde_sichern">Wie sichere ich Ergebnisse einer Runde?</a></li>
+	<li><a href="#schuetze_anlegen">Wie lege ich Schützen an?</a></li>
+	<li><a href="#bogen_anlegen">Wie lege ich Bogeninformation an?</a></li>
+	<li><a href="#standard_schuetze">Wie ändere ich den Standard Schützen für eine neue Runde?</a></li>
+	<li><a href="#parcours_anlegen">Wie lege ich einen Parcours an?</a></li>
+	<li><a href="#parcours_teilen_importieren">Wie teile/importiere ich Parcours?</a></li>
+	<li><a href="#parcours_sichern">Wie sichere ich meine Parcours?</a></li>
+	<li><a href="#parcours_ziele">Wie kann ich Zielinformation zu einem Parcours hinzufügen?</a></li>
+	<li><a href="#runde_durchsuchen">Kann ich gesicherte Runden durchsuchen?</a></li>
+	<li><a href="#teilen_importieren_ergebnis">Wie teile/importiere ich Ergebnisse einer Runde?</a>
+		<ul>
+			<li><a href="#teilen_ergebnis_pdf">Ergebnis Zusammenfassung im PDF Format teilen</a></li>
+			<li><a href="#teilen_ergebnis_voll">Vollständige Ergebnisse teilen</a></li>
+			<li><a href="#importieren_ergebnis">Ergebnisse von Runden importieren</a></li>
+		</ul>
+	</li>
+	<li><a href="#sicherung_ergebnis">Wie sichere ich meine Runden-Ergebnisse?</a></li>
+	<li><a href="#gesicherte_runde_aendern">Kann ich eine gesichert Runde noch verändern?</a></li>
+	<li><a href="#wertungsarten">Welche Wertungsarten gibt es?</a></li> 
+	<li><a href="#wertung_anpassen">Wie passe ich eine Wertungsart an?</a></li>
+	<li><a href="#wertung_anlegen">Wie lege ich eine neue Wertungsart an?</a></li>
+	<li><a href="#wertung_löschen">Kann ich Wertungsarten löschen?</a></li>
+	<li><a href="#wertung_reihenfolge">Kann ich die Reihenfolge der Wertungsarten ändern?</a></li>
+	<li><a href="#wertung_teilen_importieren">Wie teile/importiere ich Wertungsarten?</a></li>
+	<li><a href="#wertung_zuruecksetzen">Kann ich die Wertungsarten zurücksetzen?</a></li>
+	<li><a href="#datensicherung">Wie sichere ich meine Daten und Einstellungen?</a></li>
+	<li><a href="#datensicherung_wiederherstellen">Wie kann ich gesicherte Daten und Einstellungen wiederherstellen?</a></li>
+	<li><a href="#spende">Kann ich die App-Entwicklung durch eine Spende unterstützen?</a></li>
+	<li><a href="#datenschutz">Was ist mit Datenschutz?</a></li>
+</ul>
+</div>
+
+
+
+<h2 id="app_info">Wo gibt es Info zur App?</h2>
 <p>
 Information zur App und aktuelle Antworten auf häufig gestellte Fragen (FAQs) findest du
 im <a href="https://github.com/dsasp/Easy3DScoreSupport/wiki/Deutsche-Version">Easy3DScore Wiki</a>.
 </p>
 
-<h2>Wie starte ich eine Runde?</h2>
+<h2 id="start_runde">Wie starte ich eine Runde?</h2>
 
 <ul>
 <li>gehe zum Startbildschirm</li>
@@ -33,7 +96,7 @@ Tippe auf die Zeile um eine Einstellung anzupassen.
 </p>
 
 
-<h3>Was sind Erweiterte Einstellungen einer Runde?</h3>
+<h3 id="erweiterte_einstellungen">Was sind Erweiterte Einstellungen einer Runde?</h3>
 <p>
 Erweiterte Einstellungen ermöglichen es das Verhalten der App während einer Runde anzupassen. 
 </p>
@@ -59,14 +122,16 @@ Folgende Einstellungen gibt es
 </ul>
 
 <p>
-<b>Tipp:</b> Einstellungen, ausser Sprachansagen, können während einer Runde verändert werden. 
-Sprachansagen müssen vor Beginn einer neuen Runde aktiviert werden. Sonderwertung ist nur während einer Runde verfügbar.
+Einstellungen, ausser Sprachansagen, können während einer Runde verändert werden. 
+<b>Sprachansagen müssen vor Beginn einer neuen Runde aktiviert werden. Sonderwertung ist nur während einer Runde verfügbar.</b>
+</p>
+<p>
 Tippe zur Anpassung der Einstellungen während einer Runde auf das Zahnradsymbol welches
 auf dem Bildschirm für die Treffereingabe unten in der Mitte zu sehen ist.
 </p>
 
 
-<h4>Vereinfachte Wertung</h4>
+<h4 id="vereinfachte_wertung">Vereinfachte Wertung</h4>
 <p>
 Diese Option betrifft nur Wertungen mit mehreren Pfeilen pro Ziel/Passe. Sie hat keinen Einfluss auf Wertungen bei denen nur ein Pfeil geschossen wird.
 <br>
@@ -78,7 +143,7 @@ die App warnt dich aber nicht mehr bei vergessenen Trefferwertungen (da diese je
 Die Standardeinstellung für diese Option ist 'nicht aktiviert'.
 </p>
 
-<h4>Automatisch zum nächsten Ziel wechseln</h4>
+<h4 id="auto_wechsel">Automatisch zum nächsten Ziel wechseln</h4>
 <p>
 Die Einstellung verändert das Verhalten der App wenn die Wertung des aktuellen Ziels abgeschlossen ist, d.h. Wertungen
  für alle Schützen eingegeben wurden. Bei Aktivierung wechselt die App automatisch zum nächsten Ziel sobald alle
@@ -86,11 +151,12 @@ Die Einstellung verändert das Verhalten der App wenn die Wertung des aktuellen 
    vor dem Wechsel zum nächsten Ziel nicht mehr überprüfen. Die Standardeinstellung für diese Option ist 'nicht aktiviert'.
 </p>
 
-<h4>Sprachansagen</h4>
+<h4 id="sprachansage">Sprachansagen</h4>
 <p>
 Die Einstellung aktiviert/deaktiviert die Sprachansage für Wertungen während einer Runde. 
 </p>
-Sprachansagen müssen immer vor Beginn einer neuen Runde aktiviert werden. Du kannst die Ansage aber während der Runde stumm schalten.
+<p>
+<b>Sprachansagen müssen immer vor Beginn einer neuen Runde aktiviert werden.</b> Du kannst die Ansage aber während der Runde stumm schalten.
 Tippe dazu auf das Zahnradsymbol welches auf dem Bildschirm für die Treffereingabe unten in der Mitte zu sehen ist.
 Tippe auf 'Sprachansagen stumm schalten' um die Ansage stumm zu schalten, nochmaliges tippen aktiviert die Ansage wieder.
 </p>
@@ -99,13 +165,13 @@ Tippe auf 'Sprachansagen stumm schalten' um die Ansage stumm zu schalten, nochma
 <b>Wichtig: </b>Sprachansage erfordert dass der Schalter "Klingeln/Lautlos" auf der linken Seite des iPhones auf "Klingeln" steht, d.h. die rote Markierung ist nicht zu sehen. Bitte die Position des Schalters überprüfen und die Lautstärke so einstellen dass die Ansage zu hören ist. Bei zu geringer Lautstärke und/oder falscher Schalterposition ist die Sprachansage nicht hörbar.
 </p>
 
-<h4>Gesamtpunktzahl anzeigen</h4>
+<h4 id="ges_punkte">Gesamtpunktzahl anzeigen</h4>
 <p>
 Aktiviere die Einstellung um auf dem Bildschirm für die Treffereingabe zusätzlich zur Punktzahl für das Ziel auch die Gesamtpunktzahl
 der Schützen anzuzeigen. Die Standardeinstellung ist 'nicht aktiviert'.
 </p>
 
-<h4>Zielentfernung anzeigen</h4>
+<h4 id="entf_anzeigen">Zielentfernung anzeigen</h4>
 <p>
 Aktiviere die Einstellung um auf dem Bildschirm für die Treffereingabe die Zielentfernung zusätzlich zur Zielbeschreibung anzuzeigen.
 Die Anzeige der Zielentfernung erfordert dass Du einen Parcours für die Runde verwendest (siehe Parcours unten). Dieser muss Zielbeschreibung
@@ -113,7 +179,7 @@ und Zielentfernung enthalten. Die Zielbeschreibung wird, sofern vorhanden, immer
 Die Standardeinstellung ist 'nicht aktiviert'.
 </p>
 
-<h4>Sonderwertung</h4>
+<h4 id="sonderwertung">Sonderwertung</h4>
 <p>
 Sonderwertung erlaubt die Eingabe beliebiger, positiver Wertungen für bis zu 3 Pfeile. 
 Das ermöglicht die Wertung von Zielen welche nicht in das normale Wertungsschema für die Runde passen. 
@@ -122,13 +188,16 @@ Du kannst Sonderwertungen für mehrere Ziele verwenden, musst dies aber pro Ziel
 Die Standardeinstellung ist 'nicht aktiviert'.
 </p>
 <p>
-Hinweis: Sonderwertung erlaubt beliebige Pfeil-Wertungen, die Wertungen sind keiner Wertungszone zugeordnet,
+Sonderwertung erlaubt beliebige Pfeil-Wertungen, die Wertungen sind keiner Wertungszone zugeordnet,
 und die Anzahl der Pfeile pro Ziel kann sich von der Standard-Wertung der Runde unterscheiden. 
-Dieser Ansatz bietet zwar viel Flexibilität, d.h. er deckt eine Vielzahl von speziellen Wertungs-Szenarien ab, aber er hat auch einige Nachteile. Einige Runden-Statistiken müssen weggelassen werden oder sind unvollständig falls Sonderwertungen verwendet werden.
+Dieser Ansatz bietet zwar viel Flexibilität, d.h. er deckt eine Vielzahl von speziellen Wertungs-Szenarien ab, aber er hat auch Nachteile. 
+Einige Runden-Statistiken müssen weggelassen werden oder sind unvollständig falls Sonderwertungen verwendet werden.
+</p>
+<p>
+Sonderwertungen sind nur verfügbar wenn die für eine Runde eingestellte Wertungsart nicht mehr als 3 Pfeile pro Ziel erlaubt.
 </p>
 
-
-<h2>Wie erfasse ich Treffer für ein Ziel?</h2>
+<h2 id="treffererfassung">Wie erfasse ich Treffer für ein Ziel?</h2>
 <p>
 Nach Beginn einer neuen Runde erscheint der Bildschirm für die Treffereingabe des ersten Ziels.
 </p>
@@ -146,7 +215,7 @@ Falls du in den Erweiterten Einstellungen 'Automatisch zum nächsten Ziel wechse
 </p>
 
 
-<h2>Wie komme ich zum nächsten/vorherigen Ziel?</h2>
+<h2 id="ziel_nav">Wie komme ich zum nächsten/vorherigen Ziel?</h2>
 <p>
 Du kannst jederzeit zwischen Zielen wechseln. 
 </p>
@@ -168,7 +237,7 @@ Damit kannst Du Ergebnisse von vorherigen Zielen überprüfen und korrigieren, Z
 </p>
 
 
-<h2>Kann ich Zwischenergebnisse während der Runde anschauen?</h2>
+<h2 id="zwischen_erg">Kann ich Zwischenergebnisse während der Runde anschauen?</h2>
 <p>
 Du kannst dir während einer Runde jederzeit Zwischenergebnisse anzeigen lassen.
 </p>
@@ -182,7 +251,7 @@ Tippe auf den Namen eines Schützen um detaillierte Ergebnisse zu sehen.
 </p>
 
 
-<h2>Wie beende ich die Runde?</h2>
+<h2 id="runde_beenden">Wie beende ich die Runde?</h2>
 <p>
 Du kannst eine Runde jederzeit beenden.
 </p>
@@ -201,7 +270,7 @@ Informationen über die Runde und Ergebnisse der Schützen werden angezeigt.
 <b>Beenden der Runde löscht alle Daten der Runde.</b> Tippe auf 'Sichern' um die Runde vor dem Verlassen zu sichern, danach nochmal auf 'Beenden' tippen.
 </p>
 
-<h2>Kann ich Ergebnisse einer Runde sichern?</h2>
+<h2 id="runde_sichern">Wie sichere ich Ergebnisse einer Runde?</h2>
 <p>
 Du kannst die Ergebnisse einer Runde vor dem Verlassen sichern. Die Ergebnisse werden dann lokal auf deinem Gerät gespeichert, und können später analysiert werden. Zum Sichern der Ergebnisse musst du vor dem Verlassen der Runde auf 'Sichern' tippen. Die Ergebnisse erscheinen nach dem Sichern in 'Gesicherte Runden'. Dort kannst Du, falls erforderlich, den Namen der Runde oder ausgewählte Information der Schützen anpassen.
 </p>
@@ -210,7 +279,7 @@ Nach dem Sichern der Ergebnisse nochmals auf Beenden tippen um die gesicherte Ru
 </p>
 
 
-<h2>Wie lege ich Schützen an?</h2>
+<h2 id="schuetze_anlegen">Wie lege ich Schützen an?</h2>
 <p>
 Schützen können entweder vom Startbildschirm oder in der Auswahlliste
 beim Start einer neuen Runde angelegt werden. 
@@ -232,7 +301,7 @@ Tippe auf 'Bearbeiten' um Schützen zu löschen oder die Reihenfolge in der List
 dann bist du bei jeder Runde automatisch dabei.</b>
 </p>
 
-<h2>Wie lege ich Bogeninformation an?</h2>
+<h2 id="bogen_anlegen">Wie lege ich Bogeninformation an?</h2>
 <p>
 Du kannst für jeden Schützen Information über einen oder mehrere Bögen anlegen. 
 Die Bogeninformation enthält Name/Beschreibung, Zuggewicht, Bogenstil und Bemerkungen zum Bogen.
@@ -260,7 +329,7 @@ hinterlegt, kannst Du einen der Bögen für die Runde auswählen.
 </p>
 
 
-<h2>Wie ändere ich den Standard Schützen für eine neue Runde?</h2>
+<h2 id="standard_schuetze">Wie ändere ich den Standard Schützen für eine neue Runde?</h2>
 <p>
 Der erste Schütze in der Schützenliste wird automatisch für eine neue Runde vorausgewählt. 
 Du kannst die Reihenfolge ändern.
@@ -280,7 +349,7 @@ Die voreingestellte Wertungsart für neue Runden lässt sich entsprechend anpass
 
 
 
-<h2>Wozu brauche ich einen Parcours?</h2>
+<h2 id="wozu_parcours">Wozu brauche ich einen Parcours?</h2>
 <p>
 Du brauchst keinen Parcours um eine Runde zu starten. Das geht auch ohne. 
 </p>
@@ -302,7 +371,7 @@ Du kannst einen von dir erstellte Parcours mit Freunden teilen, oder einen Parco
 Erstelle einen Parcours mit Zielinformation und teile ihn mit Freunden. Diese können den Parcours importieren und direkt für ihre Runden verwenden. 
 </p>
 
-<h2>Wie lege ich einen Parcours an?</h2>
+<h2 id="parcours_anlegen">Wie lege ich einen Parcours an?</h2>
 <p>
 Parcours können entweder vom Startbildschirm oder in der Auswahlliste
 beim Start einer neuen Runde angelegt werden. 
@@ -319,14 +388,14 @@ Der Parcoursname muß eingetragen werden. Die anderen Felder sind optional.
 <b>Ein Parcours ist nicht erforderlich um eine Runde zu beginnen.</b>
 </p>
 
-<h2>Wie teile/importiere ich Parcours?</h2>
+<h2 id="parcours_teilen_importieren">Wie teile/importiere ich Parcours?</h2>
 <p>
 Du kannst von dir erstellte Parcours mit Freunden teilen, oder Parcours importieren die jemand geteilt hat.
 </p>
 <p>
 Erstelle einen Parcours mit Zielinformationen und teile ihn mit Freunden. Diese können den Parcours importieren und direkt für ihre Runden verwenden. Das zeitaufwendige Erfassen der Parcours Daten entfällt.
 </p>
-<h3>Teilen von Parcours</h3>
+<h3 id="parcours_teilen">Parcours teilen</h3>
 <p>
 Teilen von Parcours bedeutet eine Datei mit Parcours Daten, in einem speziellen Format, an jemanden zu schicken. Das kann über eine Messenger App, E-Mail oder über andere Möglichkeiten Dateien zwischen iPhones auszutauschen erfolgen.
 </p>
@@ -343,13 +412,8 @@ Teilen von Parcours bedeutet eine Datei mit Parcours Daten, in einem speziellen 
 Die Datei die verschickt wird heisst <b>e3ds_parcours.json</b>.
 </p>
 <p>
-<h4>Sicherungskopie deiner Parcours erstellen</h4>
-<b>Verwende die Teilen Funktion um eine Sicherungskopie aller oder einiger deiner Parcours zu erstellen.</b>
-Folge den Anweisungen oben, wähle beim Teilen 'In Dateien sichern'. Wähle iCloud Drive als Speicherort. Du kannst ggfs. den Namen der Datei vor dem Speichern anpassen. Mit der Importieren-Funktion kannst die gesicherten Daten dann auf dem aktuellen, oder einem anderen Gerät vom iCloud Drive wiederherstellen.
-</p>
 
-
-<h3>Importieren von Parcours</h3>
+<h3 id="parcours_importieren">Parcours importieren</h3>
 <p>
 Parcours importieren bedeutet eine Datei mit Daten von Parcours in die App zu importieren. Die Datei muß sich auf deinem iPhone oder auf deinem iCloud Drive befinden. Du kannst die Datei über eine Messenger App, E-Mail oder andere Wege erhalten. Speichere die Datei auf deinem iPhone oder deinem iCloud Drive. Die Dateiendung '.json' muß erhalten bleiben. Merke dir wo du die Datei gespeichert hast und wie sie heisst. Du benötigst diese Information im nächsten Schritt.
 </p>
@@ -366,8 +430,15 @@ Parcours importieren bedeutet eine Datei mit Daten von Parcours in die App zu im
 Import ersetzt niemals einen vorhandenen Parcours. Es wird immer ein neuer Parcours angelegt. Importierte Parcours bekommen (*) an den Namen angehängt. Das kannst du später ändern. 
 </p>
 
+<h2 id="parcours_sichern">Wie sichere ich meine Parcours?</h2>
+<b>Verwende die Teilen Funktion um eine Sicherungskopie aller oder einiger deiner Parcours zu erstellen.</b>
+Folge den Anweisungen oben, wähle beim Teilen 'In Dateien sichern'. Wähle iCloud Drive als Speicherort. Du kannst ggfs. den Namen der Datei vor dem Speichern anpassen. Mit der Importieren-Funktion kannst die gesicherten Daten dann auf dem aktuellen, oder einem anderen Gerät vom iCloud Drive wiederherstellen.
+<p>
+Alternativ kannst du auch eine Sicherungskopie aller Daten und Einstellungen machen (siehe <a href="#datensicherung">Wie sichere ich meine Daten und Einstellungen?</a>).
+</p>
 
-<h2>Wie kann ich Zielinformation zu einem Parcours hinzufügen?</h2>
+
+<h2 id="parcours_ziele">Wie kann ich Zielinformation zu einem Parcours hinzufügen?</h2>
 <p>
 Zielinformation besteht aus einer Ziel-Beschreibung, der Entfernung und Notizen. Die Beschreibung (z.B Hirsch) erscheint auf dem Bildschirm für die Treffereingabe unterhalb der Zielnummer. Die Entfernung und Notizen werden dort durch tippen auf 'Ziel #' sichtbar.
 </p>
@@ -411,7 +482,7 @@ Du kannst Zielinformation auch hinzufügen/ändern wenn du einen neuen Parcours 
 <p>
 
 
-<h2>Kann ich gesicherte Runden durchsuchen?</h2>
+<h2 id="runde_durchsuchen">Kann ich gesicherte Runden durchsuchen?</h2>
 <p>
 Du kannst gesicherte Runden durchsuchen.
 </p>
@@ -420,13 +491,13 @@ Du kannst gesicherte Runden durchsuchen.
 </p>
 
 
-<h2>Wie teile oder importiere ich Ergebnisse einer Runde?</h2>
+<h2 id="teilen_importieren_ergebnis">Wie teile/importiere ich Ergebnisse einer Runde?</h2>
 
 <p>
 Du kannst Ergebnisse mit Personen teilen, oder geteilte Ergebnisse in Gesicherte Runden importieren.
 </p>
 
-<h3>Ergebnisse teilen</h3>
+<h3 id="teilen_ergebnis">Ergebnisse teilen</h3>
 <p>
 Teilen von Ergebnissen bedeutet eine Datei mit Runden Ergebnissen an jemanden zu schicken. Das kann über eine Messenger App, E-Mail oder über andere Möglichkeiten Dateien zwischen iPhones auszutauschen erfolgen. 
 <p>
@@ -438,7 +509,7 @@ Nur Ergebnisse die zuvor gesichert wurden können geteilt werden.
 Du hast zwei Möglichkeiten Runden Ergebnisse zu teilen. Die beiden Möglichkeiten unterscheiden sich im Format der geteilten Information, und in der Anzahl an Runden Ergebnissen die du gleichzeitig teilen kannst.
 </p>
 
-<h4>Ergebnis Zusammenfassung im PDF Format teilen</h4>
+<h4 id="teilen_ergebnis_pdf">Ergebnis Zusammenfassung im PDF Format teilen</h4>
 <p>
 Das PDF Format ist weit verbreitet, und kann auf den meisten Geräten angezeigt werden.
  Verwende diese Möglichkeit um eine Zusammenfassung der Ergebnisse einer Runde mit Personen zu teilen die Easy3DScore nicht verwenden.
@@ -460,7 +531,7 @@ Bitte beachten, eine Zusammenfassung im PDF Format kann nicht in die App importi
 Die Datei die verschickt wird heisst <b>e3ds_runde_<i>datum</i>.json</b>, wobei <i>datum</i> das Datum der Runde ist.
 </p>
 
-<h4>Vollständige Ergebnisse teilen</h4>
+<h4 id="teilen_ergebnis_voll">Vollständige Ergebnisse teilen</h4>
 <p>
 Verwende diese Option um vollständige Runden Ergebnisse mit Personen zu teilen die Easy3DScore verwenden. Die Daten können in die App importiert werden, und sind dann unter Gesicherte Runden zu sehen. Die geteilte Datei kann auch als Sicherungskopie Deiner Ergebnisse dienen.
 </p>
@@ -481,13 +552,7 @@ Die Datei die verschickt wird heisst <b>e3ds_runden.json</b>.
 </p>
 
 
-<p>
-<h4>Sicherungskopie deiner Ergebnisse erstellen</h4>
-<b>Mit 'Vollständige Ergebnisse teilen' kannst Du eine Sicherungskopie aller oder einiger deiner Runden Ergebnisse erstellen.</b>
-Folge den Anweisungen oben, wähle beim Teilen 'In Dateien sichern'. Wähle iCloud Drive als Speicherort. Du kannst ggfs. den Namen der Datei vor dem Speichern anpassen. Mit der Importieren-Funktion kannst die gesicherten Daten dann auf dem aktuellen, oder einem anderen Gerät vom iCloud Drive wiederherstellen.
-</p>
-
-<h3>Ergebnisse von Runden importieren</h3>
+<h3 id="importieren_ergebnis">Ergebnisse von Runden importieren</h3>
 <p>
 Runden Ergebnisse importieren bedeutet eine Datei mit Ergebnis-Daten in die App zu importieren. Die Datei muß sich auf deinem iPhone oder auf deinem iCloud Drive befinden. Du kannst die Datei über eine Messenger App, E-Mail oder andere Wege erhalten. Speichere die Datei auf deinem iPhone oder deinem iCloud Drive. Die Dateiendung '.json' muß erhalten bleiben. Merke dir wo du die Datei gespeichert hast und wie sie heisst. Du benötigst diese Information im nächsten Schritt.
 </p>
@@ -507,7 +572,15 @@ Import ersetzt niemals bereits vorhandene Runden Ergebnisse. Es werden immer neu
 </p>
 
 
-<h2>Kann ich eine gesichert Runde noch verändern?</h2>
+<h2 id="sicherung_ergebnis">Wie sichere ich meine Runden-Ergebnisse?</h2>
+Verwende die Funktion 'Vollständige Ergebnisse teilen' (s.o) um eine eine Sicherungskopie aller oder einiger deiner Runden Ergebnisse zu erstellen.</b>
+Folge den Anweisungen oben, wähle beim Teilen 'In Dateien sichern'. Wähle iCloud Drive als Speicherort. Du kannst ggfs. den Namen der Datei vor dem Speichern anpassen.
+Mit der Importieren-Funktion kannst die gesicherten Daten dann auf dem aktuellen, oder einem anderen Gerät vom iCloud Drive wiederherstellen.
+<p>
+Alternativ kannst du auch eine Sicherungskopie aller Daten und Einstellungen machen (siehe <a href="#datensicherung">Wie sichere ich meine Daten und Einstellungen?</a>).
+</p>
+
+<h2 id="gesicherte_runde_aendern">Kann ich eine gesichert Runde noch verändern?</h2>
 <p>
 Du kannst ausgewählte Daten einer gesicherten Runde nachträglich anpassen. Der Name einer gesicherten Runde, die Namen der Schützen und deren Bogeninformation können nachträglich verändert werden.
 </p>
@@ -526,7 +599,7 @@ Du kannst ausgewählte Daten einer gesicherten Runde nachträglich anpassen. Der
 </ul>
 
 
-<h2>Welche Wertungsarten gibt es?</h2> 
+<h2 id="wertungsarten">Welche Wertungsarten gibt es?</h2> 
 <p>
 Die Easy3DScore App enthält bereits einige vordefinierter Wertungsarten für 3D Bogenschiessen, und für das Bogenschiessen auf Scheiben. Du kannst die vordefinierten Wertungsarten anpassen, oder neue Wertungsarten anlegen.
 </p>
@@ -540,7 +613,7 @@ Die Wertungsart für eine Runde wird beim Start einer Runde ausgewählt. Die Aus
 </ul>
 
 
-<h2>Wie passe ich eine Wertungsart an?</h2>
+<h2 id="wertung_anpassen">Wie passe ich eine Wertungsart an?</h2>
 <p>
 Die App erlaubt es die vordefinierten Wertungsarten anzupassen. Du kannst
 den Namen der Wertungsart, Pfeilwertungen für Trefferzonen oder die Namen der Trefferzonen nach deinen Wünschen anpassen.
@@ -557,7 +630,7 @@ den Namen der Wertungsart, Pfeilwertungen für Trefferzonen oder die Namen der T
 <b>Tipp:</b> Wenn eine neue Version der App mit angepassten/neuen Wertungsarten verfügbar ist (siehe Info zur Version im App Store) sind diese für dich nicht sichtbar wenn du bereits Wertungsarten angepasst, gelöscht, oder neue Wertungsarten angelegt hast. Die App verwendet weiter die von dir veränderten Wertungsarten. Falls du die neu enthaltenen Wertungsarten verwenden möchtest muss du die Wertungsarten zurücksetzen (s.u.). Deine Änderungen gehen dabei verloren.
 </p>
 
-<h2>Wie lege ich eine neue Wertungsart an?</h2>
+<h2 id="wertung_anlegen">Wie lege ich eine neue Wertungsart an?</h2>
 <p>
 Die App erlaubt es neue Wertungsarten hinzuzufügen. Dabei kannst du alle Parameter der Wertungsart selbst festlegen.
 </p>
@@ -584,7 +657,7 @@ Die App erlaubt es neue Wertungsarten hinzuzufügen. Dabei kannst du alle Parame
 </p>
 
 
-<h2>Kann ich Wertungsarten löschen?</h2>
+<h2 id="wertung_löschen">Kann ich Wertungsarten löschen?</h2>
 <p>
 Du kannst von Dir nicht verwendete Wertungsarten löschen.
 </p>
@@ -603,7 +676,7 @@ App vorinstallierten Wertungsarten wiederhergestellt.
 Hinweis: Du kannst in der Liste auch direkt nach links wischen um einen Eintrag zu löschen.
 </p>
 
-<h2>Kann ich die Reihenfolge der Wertungsarten ändern?</h2>
+<h2 id="wertung_reihenfolge">Kann ich die Reihenfolge der Wertungsarten ändern?</h2>
 <p>
 Du kannst die Reihenfolge in der Liste der Wertungsarten anpassen. Damit kannst du
 auch die Voreinstellung für eine neue Runde ändern. <b>Der erste Eintrag in der Liste
@@ -620,12 +693,12 @@ ist die Voreinstellung für neue Runden.</b>
 Hinweis: Du kannst in der Liste auch direkt nach links wischen um einen Eintrag zu löschen, oder auf auf die Zeile tippen, gedrückt halten und nach oben/unten ziehen, um anzuordnen.
 </p>
 
-<h2>Wie teile/importiere ich Wertungsarten?</h2>
+<h2 id="wertung_teilen_importieren">Wie teile/importiere ich Wertungsarten?</h2>
 <p>
 Du kannst Wertungsarten mit Freunden teilen, oder Wertungsarten die jemand mit dir geteilt hat importieren.
 </p>
 
-<h3>Teilen von Wertungsarten</h3>
+<h3 id="wertung_teilen">Teilen von Wertungsarten</h3>
 <p>
 Teilen von Wertungsarten bedeutet eine Datei mit den Definitionen der Wertungsarten an andere Personen zu schicken, bzw. für diese zugänglich zu machen. Das kann über Messenger, E-Mail oder über andere Möglichkeiten Dateien zwischen iPhones zu verschicken passieren.
 </p>
@@ -647,7 +720,7 @@ Folge den Anweisungen oben, wähle beim Teilen 'In Dateien sichern'. Wähle iClo
 </p>
 
 
-<h3>Importieren von Wertungsarten</h3>
+<h3 id="wertung_importieren">Importieren von Wertungsarten</h3>
 <p>
 Wertungsarten zu importieren bedeutet eine Datei mit den Definitionen der Wertungsarten in die App zu importieren. Die Datei muß sich auf deinem iPhone oder auf deinem iCloud Drive befinden. Du kannst die Datei über einen Messenger, E-Mail oder andere Wege erhalten. Speichere die Datei auf deinem iPhone oder deinem iCloud Drive. Die Dateiendung '.json' muß erhalten bleiben. Merke dir wo du die Datei gespeichert hast und wie sie heisst. Du benötigst diese Information im nächsten Schritt.
 </p>
@@ -665,7 +738,7 @@ Der Import von Wertungsarten ersetzt niemals vorhandene Wertungsarten. Es werden
 </p>
 
 
-<h2>Kann ich die Wertungsarten zurücksetzen?</h2>
+<h2 id="wertung_zuruecksetzen">Kann ich die Wertungsarten zurücksetzen?</h2>
 <p>
 Die in der App vordefinierten Wertungsarten können bei Bedarf wiederhergestellt werden.
 <b>Alle von Dir vorgenommenen Anpassungen, neu erstellte und importierte Wertungsarten gehen verloren.</b>
@@ -678,7 +751,7 @@ Die in der App vordefinierten Wertungsarten können bei Bedarf wiederhergestellt
 
 
 
-<h2>Wie sichere ich meine Daten und Einstellungen?</h2>
+<h2 id="datensicherung">Wie sichere ich meine Daten und Einstellungen?</h2>
 <p>
 Du kannst eine Sicherungskopie aller Daten und Einstellungen als Datei erstellen. Die Sicherung kann auf dem aktuellen
  oder einem anderen Gerät wiederhergestellt werden. So kannst Du Daten und Einstellungen auf ein neues Gerät kopieren
@@ -698,7 +771,7 @@ Du kannst eine Sicherungskopie aller Daten und Einstellungen als Datei erstellen
 Die Datei mit der Sicherungskopie heisst <b>e3ds_backup.json</b>. Du kannst den Namen der Datei ändern, die Dateiendung '.json' darf nicht geändert werden.
 </p>
 
-<h2>Wie kann ich gesicherte Daten und Einstellungen wiederherstellen?</h2>
+<h2 id="datensicherung_wiederherstellen">Wie kann ich gesicherte Daten und Einstellungen wiederherstellen?</h2>
 <p>
 Du kannst zuvor gesicherte Daten und Einstellungen aus einer Sicherungsdatei wiederherstellen.
 Die Sicherungsdatei muss sich auf Deinem Gerät oder iCloud Drive befinden.
@@ -714,12 +787,12 @@ Die Datei muss die Endung '.json' haben.
 <li>tippe auf 'Wiederherstellen' um die Sicherung wiederherzustellen</li>
 </ul>
 <p>
-<b>Hinweis: Beim Wiederherstellen einer Sicherung werden allen vorhandenen Daten und Einstellungen überschrieben.</b>
+<b>Achtung: Beim Wiederherstellen einer Sicherung werden allen vorhandenen Daten und Einstellungen überschrieben!</b>
 </p>
 
 
 
-<h2>Kann ich die App-Entwicklung durch eine Spende unterstützen?</h2>
+<h2 id="spende">Kann ich die App-Entwicklung durch eine Spende unterstützen?</h2>
 <p>
 Die App ist kostenlos ohne funktionale Einschränkungen im App Store verfügbar. Wenn Dir die App gefällt kannst Du etwas spenden um die Entwicklungsarbeit zu unterstützen. 
 <ul>
@@ -730,13 +803,13 @@ Die App ist kostenlos ohne funktionale Einschränkungen im App Store verfügbar.
 Die App zeigt von Zeit zu Zeit einen Hinweis mit der Bitte um eine Spende zur Unterstützung der App-Entwicklung. Der Zeitpunkt hängt von der Nutzung der App ab. Wähle 'Spenden' wenn du spenden möchtest, wähle 'Später erinnern' um den Hinweis zu schliessen. Nach einer Spende erscheint der Hinweis nicht mehr.
 </p>
 
-<h2>Ich habe noch Fragen zur App. Wo bekomme ich Antworten?</h2>
+<h2 id="fragen">Ich habe noch Fragen zur App. Wo bekomme ich Antworten?</h2>
 <p>
 Verwende die Kontakt E-Mail in der App für Deine Fragen oder Kommentare zur App. Über die Kontakt E-Mail kannst Du
 auch Fehler melden. Gehe zum Startbildschirm und tippe auf 'Info'. Information über die App und die Kontakt E-Mail wird angezeigt. 
 </p>
 
-<h2>Was ist mit Datenschutz?</h2>
+<h2 id="datenschutz">Was ist mit Datenschutz?</h2>
 <p>
 Alle Daten werden lokal auf dem Gerät gespeichert. Diese können vom Nutzer jederzeit gelöscht werden. Mit der Deinstallation der App werden alle Nutzerdaten gelöscht. Es gibt keinen automatisierten Austausch von Daten mit anderen Geräten. Ausgewählte Daten können aber vom Nutzer manuell auf andere Geräte übertragen werden. Die App benötigt kein Internet.
 </p>
