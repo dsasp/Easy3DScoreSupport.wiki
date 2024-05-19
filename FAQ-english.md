@@ -128,7 +128,7 @@ You can change most settings during an event, except for <b>Voice announcements<
 </p>
 
 <p>
-To change settings while event is in progress, tap on the gearwheel icon show at the bottom of the target scoring screen. 
+Tap on the gearwheel icon shown at bottom center of target scoring screen to change settings while event is in progress.
 </p>
 
 
