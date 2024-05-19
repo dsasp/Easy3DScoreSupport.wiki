@@ -465,6 +465,49 @@ Adding course is optional. No course is need to start an event.
 </b>
 </p>
 
+<h2 id="add_target_info_to_course">How to add target information to a course?</h2>
+<p>
+Target information consists of target description and target distance. Description (e.g. Buffalo) is shown below 'Target #' on the target scoring screen. Distance is shown when tapping on 'Target #'.
+</p>
+<p>
+There are multiple ways to add/edit target information. 
+<br><br>
+First option is to add/edit target information during an event. Select an existing course for the event and start the event. The scoring screen for the first target is shown. Tap on 'Target 1', this will open a screen to view/edit target information. Tap 'Save' to save changes, 'Cancel' to discard changes. Target description is now show below 'Target 1'. Repeat above steps for other targets.
+<br><br>
+<b>
+Note: You must select a course for an event to allow adding/editing of target information during the event. Tap on 'Target #' has no effect if no course was selected. Text 'Target #' is blue if edit is possible. 
+</b>
+</p>
+
+<p>
+Second option is to add/edit target information when creating a new course, or to edit previously created course with or w/o target information.
+</p>
+
+<ul>
+<li>go to the start screen</li>
+<li>tap on 'Courses', the list of courses is shown. List is empty when using the app for the first time</li>
+<li>tap on 'New' to add a new course, or tap on a row to edit existing course</li>
+<li>enter course data in upper part of screen</li> 
+<li>tap on 'Edit targets', target editing screen is shown, on this screen you can</li>
+<ul>
+<li>append new targets to the end of the list (tap on + icon)</li>
+<li>delete targets from the list (tap on - icon)</li>
+<li>rearrange targets in the list (tap on arrow up/down icon)</li>
+<li>edit targets in the list (tap on target row)</li>
+</ul>
+<li>tap 'Save' to save target changes, 'Cancel' to discard target updates. Target editing screen closes.</li>
+<li><b>tap 'Save' again to save course updates (incl. target updates)</b>, 'Cancel' to discard all changes</li>
+</ul>
+
+<p>
+You must enter course name, other fields are optional.
+<b>
+Adding course is optional. No course is need to start an event.
+</b>
+</p>
+
+
+
 <h2 id="share_import_course">How to share/import courses?</h2>
 <p>
 You can share courses with others, or import courses shared by others. 
@@ -515,47 +558,6 @@ The file needs to be on your iPhone or on your iCloud drive. You may receive the
 Import does never replace existing courses. A new one is created for every import. Imported courses are marked with (*) at the end of the course name. You can edit names after import. 
 </p>
 
-
-<h2 id="add_target_info_to_course">How to add target information to a course?</h2>
-<p>
-Target information consists of target description and target distance. Description (e.g. Buffalo) is shown below 'Target #' on the target scoring screen. Distance is shown when tapping on 'Target #'.
-</p>
-<p>
-There are multiple ways to add/edit target information. 
-<br><br>
-First option is to add/edit target information during an event. Select an existing course for the event and start the event. The scoring screen for the first target is shown. Tap on 'Target 1', this will open a screen to view/edit target information. Tap 'Save' to save changes, 'Cancel' to discard changes. Target description is now show below 'Target 1'. Repeat above steps for other targets.
-<br><br>
-<b>
-Note: You must select a course for an event to allow adding/editing of target information during the event. Tap on 'Target #' has no effect if no course was selected. Text 'Target #' is blue if edit is possible. 
-</b>
-</p>
-
-<p>
-Second option is to add/edit target information when creating a new course, or to edit previously created course with or w/o target information.
-</p>
-
-<ul>
-<li>go to the start screen</li>
-<li>tap on 'Courses', the list of courses is shown. List is empty when using the app for the first time</li>
-<li>tap on 'New' to add a new course, or tap on a row to edit existing course</li>
-<li>enter course data in upper part of screen</li> 
-<li>tap on 'Edit targets', target editing screen is shown, on this screen you can</li>
-<ul>
-<li>append new targets to the end of the list (tap on + icon)</li>
-<li>delete targets from the list (tap on - icon)</li>
-<li>rearrange targets in the list (tap on arrow up/down icon)</li>
-<li>edit targets in the list (tap on target row)</li>
-</ul>
-<li>tap 'Save' to save target changes, 'Cancel' to discard target updates. Target editing screen closes.</li>
-<li><b>tap 'Save' again to save course updates (incl. target updates)</b>, 'Cancel' to discard all changes</li>
-</ul>
-
-<p>
-You must enter course name, other fields are optional.
-<b>
-Adding course is optional. No course is need to start an event.
-</b>
-</p>
 
 
 
