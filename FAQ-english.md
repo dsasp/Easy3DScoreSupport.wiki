@@ -751,7 +751,7 @@ The backup file needs to be on your iPhone or on your iCloud drive. Ensure file 
 <li>tap Restore' to restore backup</li>
 </ul>
 <p>
-<b>Note: restoring a backup will replace current data and settings.</b>
+<b>Caution: restoring a backup will replace current data and settings!</b>
 </p>
 
 
