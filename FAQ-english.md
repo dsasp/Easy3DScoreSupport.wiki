@@ -650,7 +650,7 @@ You can share scoring systems with others, or import scoring systems shared by o
 Create a new scoring system and share it with friends. They can import it into the app and use it immediately.
 Ask your friends to share their scoring systems, import them, and start using them for your event.
 </p>
-<h3>Sharing scoring systems</h3>
+<h3 id="share_scoring_systems">Sharing scoring systems</h3>
 <p>
 Sharing scoring systems means you send a file with scoring system data. This can be done via messenger apps, email or by any other means available for sharing information on your iPhone. Don't worry, its easy.
 </p>
@@ -687,7 +687,7 @@ Import does never replace existing scoring systems. A new one is created for eve
 </p>
 
 <h2 id="backup_scoring">How to backup scoring systems?</h2>
-<b>Use the share functionality to backup your scoring systems.</b>
+Use <a href="#share_scoring_systems">Sharing scoring systems</a> to backup your scoring systems.
 Follow sharing instructions above, select 'Save to Files' in sharing dialog, and choose a folder on iCloud Drive.
 You can optionally change the default filename before saving. 
 Use the Import function to restore scoring systems from iCloud Drive on current or on a new device.
