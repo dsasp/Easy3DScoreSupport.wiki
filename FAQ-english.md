@@ -101,7 +101,7 @@ Tap on a row to change event configuration item.
 <p>
 (**) The default scoring system is the first entry in the list of scoring systems. You can change order of
 scoring systems in the list. <b>Move your preferred scoring system to the top of the list to make it the
- new default (see instructions below).</b>
+ new default.</b> Please see section <a href="#preselect_scoring_system">Can I change scoring system pre-selected for new event?</a> for details.
 </p>
 
 <h3 id="extended_event_settings">Event Extended Settings</h3>
