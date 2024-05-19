@@ -255,11 +255,11 @@ General event information and archer results are shown.
 </p>
 <ul>
 <li>tap on a row for archer details</li>
-<li>tap 'Exit' again and confirm leaving the event</li>
+<li>tap 'Exit' again, you will have to confirm exit again if event has not been saved</li>
 <li>to continue event, tap on '< Back' in top left corner</li>
 </ul>
 <p>
-<b>Leaving the event will delete all event data.</b> Use 'Save' button to store event in event history for later review.
+<b>Warning:</b>Leaving the event w/o saving will delete all event data. Use 'Save' button to save event to event history before leaving.
 </p>
 
 <h2 id="save_event">Can I save an event?</h2>
