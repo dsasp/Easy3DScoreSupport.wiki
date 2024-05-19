@@ -27,6 +27,8 @@
   <li><a href="#i_results">Can I look at intermediate results during the event?</a></li>
   <li><a href="#exit_event">How to exit an event?</a></li>
   <li><a href="#save_event">Can I save an event?</a></li>
+  <li><a href="#update_er">Can I update records in event history?</a></li>
+  <li><a href="#search_eh">Can I search event history?</a></li>
   <li><a href="#add_archer">How to add an archer?</a></li>
   <li><a href="#bow_info">How to specify Bow Information?</a></li>
   <li><a href="#change_def_archer_for_event">Can I change the default archer for new event?</a></li>
@@ -40,7 +42,6 @@
     </ul>
   </li>
   <li><a href="#add_target_info_to_course">How to add target information to a course?</a></li>
-  <li><a href="#search_eh">Can I search event history?</a></li>
   <li><a href="#share_import_results">How to share/import event results?</a>
     <ul>
      <li><a href="#share_ev">Sharing events</a>
@@ -53,7 +54,6 @@
      <li><a href="#import_ev">Importing events</a></li>
     </ul>
   </li>
-  <li><a href="#update_er">Can I update records in event history?</a></li>
   <li><a href="#scoring_systems">Which scorings systems are available?</a></li> 
   <li><a href="#mod_scoring_systems">How do I modify a scoring system?</a></li>
   <li><a href="#create_scoring_system">How do I create a new scoring system?</a></li>
