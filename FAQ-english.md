@@ -95,7 +95,7 @@ Tap on a row to change event configuration item.
 </ul>
 <p>
 (*) First archer in list of archers is automatically added to new event.
-<b>Tip: Ensure you are top of the list to get you added to every new event by default.</b>
+<b>Ensure you are at the top of the list to get you added to every new event by default.</b>
 Please see section <a href="#change_def_archer_for_event">Can I change the default archer for new event?</a> for details.
 </p>
 
