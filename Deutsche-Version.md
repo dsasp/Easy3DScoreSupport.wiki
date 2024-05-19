@@ -166,5 +166,5 @@ Folgenden Information wird zur Bearbeitung eines Fehlers benötigt:
 - v1.9.3
   - Sonderwertungen
 - v1.9.4
-  - interne Verbesserungen, Inhaltsverzeichnis für häufige Fragen hinzugefügt
+  - interne Verbesserungen, häufig gestellte Fragen überarbeitet
 
