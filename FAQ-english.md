@@ -53,7 +53,7 @@
       <li><a href="#import_courses">Importing courses</a></li>
     </ul>
   </li>
-  <li><a href="#backup_courses">Backup your courses</a></li>
+  <li><a href="#backup_courses">How to backup courses?</a></li>
   <li><a href="#scoring_systems">Which scorings systems are available?</a></li> 
   <li><a href="#mod_scoring_systems">How do I modify a scoring system?</a></li>
   <li><a href="#create_scoring_system">How do I create a new scoring system?</a></li>
@@ -566,10 +566,10 @@ The file needs to be on your iPhone or on your iCloud drive. You may receive the
 <b>Import does never replace existing courses.</b> A new course is created for every import. Imported courses are marked with (*) at the end of the course name. You can edit course names after import. 
 </p>
 
-<h2 id="backup_courses">Backup your courses</h2>
+<h2 id="backup_courses">How to backup courses?</h2>
 <p>
-<b>Use the share functionality to backup courses.</b>
-Follow instructions in section <a href="share_courses">Sharing courses</a>, select 'Save to Files' in sharing dialog, and choose a folder on iCloud Drive. You can optionally change the default filename before saving. 
+<b>Use the share functionality to backup your courses.</b>
+Follow instructions in section <a href="share_courses">Sharing courses</a>. Ensure to select 'Save to Files' in sharing dialog, and choose a folder on iCloud Drive. You can optionally change the default filename before saving. 
 Use the Import function to restore courses from iCloud Drive on current or on a new device.
 </p>
 
