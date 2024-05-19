@@ -219,7 +219,10 @@ Use Extended Setting <a href="#automatic_target_switch">Automatic target switch<
 <h2 id="target_nav">How do I move to next/previous target?</h2>
 <p>
 You can move between targets at any time. This is useful to review/update scores of previous targets, to skip targets, or to start event at
-target other than target 1. When you take part in a 3D archery tournament, you usually do not start at target 1. Move forward until the target number of your first target in the round is show. Enter scores as usual. When reaching the end of the course, tap on the Back button until your reach target 1, and continue scoring until done.
+target other than target 1. 
+</p>
+<p>
+<b>Hint:</b> In a 3D archery tournament, you usually do not start at target 1. Move forward until the target number of your first target in the tournament round is show. Enter scores as usual until you scored the last target in the course. Now tap on the Back button until your reach target 1. Continue scoring until done.
 </p>
 
 <h3>Moving forward to next target</h3>
