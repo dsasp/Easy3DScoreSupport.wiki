@@ -268,12 +268,12 @@ You can save event results to event history. Event history is a persistent store
 Saving an event is done on the 'Event Exit' screen. Tap on 'Save' button to save event results to event history.
 </p>
 <p>
-Note: event history is deleted when removing the app from your device. See section 'Sharing events' further down for backup instructions.
+Note: event history is deleted when removing the app from your device. See section <a href="#backup_ev">How to backup event history?</a> for backup instructions.
 </p>
 
 <h2 id="update_er">Can I update records in event history?</h2>
 <p>
-You can update selected event properties in event history. Editable properties include name of the event, name of archers in the event, and archer's bow information.
+You can update some properties in event history. Editable properties include name of the event, name of archers in the event, and archer's bow information.
 </p>
 <ul>
 <li>go to the start screen, tap on Event History, a list of saved events is show</li>
