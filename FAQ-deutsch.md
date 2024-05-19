@@ -379,7 +379,7 @@ Import ersetzt niemals bereits vorhandene Runden Ergebnisse. Es werden immer neu
 
 <h2 id="sicherung_ergebnis">Wie erstelle ich eine Sicherungskopie von Runden-Ergebnissen?</h2>
 Verwende die Funktion <a href="#teilen_ergebnis_voll">Vollständige Ergebnisse teilen</a> um eine Sicherungskopie aller oder einiger deiner Runden Ergebnisse zu erstellen.</b>
-Folge den Anweisungen oben, wähle beim Teilen 'In Dateien sichern'. Wähle iCloud Drive als Speicherort. Du kannst ggfs. den Namen der Datei vor dem Speichern anpassen.
+Folge den Anweisungen und wähle beim Teilen 'In Dateien sichern'. Wähle iCloud Drive als Speicherort. Du kannst ggfs. den Namen der Datei vor dem Speichern anpassen.
 Mit der Importieren-Funktion kannst die gesicherten Daten dann auf dem aktuellen, oder einem anderen Gerät vom iCloud Drive wiederherstellen.
 <p>
 Alternativ kannst du auch eine Sicherungskopie aller Daten und Einstellungen machen (siehe <a href="#datensicherung">Wie sichere ich meine Daten und Einstellungen?</a>).
