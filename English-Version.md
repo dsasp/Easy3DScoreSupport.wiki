@@ -166,4 +166,4 @@ Please put the following information into the email / issue:
 - v1.9.3
   - support special scoring
 - v1.9.4
-  - internal improvements, table of contents for FAQs added
+  - internal improvements, FAQs improved
