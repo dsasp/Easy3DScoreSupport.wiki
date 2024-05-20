@@ -693,8 +693,9 @@ Import does never replace existing scoring systems. A new one is created for eve
 
 <h2 id="backup_scoring">How to backup scoring systems?</h2>
 <p>
-Use <a href="#share_scoring_systems">Sharing scoring systems</a> to backup your scoring systems.
-Follow sharing instructions, select 'Save to Files' in sharing dialog, and choose a folder on iCloud Drive.
+Use the sharing feature to create a backup of your scoring systems.
+Follow instructions in section <a href="#share_scoring_systems">Sharing scoring systems</a>, 
+select 'Save to Files' in sharing dialog, and choose a folder on iCloud Drive.
 You can optionally change the default filename before saving. 
 Use the Import function to restore scoring systems from iCloud Drive on current or on a new device.
 </p>
