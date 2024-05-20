@@ -122,7 +122,7 @@ Einstellungen, ausser Sprachansagen, können während einer Runde verändert wer
 </p>
 <p>
 Tippe zur Anpassung der Einstellungen während einer Runde auf das Zahnradsymbol welches
-auf dem Bildschirm für die Treffereingabe unten in der Mitte zu sehen ist.
+auf dem Bildschirm für die Treffereingabe für ein Ziel unten in der Mitte zu sehen ist.
 </p>
 
 
