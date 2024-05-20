@@ -208,7 +208,8 @@ gewählt hast wird auch die Gesamtpunktzahl für jeden Schützen angezeigt.
 </ul>
 <p>
 Das Symbolbild vor dem Namen des Schützen wechselt von weiss auf grün sobald eine Wertung eingegeben wurde.
-Falls du in den Erweiterten Einstellungen 'Automatisch zum nächsten Ziel wechseln' gewählt hast wechselt die App zum nächsten Ziel sobald alle Schützen gewertet wurden. Siehe <a href="#auto_wechsel">Automatisch zum nächsten Ziel wechseln</a>.
+Falls du in den Erweiterten Einstellungen <a href="#auto_wechsel">Automatisch zum nächsten Ziel wechseln</a> gewählt 
+hast wechselt die App zum nächsten Ziel sobald alle Schützen gewertet wurden.
 </p>
 
 
