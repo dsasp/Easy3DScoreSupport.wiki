@@ -157,7 +157,7 @@ Default for this setting is 'off'.
 Check position of the switch and adjust audio volume settings. If switch position is 'Silent' and/or volume is too low you cannot hear voice announcements. 
 </p>
 
-<h4 id="show_total_score_">Show total score</h4>
+<h4 id="show_total_score">Show total score</h4>
 <p>
 Setting controls visibility of archer total scores on target scoring screen. 
 Switch 'on' to display total scores in addition to target scores.
