@@ -379,7 +379,7 @@ Runden Ergebnisse importieren bedeutet eine Datei mit Ergebnis-Daten in die App 
 <li>tippe auf 'Importieren' um die Daten in die App zu importieren</li>
 </ul>
 <p>
-Import ersetzt niemals bereits vorhandene Runden Ergebnisse. Es werden immer neue Runden Ergebnisse angelegt. Importierte Runden Ergebnisse bekommen (*) an den Namen angehängt. Das kannst du später ändern. 
+<b>Import ersetzt niemals bereits vorhandene Runden Ergebnisse.</b> Es werden immer neue Runden Ergebnisse angelegt. Importierte Runden Ergebnisse bekommen (*) an den Namen angehängt. Das kannst du später ändern. 
 </p>
 
 <h2 id="sicherung_ergebnis">Wie erstelle ich eine Sicherungskopie von Runden-Ergebnissen?</h2>
@@ -540,7 +540,7 @@ Parcours importieren bedeutet eine Datei mit Daten von Parcours in die App zu im
 <li>tippe auf 'Importieren' um die Daten in die App zu importieren</li>
 </ul>
 <p>
-Import ersetzt niemals einen vorhandenen Parcours. Es wird immer ein neuer Parcours angelegt. Importierte Parcours bekommen (*) an den Namen angehängt. Das kannst du später ändern. 
+<b>Import ersetzt niemals einen vorhandenen Parcours.</b> Es wird immer ein neuer Parcours angelegt. Importierte Parcours bekommen (*) an den Namen angehängt. Das kannst du später ändern. 
 </p>
 
 <h2 id="parcours_sichern">Wie sichere ich meine Parcours?</h2>
@@ -734,7 +734,7 @@ Wertungsarten zu importieren bedeutet eine Datei mit den Definitionen der Wertun
 <li>tippe auf 'Importieren' um die Wertungsarten zu importieren</li>
 </ul>
 <p>
-Der Import von Wertungsarten ersetzt niemals vorhandene Wertungsarten. Es werden neue Wertungsarten angelegt. Importierte Wertungsarten bekommen (*) an den Namen angehängt. Das kannst du später ändern. 
+<b>Der Import von Wertungsarten ersetzt niemals vorhandene Wertungsarten.</b> Es werden neue Wertungsarten angelegt. Importierte Wertungsarten bekommen (*) an den Namen angehängt. Das kannst du später ändern. 
 </p>
 
 
