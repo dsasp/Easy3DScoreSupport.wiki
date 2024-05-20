@@ -13,6 +13,7 @@
 			<li><a href="#vereinfachte_wertung">Vereinfachte Wertung</a></li>
 			<li><a href="#auto_wechsel">Automatisch zum nächsten Ziel wechseln</a></li>
 			<li><a href="#sprachansage">Sprachansagen</a></li>
+                        <li><a href="#ges_punkte">Gesamtpunktzahl anzeigen</a></li>
 			<li><a href="#entf_anzeigen">Zielentfernung anzeigen</a></li>
 			<li><a href="#sonderwertung">Sonderwertung</a></li>
 		  </ul>
@@ -197,7 +198,7 @@ Sonderwertungen sind nur verfügbar wenn die für eine Runde eingestellte Wertun
 Nach Beginn einer neuen Runde erscheint der Bildschirm für die Treffereingabe des ersten Ziels.
 </p>
 <p>
-Die Nummer des aktuellen Ziels wird angezeigt. Die Liste der Schützen in der Runde erscheint darunter. Die Liste zeigt den Namen und die Punktzahl des Schützen für das Ziel.
+Die Nummer des aktuellen Ziels wird angezeigt. Die Liste der Schützen in der Runde erscheint darunter. Die Liste zeigt den Namen und die Punktzahl des Schützen für das Ziel. Optional (siehe <a href="#ges_punkte">Gesamtpunktzahl anzeigen</a>) wird auch die Gesamtpunktzahl für jeden Schützen angezeigt.
 </p>
 <ul>
 <li>tippe auf den Schützen um Treffer einzugeben</li>
