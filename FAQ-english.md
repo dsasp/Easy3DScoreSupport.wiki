@@ -702,7 +702,7 @@ Use the Import function to restore scoring systems from iCloud Drive on current 
 
 <h2 id="preselect_scoring_system">Can I change scoring system pre-selected for new event?</h2>
 <p>
-The first entry in the list of scorings systems is pre-selected for new event.
+The first entry in the list of scorings systems is pre-selected for a new event.
 Move your favorite scoring system to the top of the list.
 </p>
 
@@ -720,8 +720,6 @@ You can also swipe left to delete an item from the list, or tap and hold on to a
 <h2 id="restore_scoring_systems">Can I restore built-in scoring systems?</h2>
 <p>
 Easy3DScore ships with a set of built-in scoring systems. You can restore built-in scoring systems if needed.
-<b>Warning: this resets all your changes and removes any scoring systems you created or imported.</b> 
-Ensure to save you changes before restoring built-in scoring systems. See section <a href="#backup_scoring">How to backup scoring systems?</a>. for details.
 </p>
 <ul>
 <li>go to the start screen</li>
@@ -729,14 +727,17 @@ Ensure to save you changes before restoring built-in scoring systems. See sectio
 <li>tap on 'Built-in scoring systems'</li>
 <li>confirm restoring built-in scoring systems</li>
 </ul>
-
+<p>
+<b>Warning: restore resets all your changes and deletes scoring systems you created or imported.</b> 
+Ensure to save your changes before restoring built-in scoring systems. See section <a href="#backup_scoring">How to backup scoring systems?</a> for details.
+</p>
 
 <h2 id="backup">How do I create a backup of my app data and settings?</h2>
 <p>
-You can create a backup of all your app data and settings in a file. The backup file can be restored on current or another device. This allows to copy your data and settings to a new device, or restore it on current device if it was deleted by mistake.
+You can create a backup of all app data and settings in a file. The backup file can be restored on current or another device. This allows to copy your data and settings to a new device, or restore it on current device if it was deleted by mistake.
 </p>
 <p>
-It is strongly recommended you <b>do not keep the backup file on your device</b>. Save it on iCloud Drive, or any other place accessible from your device for restore. If you are using e-mail on your device, you can e.g. share the file via e-mail to yourself, and keep it in your e-mail account.
+It is strongly recommended you <b>do not keep the backup file on your device</b>. Save it on iCloud Drive, or any other place accessible from your device for restore. If you are using e-mail on your device, you can e.g. share the file via e-mail to yourself, keep it in your e-mail account, and save it to your device for restore when needed.
 </p>
 <ul>
 <li>go to the start screen</li>
@@ -747,7 +748,7 @@ It is strongly recommended you <b>do not keep the backup file on your device</b>
 <li>tap Save, the sharing dialog closes</li>
 </ul>
 <p>
-The backup file is named <b>e3ds_backup.json</b>. You can change file name, but do not change '.json' file extension.
+The backup file is named <b>e3ds_backup.json</b>. You can change file name. Do not change '.json' file extension.
 </p>
 
 <h2 id="restore">How do I restore a backup of my app data and settings?</h2>
@@ -765,7 +766,7 @@ The backup file needs to be on your iPhone or on your iCloud drive. Ensure file 
 <li>tap Restore' to restore backup</li>
 </ul>
 <p>
-<b>Caution: restoring a backup will replace current data and settings!</b>
+<b>Warning: restoring a backup will replace current app data and settings!</b>
 </p>
 
 
