@@ -118,8 +118,8 @@ The following extended settings are available
 </ul>
 
 <p>
-You can change most settings during an event, except for <b>Voice announcements</b>, which <b>must be activated before event begins.
-<b>Special scoring is available while event is in progress only</b>. 
+You can change most settings during an event, except for <b>Voice announcements, which must be activated before event begins.
+Special scoring is available while event is in progress only</b>. 
 </p>
 
 <p>
