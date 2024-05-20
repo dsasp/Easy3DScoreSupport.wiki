@@ -786,7 +786,7 @@ Note: App does display a dialog asking for a donation from time-to-time. Select 
 
 <h2 id="more">More questions?</h2>
 <p>
-Use the contact email in the app for app related questions or feedback.
+Use the contact email address for app related questions, feedback, or for reporting issues.
 Go to the start screen and tap on 'About', app details including contact information are shown.
 </p>
 
