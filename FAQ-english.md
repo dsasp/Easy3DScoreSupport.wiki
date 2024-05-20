@@ -630,7 +630,8 @@ App supports adding new scoring systems. These can be configured to your needs.
 
 <b>Hint:</b> In case a new version of the app includes new/updated scoring systems (see version info in App Store), you will
 not be able to use them if you updated/delete existing or created new scoring systems. The app maintains your changes and you can continue to
-use them. However, if you want to use latest scoring systems shipped, you have to reset to built-in scoring systems (see section <a href="restore_scoring_systems">Can I restore built-in scoring systems?</a>).
+use them. However, if you want to use latest scoring systems shipped, you have to reset to built-in scoring systems. Please see section 
+<a href="restore_scoring_systems">Can I restore built-in scoring systems?</a> for details.
 </p>
 
 
