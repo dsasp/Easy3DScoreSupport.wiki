@@ -261,11 +261,11 @@ Informationen über die Runde und Ergebnisse der Schützen werden angezeigt.
 <li>ändere, falls gewünscht, den Rundennamen vor dem Sichern der Runde</li>
 <li>tippe auf einen Schützen um detaillierte Ergebnisse anzuzeigen</li>
 <li>zum Fortsetzen der Runde auf 'Zurück' tippen</li>
-<li>zum Sichern der Runde auf Sichern tippen</li>
+<li>zum Sichern der Runde auf Sichern tippen, dann 'Beenden'</li>
 <li>zum Verlassen der Runde auf 'Beenden' tippen</li>
 </ul>
 <p>
-<b>Beenden der Runde löscht alle Daten der Runde.</b> Tippe auf 'Sichern' um die Runde vor dem Verlassen zu sichern, danach nochmal auf 'Beenden' tippen.
+<b>Beenden der Runde ohne vorher zu sichern löscht alle Daten der Runde.</b> Tippe auf 'Sichern' um die Runde vor dem Verlassen zu sichern, danach nochmal auf 'Beenden' tippen.
 </p>
 
 <h2 id="runde_sichern">Wie sichere ich eine Runde?</h2>
