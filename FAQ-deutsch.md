@@ -82,10 +82,12 @@ Tippe auf die Zeile um eine Einstellung anzupassen.
 <p>
 (*) Der erste Schütze in der Schützenliste ist automatisch für eine Runde vorgewählt. 
 <b>Tipp: Schiebe Dich an den Anfang der Liste damit du immer automatisch ausgewählt bist.</b>
+Siehe <a href="#standard_schuetze">Wie ändere ich den Standard Schützen für eine neue Runde?</a>.
 </p>
 <p>
 (**) Die voreingestellte Wertungsart für eine neue Runde ist der erste Eintrag in der Liste der Wertungsarten. 
 <b>Tipp: Schiebe die meistgenutzte Wertungsart an den Anfang der Liste. Damit wird sie die Voreinstellung.</b> 
+Siehe <a href="#wertung_reihenfolge">Kann ich die Reihenfolge der Wertungsarten ändern?</a>.
 </p>
 
 
