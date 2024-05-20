@@ -358,9 +358,9 @@ Importing events means you import a file containing event data in an app-specifi
 <h2 id="backup_ev">How to backup event history?</h2>
 <p>
 Use functionality <a href="#share_ev_full">Share full event result information</a> to backup all or parts of your event history.
-Follow sharing instructions and select 'Save to Files' in sharing dialog, and choose a folder on iCloud Drive.
-You can optionally change the default filename before saving. 
-Use the Import function to restore event history from iCloud Drive on current or on a new device.
+Follow sharing instructions, select 'Save to Files' in sharing dialog, and choose a folder on iCloud Drive.
+You can optionally change the default filename before saving. Do not change '.json' file extension.
+Use the Import function to restore event history on current or on a new device.
 </p>
 <p>
 Please see <a href="#backup">How do I create a backup of my app data and settings?</a> for instructions how to backup all app data and settings. This backup does include event history.
