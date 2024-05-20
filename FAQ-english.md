@@ -203,7 +203,7 @@ Every row does show archer's name and score for the target. Archer's total score
 </ul>
 
 <p>
-The icon in front of archer's name does change to green and has a checkmark if scoring for the archer is completed.
+The icon in front of archer's name does change to green and has a checkmark next to it if scoring for the archer is completed.
 </p>
 
 <p>
