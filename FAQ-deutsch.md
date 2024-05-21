@@ -37,6 +37,7 @@
 	<li><a href="#schuetze_anlegen">Wie lege ich Schützen an?</a></li>
 	<li><a href="#bogen_anlegen">Wie lege ich Bogeninformation an?</a></li>
 	<li><a href="#standard_schuetze">Wie ändere ich den Standard Schützen für eine neue Runde?</a></li>
+        <li><a href="#wozu_parcours">Wozu brauche ich einen Parcours?</a></li>
 	<li><a href="#parcours_anlegen">Wie lege ich einen Parcours an?</a></li>
 	<li><a href="#parcours_teilen_importieren">Wie teile/importiere ich Parcours?</a></li>
 	<li><a href="#parcours_sichern">Wie sichere ich meine Parcours?</a></li>
