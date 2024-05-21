@@ -45,7 +45,7 @@
 	<li><a href="#wertungsarten">Welche Wertungsarten gibt es?</a></li> 
 	<li><a href="#wertung_anpassen">Wie passe ich eine Wertungsart an?</a></li>
 	<li><a href="#wertung_anlegen">Wie lege ich eine neue Wertungsart an?</a></li>
-        <li><a href="#wertung_sichern">Sicherungskopie von Wertungsarten erstellen</a></li>
+        <li><a href="#wertung_sichern">Kann ich Wertungsarten sichern?</a></li>
 	<li><a href="#wertung_löschen">Kann ich Wertungsarten löschen?</a></li>
 	<li><a href="#wertung_reihenfolge">Kann ich die Reihenfolge der Wertungsarten ändern?</a></li>
 	<li><a href="#wertung_teilen_importieren">Wie teile/importiere ich Wertungsarten?</a></li>
@@ -656,7 +656,7 @@ Die App erlaubt es neue Wertungsarten hinzuzufügen. Dabei kannst du alle Parame
 <b>Tipp:</b> Wenn eine neue Version der App mit angepassten/neuen Wertungsarten verfügbar ist (siehe Info zur Version im App Store) sind diese für dich nicht sichtbar wenn du bereits Wertungsarten angepasst, gelöscht, oder neue Wertungsarten angelegt hast. Die App verwendet weiter die von dir veränderten Wertungsarten. Falls du die neu enthaltenen Wertungsarten verwenden möchtest muss du die Wertungsarten zurücksetzen (s.u.). Deine Änderungen gehen dabei verloren.
 </p>
 
-<h2 id="wertung_sichern">Sicherungskopie von Wertungsarten erstellen</h2>
+<h2 id="wertung_sichern">Kann ich Wertungsarten sichern?</h2>
 <b>Verwende die Teilen Funktion ( siehe <a href="#wertung_teilen">Teilen von Wertungsarten</a> ) um eine Sicherungskopie der von Dir erstellten oder angepassten Wertungsarten zu erstellen.</b>
 Folge den Anweisungen, wähle beim Teilen 'In Dateien sichern'. Wähle iCloud Drive als Speicherort. Du kannst ggfs. den Namen der Datei vor dem Speichern anpassen. Mit der Importieren-Funktion kannst die gesicherten Daten dann auf dem aktuellen, oder einem anderen Gerät vom iCloud Drive wiederherstellen.
 </p>
