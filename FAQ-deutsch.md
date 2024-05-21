@@ -465,7 +465,7 @@ Die voreingestellte Wertungsart für neue Runden lässt sich entsprechend anpass
 
 <h2 id="wozu_parcours">Wozu brauche ich einen Parcours?</h2>
 <p>
-Du brauchst keinen Parcours um eine Runde zu starten. Das geht auch ohne. 
+Du brauchst nicht unbedingt einen Parcours um eine Runde zu starten. Runden können auch ohne Parcours gestartet werden. 
 </p>
 <p>
 Ein Parcours kann aber zusätzliche, nützliche Information welche in der Runde verwendet wird enthalten. Der Name des Parcours wird z.B. mit den Ergebnissen gespeichert wenn du die Runde sicherst. Damit kannst du später nachvollziehen wo die Runde war. Andere Information, z.B. Zielentfernung, wird für die Trefferauswertung der Runde verwendet.
@@ -487,8 +487,7 @@ Erstelle einen Parcours mit Zielinformation und teile ihn mit Freunden. Diese k�
 
 <h2 id="parcours_anlegen">Wie lege ich einen Parcours an?</h2>
 <p>
-Parcours können entweder vom Startbildschirm oder in der Auswahlliste
-beim Start einer neuen Runde angelegt werden. 
+Parcours können entweder vom Startbildschirm oder in der Auswahlliste beim Start einer neuen Runde angelegt werden. 
 </p>
 <ul>
 <li>gehe zum Startbildschirm und tippe auf 'Parcours', die Liste der Parcours erscheint</li>
@@ -498,10 +497,10 @@ beim Start einer neuen Runde angelegt werden.
 <li>Sichern sichert deine Eingaben, Abbrechen verwirft die Änderungen</li>
 </ul>
 <p>
-Der Parcoursname muß eingetragen werden. Die anderen Felder sind optional. Siehe auch
-<a href="parcours_ziele">Wie kann ich Zielinformation zu einem Parcours hinzufügen?</a>.
-<b>Ein Parcours ist nicht erforderlich um eine Runde zu beginnen.</b>
+Der Parcoursname muß eingetragen werden. Die anderen Felder sind optional. Das Anlegen von Zielen im Parcours ist in Abschnitt
+<a href="parcours_ziele">Wie kann ich Zielinformation zu einem Parcours hinzufügen?</a> beschrieben.
 </p>
+
 
 <h2 id="parcours_teilen_importieren">Wie teile/importiere ich Parcours?</h2>
 <p>
