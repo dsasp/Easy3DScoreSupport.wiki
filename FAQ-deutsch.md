@@ -545,8 +545,8 @@ Parcours importieren bedeutet eine Datei mit Daten von Parcours in die App zu im
 </p>
 
 <h2 id="parcours_sichern">Wie sichere ich meine Parcours?</h2>
-<b>Verwende die Teilen Funktion um eine Sicherungskopie aller oder einiger deiner Parcours zu erstellen.</b>
-Folge den Anweisungen oben, wähle beim Teilen 'In Dateien sichern'. Wähle iCloud Drive als Speicherort. Du kannst ggfs. den Namen der Datei vor dem Speichern anpassen. Mit der Importieren-Funktion kannst die gesicherten Daten dann auf dem aktuellen, oder einem anderen Gerät vom iCloud Drive wiederherstellen.
+Verwende die Teilen Funktion ( siehe <a href="#parcours_teilen">Parcours teilen</a> ) um eine Sicherungskopie aller oder einiger deiner Parcours zu erstellen.
+Folge den Anweisungen, wähle beim Teilen 'In Dateien sichern'. Wähle iCloud Drive als Speicherort. Du kannst ggfs. den Namen der Datei vor dem Speichern anpassen. Mit der Importieren-Funktion kannst die gesicherten Daten dann auf dem aktuellen, oder einem anderen Gerät vom iCloud Drive wiederherstellen.
 <p>
 Alternativ kannst du auch eine Sicherungskopie aller Daten und Einstellungen machen (siehe <a href="#datensicherung">Wie sichere ich meine Daten und Einstellungen?</a>).
 </p>
