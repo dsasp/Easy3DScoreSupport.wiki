@@ -563,8 +563,8 @@ The file needs to be on your iPhone or on your iCloud drive. You may receive the
 
 <h2 id="backup_courses">How to backup courses?</h2>
 <p>
-<b>Use the share functionality to backup your courses.</b>
-Follow instructions in section <a href="share_courses">Sharing courses</a>. Ensure to select 'Save to Files' in sharing dialog, and choose a folder on iCloud Drive. You can optionally change the default filename before saving. 
+Use the share functionality to backup your courses.
+Follow instructions in section <a href="#share_courses">Sharing courses</a>. Ensure to select 'Save to Files' in sharing dialog, and choose a folder on iCloud Drive. You can optionally change the default filename before saving. 
 Use the Import function to restore courses from iCloud Drive on current or on a new device.
 </p>
 
