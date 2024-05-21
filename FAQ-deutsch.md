@@ -498,7 +498,7 @@ Parcours können entweder vom Startbildschirm oder in der Auswahlliste beim Star
 </ul>
 <p>
 Der Parcoursname muß eingetragen werden. Die anderen Felder sind optional. Das Anlegen von Zielen im Parcours ist in Abschnitt
-<a href="parcours_ziele">Wie kann ich Zielinformation zu einem Parcours hinzufügen?</a> beschrieben.
+<a href="#parcours_ziele">Wie kann ich Zielinformation zu einem Parcours hinzufügen?</a> beschrieben.
 </p>
 
 
