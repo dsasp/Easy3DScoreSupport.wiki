@@ -498,7 +498,8 @@ beim Start einer neuen Runde angelegt werden.
 <li>Sichern sichert deine Eingaben, Abbrechen verwirft die Änderungen</li>
 </ul>
 <p>
-Der Parcoursname muß eingetragen werden. Die anderen Felder sind optional.
+Der Parcoursname muß eingetragen werden. Die anderen Felder sind optional. Siehe auch
+<a href="parcours_ziele">Wie kann ich Zielinformation zu einem Parcours hinzufügen?</a>.
 <b>Ein Parcours ist nicht erforderlich um eine Runde zu beginnen.</b>
 </p>
 
