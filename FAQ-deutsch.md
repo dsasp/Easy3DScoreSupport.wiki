@@ -660,6 +660,10 @@ Die App erlaubt es neue Wertungsarten hinzuzufügen. Dabei kannst du alle Parame
 <b>Verwende die Teilen Funktion ( siehe <a href="#wertung_teilen">Teilen von Wertungsarten</a> ) um eine Sicherungskopie der von Dir erstellten oder angepassten Wertungsarten zu erstellen.</b>
 Folge den Anweisungen, wähle beim Teilen 'In Dateien sichern'. Wähle iCloud Drive als Speicherort. Du kannst ggfs. den Namen der Datei vor dem Speichern anpassen. Mit der Importieren-Funktion kannst die gesicherten Daten dann auf dem aktuellen, oder einem anderen Gerät vom iCloud Drive wiederherstellen.
 </p>
+<p>
+Alternativ kannst du auch eine Sicherungskopie aller Daten und Einstellungen machen (siehe <a href="#datensicherung">Wie sichere ich meine Daten und Einstellungen?</a>).
+</p>
+
 
 <h2 id="wertung_löschen">Kann ich Wertungsarten löschen?</h2>
 <p>
