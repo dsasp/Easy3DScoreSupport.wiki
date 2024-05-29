@@ -179,7 +179,7 @@ Die Standardeinstellung ist 'nicht aktiviert'.
 
 <h4 id="sonderwertung">Sonderwertung</h4>
 <p>
-Sonderwertung erlaubt die Eingabe beliebiger, positiver Wertungen für bis zu 3 Pfeile. 
+Sonderwertung erlaubt die Eingabe beliebiger Wertungen für bis zu 3 Pfeile. 
 Das ermöglicht die Wertung von Zielen welche nicht in das normale Wertungsschema für die Runde passen. 
 <b>Die Option ist nur während einer Runde verfügbar</b> und gilt jeweils für das aktuelle Ziel. 
 Du kannst Sonderwertungen für mehrere Ziele verwenden, musst dies aber pro Ziel aktivieren.
