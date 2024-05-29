@@ -167,4 +167,7 @@ Folgenden Information wird zur Bearbeitung eines Fehlers benötigt:
   - Sonderwertungen
 - v1.9.4
   - interne Verbesserungen, häufig gestellte Fragen überarbeitet
+- v1.9.5
+  - Fehler bei Sprachansage für Sonderwertung behoben
+  - Unterstützung für negative Sonderwertungen
 
