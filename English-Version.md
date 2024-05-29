@@ -167,3 +167,6 @@ Please put the following information into the email / issue:
   - support special scoring
 - v1.9.4
   - internal improvements, FAQs improved
+- v1.9.5
+  - fix voice announcement for special scores
+  - support negative special scores
