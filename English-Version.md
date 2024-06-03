@@ -170,3 +170,6 @@ Please put the following information into the email / issue:
 - v1.9.5
   - fix voice announcement for special scores
   - support negative special scores
+- v1.9.6
+  - improve event statistics layout
+  - fix issue in pdf report when using special scoring
