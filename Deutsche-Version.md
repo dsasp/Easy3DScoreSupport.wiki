@@ -170,4 +170,6 @@ Folgenden Information wird zur Bearbeitung eines Fehlers benötigt:
 - v1.9.5
   - Fehler bei Sprachansage für Sonderwertung behoben
   - Unterstützung für negative Sonderwertungen
-
+- v1.9.6
+  - verbesserte Darstellung von Runden Ergebnissen/Statistik
+  - Problem für Sonderwertungen im PDF Bericht einer Runde behoben
