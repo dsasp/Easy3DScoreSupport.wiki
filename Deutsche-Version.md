@@ -173,3 +173,5 @@ Folgenden Information wird zur Bearbeitung eines Fehlers benötigt:
 - v1.9.6
   - verbesserte Darstellung von Runden Ergebnissen/Statistik
   - Problem für Sonderwertungen im PDF Bericht einer Runde behoben
+- v1.9.7
+  - Runden beim Verlassen automatisch sichern
