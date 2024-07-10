@@ -268,7 +268,10 @@ Informationen über die Runde und Ergebnisse der Schützen werden angezeigt.
 
 <h2 id="runde_sichern">Wie sichere ich eine Runde?</h2>
 <p>
-Ergebnisse einer Runde werden beim Verlassen automatisch gesichert. Die gesicherten Runden werden lokal auf deinem Gerät gespeichert, und können vom Startbildschirm aus über 'Gesicherte Runde' angezeigt werden. Dort kannst du Runden auch löschen.
+Ergebnisse einer Runde werden beim Verlassen automatisch gesichert. Die gesicherten Runden werden dauerhaft lokal auf deinem Gerät gespeichert, und können vom Startbildschirm aus über 'Gesicherte Runde' angezeigt werden. Dort kannst du Runden auch löschen.
+</p>
+<p>
+<b>Hinweis:</b> Gesicherte Runden werden gelöscht wenn die App von Deinem Gerät entfernt wird. Siehe <a href="#sicherung_ergebnis">Wie erstelle ich eine Sicherungskopie von Runden-Ergebnissen?</a> um eine Sicherungskopie der Runden zu erstellen.
 </p>
 
 <h2 id="gesicherte_runde_aendern">Kann ich eine gesichert Runde noch verändern?</h2>
