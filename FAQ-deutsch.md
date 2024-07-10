@@ -253,29 +253,22 @@ Tippe auf den Namen eines Schützen um detaillierte Ergebnisse zu sehen.
 
 <h2 id="runde_beenden">Wie beende ich die Runde?</h2>
 <p>
-Du kannst eine Runde jederzeit beenden.
+Du kannst eine Runde jederzeit beenden. Runden werden beim Beenden automatisch gesichert.
 </p>
 <p>
 Tippe auf 'Beenden' um die Runde zu verlassen.
 Informationen über die Runde und Ergebnisse der Schützen werden angezeigt.
 </p>
 <ul>
-<li>ändere, falls gewünscht, den Rundennamen vor dem Sichern der Runde</li>
+<li>ändere, falls gewünscht, den Rundennamen</li>
 <li>tippe auf einen Schützen um detaillierte Ergebnisse anzuzeigen</li>
-<li>zum Fortsetzen der Runde auf 'Zurück' tippen</li>
-<li>zum Sichern der Runde auf Sichern tippen, dann 'Beenden'</li>
-<li>zum Verlassen der Runde auf 'Beenden' tippen</li>
+<li>tippe auf '<' oben links um die Runde fortzusetzen</li>
+<li>tippe auf 'Sichern und Beenden'</li>
 </ul>
-<p>
-<b>Beenden der Runde ohne vorher zu sichern löscht alle Daten der Runde.</b> Tippe auf 'Sichern' um die Runde vor dem Verlassen zu sichern, danach nochmal auf 'Beenden' tippen.
-</p>
 
 <h2 id="runde_sichern">Wie sichere ich eine Runde?</h2>
 <p>
-Du kannst die Ergebnisse einer Runde vor dem Verlassen sichern. Die Ergebnisse werden dann lokal auf deinem Gerät gespeichert, und können später analysiert werden. Zum Sichern der Ergebnisse musst du vor dem Verlassen der Runde auf 'Sichern' tippen. Die Ergebnisse erscheinen nach dem Sichern in 'Gesicherte Runden'. Dort kannst Du, falls erforderlich, den Namen der Runde oder ausgewählte Information der Schützen anpassen.
-</p>
-<p>
-Nach dem Sichern der Ergebnisse nochmals auf Beenden tippen um die gesicherte Runde zu verlassen.
+Ergebnisse einer Runde werden beim Verlassen automatisch gesichert. Die gesicherten Runden werden lokal auf deinem Gerät gespeichert, und können vom Startbildschirm aus über 'Gesicherte Runde' angezeigt werden. Dort kannst du Runden auch löschen.
 </p>
 
 <h2 id="gesicherte_runde_aendern">Kann ich eine gesichert Runde noch verändern?</h2>
