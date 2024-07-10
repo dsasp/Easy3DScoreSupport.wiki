@@ -262,8 +262,8 @@ Informationen über die Runde und Ergebnisse der Schützen werden angezeigt.
 <ul>
 <li>ändere, falls gewünscht, den Rundennamen</li>
 <li>tippe auf einen Schützen um detaillierte Ergebnisse anzuzeigen</li>
-<li>tippe auf '<' oben links um die Runde fortzusetzen</li>
-<li>tippe auf 'Sichern und Beenden'</li>
+<li>tippe auf '<' oben links um die Runde fortzusetzen, oder </li>
+<li>tippe auf 'Sichern und Beenden' um die Runde zu sichern und zu beenden</li>
 </ul>
 
 <h2 id="runde_sichern">Wie sichere ich eine Runde?</h2>
