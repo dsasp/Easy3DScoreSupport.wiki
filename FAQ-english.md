@@ -244,27 +244,25 @@ Tap on a row for archer result details.
 
 <h2 id="exit_event">How to exit an event?</h2>
 <p>
-You can exit an event at any time. Tap on 'Exit' to leave the event.
-General event information and archer results are shown.
+You can exit an event at any time. Events are automatically saved to event history on exit.
+<br>Tap on 'Exit' to leave the event, a screen w/ an event summary and archer results is shown.
 </p>
 <ul>
-<li>enter event name (optional) or use default name</li>
+<li>you can change event name before exit (optional) or use default name</li>
 <li>tap on a row to review archer result details (optional)</li>
-<li>tap 'Save' then 'Exit' to save and exit event</li>
-<li>tap 'Exit' to exit w/o saving, you need to confirm exit again if event has not been saved</li>
-<li>to continue event, tap on '< Back' in top left corner</li>
+<li>tap 'Save & Exit' to save and exit event, or</li> 
+<li>tap on '<' in top left corner to continue event</li>
 </ul>
 <p>
-<b>Warning:</b>Leaving the event w/o saving will delete all event data. Use 'Save' button to save event to event history before leaving.
+Events are saved to event history. You can delete events from event history.
 </p>
 
 <h2 id="save_event">Can I save an event?</h2>
 <p>
-You can save event results to event history. Event history is a persistent store for your event results which is kept on your device.
-Saving an event is done on the 'Event Exit' screen. Tap on 'Save' button to save event results to event history.
+Event results are automatically saved to event history when leaving the event. Event history is a persistent store and is located on your device. You can delete event results from event history.
 </p>
 <p>
-Note: event history is deleted when removing the app from your device. See section <a href="#backup_ev">How to backup event history?</a> for backup instructions.
+<b>Warning:</b> event history is deleted when removing the app from your device. See section <a href="#backup_ev">How to backup event history?</a> for backup instructions.
 </p>
 
 <h2 id="update_er">Can I update records in event history?</h2>
