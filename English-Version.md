@@ -173,3 +173,5 @@ Please put the following information into the email / issue:
 - v1.9.6
   - improve event statistics layout
   - fix issue in pdf report when using special scoring
+- v1.9.7
+  - always save event on exit
