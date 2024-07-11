@@ -22,7 +22,6 @@
   <li><a href="#target_nav">How do I move to next/previous target?</a></li>
   <li><a href="#i_results">Can I look at intermediate results during the event?</a></li>
   <li><a href="#exit_event">How to exit an event?</a></li>
-  <li><a href="#save_event">Can I save an event?</a></li>
   <li><a href="#update_er">Can I update records in event history?</a></li>
   <li><a href="#search_eh">Can I search event history?</a></li>
   <li><a href="#share_import_results">How to share/import event results?</a>
@@ -245,25 +244,26 @@ Tap on a row for archer result details.
 <h2 id="exit_event">How to exit an event?</h2>
 <p>
 You can exit an event at any time. Events are automatically saved to event history on exit.
-<br>Tap on 'Exit' to leave the event, a screen w/ an event summary and archer results is shown.
 </p>
+<p>
+Tap on 'Exit' to leave the event, a screen w/ an event summary and archer results is shown. 
+</p>
+On this screen you can
 <ul>
-<li>you can change event name before exit (optional) or use default name</li>
-<li>tap on a row to review archer result details (optional)</li>
-<li>tap 'Save & Exit' to save and exit event, or</li> 
-<li>tap on '<' in top left corner to continue event</li>
+<li>change event name before exit (optional)</li>
+<li>review archer result details (optional)</li>
 </ul>
 <p>
-Events are saved to event history. You can delete events from event history.
+To continue event tap on '<' in top left corner. Tap 'Save & Exit' to save and exit event. 
 </p>
-
-<h2 id="save_event">Can I save an event?</h2>
 <p>
-Event results are automatically saved to event history when leaving the event. Event history is a persistent store and is located on your device. You can delete event results from event history.
+Events are saved to event history. Event history is a persistent store located on your device. 
+Use 'Event History' on the start screen to access saved events.
 </p>
 <p>
 <b>Warning:</b> event history is deleted when removing the app from your device. See section <a href="#backup_ev">How to backup event history?</a> for backup instructions.
 </p>
+
 
 <h2 id="update_er">Can I update records in event history?</h2>
 <p>
