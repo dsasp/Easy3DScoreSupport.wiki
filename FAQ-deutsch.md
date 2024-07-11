@@ -23,7 +23,6 @@
 	<li><a href="#ziel_nav">Wie komme ich zum nächsten/vorherigen Ziel?</a></li>
 	<li><a href="#zwischen_erg">Kann ich Zwischenergebnisse während der Runde anschauen?</a></li>
 	<li><a href="#runde_beenden">Wie beende ich die Runde?</a></li>
-	<li><a href="#runde_sichern">Wie sichere ich eine Runde?</a></li>
         <li><a href="#gesicherte_runde_aendern">Kann ich eine gesichert Runde noch verändern?</a></li>
         <li><a href="#runde_durchsuchen">Kann ich gesicherte Runden durchsuchen?</a></li>
 	<li><a href="#teilen_importieren_ergebnis">Wie teile/importiere ich Ergebnisse einer Runde?</a>
@@ -253,26 +252,28 @@ Tippe auf den Namen eines Schützen um detaillierte Ergebnisse zu sehen.
 
 <h2 id="runde_beenden">Wie beende ich die Runde?</h2>
 <p>
-Du kannst eine Runde jederzeit beenden. Runden werden beim Beenden automatisch gesichert.
+Du kannst eine Runde jederzeit beenden. Runden werden beim Beenden immer gesichert. 
+
 </p>
 <p>
-Tippe auf 'Beenden' um die Runde zu verlassen.
-Informationen über die Runde und Ergebnisse der Schützen werden angezeigt.
+Tippe während einer Runde auf 'Beenden' um die Runde zu verlassen. Es erscheint ein Bildschirm
+mit Information über die Runde und den Ergebnissen der Schützen. Dort kannst Du
 </p>
 <ul>
-<li>ändere, falls gewünscht, den Rundennamen</li>
-<li>tippe auf einen Schützen um detaillierte Ergebnisse anzuzeigen</li>
-<li>tippe auf '<' oben links um die Runde fortzusetzen, oder </li>
-<li>tippe auf 'Sichern und Beenden' um die Runde zu sichern und zu beenden</li>
+<li>den Rundennamen vor dem Sichern anpassen (falls gewünscht)</li>
+<li>detaillierte Ergebnisse der Schützen anzeigen</li>
 </ul>
-
-<h2 id="runde_sichern">Wie sichere ich eine Runde?</h2>
 <p>
-Ergebnisse einer Runde werden beim Verlassen automatisch gesichert. Die gesicherten Runden werden dauerhaft lokal auf deinem Gerät gespeichert, und können vom Startbildschirm aus über 'Gesicherte Runde' angezeigt werden. Dort kannst du Runden auch löschen.
+Falls Du die Runde fortsetzen möchtest links oben auf '<' tippen. Zum endgültigen Verlassen der Runde
+auf 'Sichern und Beenden' tippen. 
+</p>
+<p>
+Gesicherte Runden sind lokal auf deinem Gerät gespeichert, und können vom Startbildschirm aus über 'Gesicherte Runden' wieder angezeigt werden. Dort kannst du nicht benötigte Runden auch löschen.
 </p>
 <p>
 <b>Hinweis:</b> Gesicherte Runden werden gelöscht wenn die App von Deinem Gerät entfernt wird. Siehe <a href="#sicherung_ergebnis">Wie erstelle ich eine Sicherungskopie von Runden-Ergebnissen?</a> um eine Sicherungskopie der Runden zu erstellen.
 </p>
+
 
 <h2 id="gesicherte_runde_aendern">Kann ich eine gesichert Runde noch verändern?</h2>
 <p>
