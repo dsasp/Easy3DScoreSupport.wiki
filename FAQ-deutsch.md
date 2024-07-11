@@ -268,7 +268,7 @@ Falls Du die Runde fortsetzen möchtest links oben auf '<' tippen. Zum endgülti
 auf 'Sichern und Beenden' tippen. 
 </p>
 <p>
-Gesicherte Runden sind lokal auf deinem Gerät gespeichert, und können vom Startbildschirm aus über 'Gesicherte Runden' wieder angezeigt werden. Dort kannst du nicht benötigte Runden auch löschen.
+Gesicherte Runden sind lokal auf deinem Gerät gespeichert, und können vom Startbildschirm aus über 'Gesicherte Runden' wieder angezeigt werden. Dort kannst Du nicht benötigte Runden auch löschen.
 </p>
 <p>
 <b>Hinweis:</b> Gesicherte Runden werden gelöscht wenn die App von Deinem Gerät entfernt wird. Siehe <a href="#sicherung_ergebnis">Wie erstelle ich eine Sicherungskopie von Runden-Ergebnissen?</a> um eine Sicherungskopie der Runden zu erstellen.
