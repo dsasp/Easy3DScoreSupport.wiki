@@ -243,7 +243,7 @@ Tap on a row for archer result details.
 
 <h2 id="exit_event">How to exit an event?</h2>
 <p>
-You can exit an event at any time. Events are automatically saved to event history on exit.
+You can exit an event at any time. Events are saved to event history on exit.
 </p>
 <p>
 Tap on 'Exit' to leave the event, a screen w/ an event summary and archer results is shown. 
@@ -257,8 +257,7 @@ On this screen you can
 To continue event tap on '<' in top left corner. Tap 'Save & Exit' to save and exit event. 
 </p>
 <p>
-Events are saved to event history. Event history is a persistent store located on your device. 
-Use 'Event History' on the start screen to access saved events.
+Event history is saved locally on your device and can be displayed from the start screen via 'Event History'. You can also delete events you do not need there.
 </p>
 <p>
 <b>Warning:</b> event history is deleted when removing the app from your device. See section <a href="#backup_ev">How to backup event history?</a> for backup instructions.
