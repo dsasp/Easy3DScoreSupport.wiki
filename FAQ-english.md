@@ -6,7 +6,7 @@
   <li><a href="#where_do_i_get_info">Where do I get info about the app?</a></li>
   <li><a href="#how_to_start_an_event">How to start an event?</a>
     <ul>
-      <li><a href="#extended_event_settings">Extended event settings</a></li>
+      <li><a href="#extended_event_settings">Extended settings</a></li>
           <ul>
       		<li><a href="#accelerated_scoring">Accelerated scoring</a></li>
       		<li><a href="#automatic_target_switch">Automatic target switch</a></li>
@@ -99,7 +99,7 @@ Please see section <a href="#change_def_archer_for_event">Can I change the defau
 Please see section <a href="#preselect_scoring_system">Can I change scoring system pre-selected for new event?</a> for details.
 </p>
 
-<h3 id="extended_event_settings">Event Extended Settings</h3>
+<h3 id="extended_event_settings">Extended Settings</h3>
 <p>
 Extended settings allow to configure certain aspects of app behavior.
 Change extended settings on the 'New Event' screen. Tap on the
