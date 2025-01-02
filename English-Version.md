@@ -1,6 +1,6 @@
 # What is Easy3DScore app?
 
-Easy3DScore is a scoring app for target archery, field archery and 3D archery.
+Easy3DScore is a scoring app for 3D archery, field archery and target archery.
 
 App includes built-in 3D archery scoring systems ( IFAA, IBO, ASA ) and scoring systems for WA, FITA and NFAA target faces.
 Built-in scoring systems can be modified to fit your needs. New scoring systems can be easily added. You can share scoring systems, and import scoring systems shared by others.
