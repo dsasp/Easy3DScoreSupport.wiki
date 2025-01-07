@@ -363,7 +363,9 @@ Die Datei die verschickt wird heisst <b>e3ds_runden.json</b>.
 </p>
 
 <h4 id="teilen_csv">Wertungen im CSV-Format teilen</h4>
-<b>Diese Funktion ist nur in Easy3DScore Pro verfügbar</b>
+<p>
+<b>Hinweis:</b>Diese Funktion ist nur in Easy3DScore Pro verfügbar.
+</p>
 <p>
 Verwende diese Option um Wertungen der Bogenschützen im CSV-Format (comma-separated values) zu exportieren. Die exportierten Daten können in ein Programm für Tabellenkalkulation importiert werden.
 </p>
