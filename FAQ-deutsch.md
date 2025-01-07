@@ -27,7 +27,7 @@
         <li><a href="#runde_durchsuchen">Kann ich gesicherte Runden durchsuchen?</a></li>
 	<li><a href="#teilen_importieren_ergebnis">Wie teile/importiere ich Ergebnisse einer Runde?</a>
 		<ul>
-			<li><a href="#teilen_ergebnis_pdf">Ergebnis Zusammenfassung im PDF Format teilen</a></li>
+			<li><a href="#teilen_ergebnis_pdf">Zusammenfassung einer Runde im PDF Format teilen</a></li>
 			<li><a href="#teilen_ergebnis_voll">Vollständige Runden teilen</a></li>
                         <li><a href="#teilen_csv">Wertungen im CSV-Format teilen</a></li>
 			<li><a href="#importieren_ergebnis">Runden importieren</a></li>
@@ -319,7 +319,7 @@ Nur Ergebnisse die zuvor gesichert wurden können geteilt werden.
 Du hast drei Möglichkeiten Runden Ergebnisse zu teilen. Die Möglichkeiten unterscheiden sich im Format der geteilten Information, und in der Anzahl an Runden Ergebnissen die du gleichzeitig teilen kannst.
 </p>
 
-<h4 id="teilen_ergebnis_pdf">Ergebnis Zusammenfassung im PDF Format teilen</h4>
+<h4 id="teilen_ergebnis_pdf">Zusammenfassung einer Runde im PDF Format teilen</h4>
 <p>
 Das PDF Format ist weit verbreitet, und kann auf den meisten Geräten angezeigt werden.
  Verwende diese Möglichkeit um eine Zusammenfassung der Ergebnisse einer Runde mit Personen zu teilen die Easy3DScore nicht verwenden.
@@ -363,6 +363,7 @@ Die Datei die verschickt wird heisst <b>e3ds_runden.json</b>.
 </p>
 
 <h4 id="teilen_csv">Wertungen im CSV-Format teilen</h4>
+<b>Diese Funktion ist nur in Easy3DScore Pro verfügbar</b>
 <p>
 Verwende diese Option um Wertungen der Bogenschützen im CSV-Format (comma-separated values) zu exportieren. Die exportierten Daten können in ein Programm für Tabellenkalkulation importiert werden.
 </p>
