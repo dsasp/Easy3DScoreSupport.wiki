@@ -28,8 +28,9 @@
     <ul>
      <li><a href="#share_ev">Sharing events</a>
       <ul>
-        <li><a href="#share_ev_pdf">Share event result summary in PDF format</a></li>
-        <li><a href="#share_ev_full">Share full event result information</a></li>
+        <li><a href="#share_ev_pdf">Share event summary in PDF format</a></li>
+        <li><a href="#share_ev_full">Share full event information</a></li>
+        <li><a href="#share_ev_csv">Share archer scores as CSV File</a></li>
       </ul>
      </li>
      <li><a href="#import_ev">Importing events</a></li>
@@ -300,7 +301,7 @@ Sharing event results means you share a file with event data. This can be done v
 You have two options to share event results. The options differ in terms of the data format used, and the number of items you can share at a time. 
 </p>
 
-<h4 id="share_ev_pdf">Share event result summary in PDF format</h4>
+<h4 id="share_ev_pdf">Share event summary in PDF format</h4>
 <p>
 PDF format is widely supported, and can be viewed on most devices. Use this option to share a summary with people who do not use Easy3DScore. PDF format is also useful to save a summary in a printable format. Please note, you cannot import PDF summary into the app, and you can share only one event summary at a time.
 </p>
@@ -316,15 +317,16 @@ PDF format is widely supported, and can be viewed on most devices. Use this opti
 The file being shared is named <b>e3ds_event_<i>date</i>.json</b>, where <i>date</i> is the event date.
 </p>
 
-<h4 id="share_ev_full">Share full event result information</h4>
+<h4 id="share_ev_full">Share full event information</h4>
 <p>
-Use this option to share event result(s) with people using Easy3DScore app. The shared file can be imported into the app, or serve as backup of your events. You need to import shared file into Easy3DScore to display its content. You can share one or multiple events at a time.
+Use this option to share full event data with people using Easy3DScore app. The shared file can be imported into the app, or serve as backup of your events. You need to import shared file into Easy3DScore to display its content. You can share one or multiple events at a time.
 </p>
 <ul>
 <li>go to the start screen</li>
 <li>tap on 'Event History', a list of event records is show. List is sorted by date, newest event is at the top of the list.</li>
 <li>tap on 'Share', a selection list is shown</li>
 <li>select item(s) by tapping on a row</li> 
+<li>select sharing option 'Event dataset' by tapping on it</li>
 <li>tap 'Share', the standard iOS share dialog opens</li>
 <li>choose how you want to share the file</li>
 <li>iOS sharing dialog closes when done</li>
@@ -333,6 +335,29 @@ Use this option to share event result(s) with people using Easy3DScore app. The 
 The file being shared is named <b>e3ds_events.json</b>.
 </p>
 <p>
+
+<h4 id="share_ev_csv">Share archer scores as CSV File</h4>
+<p>
+<b>Note: </b>Function is available in Easy3DScore Pro only.
+</p>
+<p>
+Use this option to export archer scores as comma-separated value (CSV). The exported file can be imported into a spreadsheet app for further processing. You can share scores for one or multiple events at a time.
+</p>
+<ul>
+<li>go to the start screen</li>
+<li>tap on 'Event History', a list of event records is show. List is sorted by date, newest event is at the top of the list.</li>
+<li>tap on 'Share', a selection list is shown</li>
+<li>select item(s) by tapping on a row</li> 
+<li>select sharing option 'Archer scores' by tapping on it</li>
+<li>tap 'Share', the standard iOS share dialog opens</li>
+<li>choose how you want to share the file</li>
+<li>iOS sharing dialog closes when done</li>
+</ul>
+<p>
+The file being shared is named <b>e3ds_scores.csv</b>.
+</p>
+<p>
+
 
 <h3 id="import_ev">Importing events</h3>
 <p>
