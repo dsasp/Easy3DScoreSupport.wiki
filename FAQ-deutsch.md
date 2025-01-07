@@ -30,7 +30,7 @@
 			<li><a href="#teilen_ergebnis_pdf">Ergebnis Zusammenfassung im PDF Format teilen</a></li>
 			<li><a href="#teilen_ergebnis_voll">Vollständige Runden teilen</a></li>
                         <li><a href="#teilen_csv">Wertungen im CSV-Format teilen</a></li>
-			<li><a href="#importieren_ergebnis">Ergebnisse von Runden importieren</a></li>
+			<li><a href="#importieren_ergebnis">Runden importieren</a></li>
 		</ul>
 	</li>
 	<li><a href="#sicherung_ergebnis">Wie erstelle ich eine Sicherungskopie von Runden-Ergebnissen?</a></li>
@@ -384,23 +384,21 @@ Die Datei die exportiert wird heisst <b>e3ds_wertungen.csv</b>.
 </p>
 
 
-<h3 id="importieren_ergebnis">Ergebnisse von Runden importieren</h3>
+<h3 id="importieren_ergebnis">Runden importieren</h3>
 <p>
-Runden Ergebnisse importieren bedeutet eine Datei mit Ergebnis-Daten in die App zu importieren. Die Datei muß sich auf deinem iPhone oder auf deinem iCloud Drive befinden. Du kannst die Datei über eine Messenger App, E-Mail oder andere Wege erhalten. Speichere die Datei auf deinem iPhone oder deinem iCloud Drive. Die Dateiendung '.json' muß erhalten bleiben. Merke dir wo du die Datei gespeichert hast und wie sie heisst. Du benötigst diese Information im nächsten Schritt.
+Runden importieren bedeutet eine Datei mit vollständigen Daten einer oder mehrerer Runden in die App zu importieren. Die Datei muß sich auf deinem iPhone oder auf deinem iCloud Drive befinden. Du kannst die Datei über eine Messenger App, E-Mail oder andere Wege erhalten. Speichere die Datei auf deinem iPhone oder deinem iCloud Drive. Die Dateiendung '.json' muß erhalten bleiben. Merke dir wo du die Datei gespeichert hast und wie sie heisst. Du benötigst diese Information im nächsten Schritt.
 </p>
 <ul>
 <li>gehe zum Startbildschirm</li>
 <li>tippe auf 'Gesicherte Runden', die Liste der Runden erscheint</li>
-<li>tippe auf 'Bearbeiten', eine Auswahlliste erscheint</li>
-<li>stelle sicher das nichts ausgewählt ist</li>
 <li>tippe auf 'Importieren', der Bildschirm für den Import erscheint</li>
 <li>tippe auf das Order Symbol um eine Datei zu wählen, die iOS App 'Dateien' erscheint</li> 
-<li>navigiere zu der Datei mit den Daten und tippe darauf</li>
+<li>navigiere zu der Datei mit den Runden-Daten und tippe darauf</li>
 <li>Daten aus der Datei werden angezeigt, das verschafft Dir einen Überblick was importiert wird</li>
 <li>tippe auf 'Importieren' um die Daten in die App zu importieren</li>
 </ul>
 <p>
-<b>Import ersetzt niemals bereits vorhandene Runden Ergebnisse.</b> Es werden immer neue Runden Ergebnisse angelegt. Importierte Runden Ergebnisse bekommen (*) an den Namen angehängt. Das kannst du später ändern. 
+<b>Import ersetzt niemals bereits vorhandene gesicherte Runden.</b> Es werden neue Runden angelegt. Importierte Runden bekommen (*) an den Namen angehängt. Das kannst du später ändern. 
 </p>
 
 <h2 id="sicherung_ergebnis">Wie erstelle ich eine Sicherungskopie von Runden-Ergebnissen?</h2>
