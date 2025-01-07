@@ -298,7 +298,7 @@ You can share event results from event history, or import event results into eve
 Sharing event results means you share a file with event data. This can be done via messenger app, email or by any other means available for sharing information on your iPhone.
 </p>
 <p>
-You have two options to share event results. The options differ in terms of the data format used, and the number of items you can share at a time. 
+You have three options to share event results. The options differ in terms of the data format used, and the number of items you can share at a time. 
 </p>
 
 <h4 id="share_ev_pdf">Share event summary in PDF format</h4>
@@ -307,7 +307,7 @@ PDF format is widely supported, and can be viewed on most devices. Use this opti
 </p>
 <ul>
 <li>go to the start screen</li>
-<li>tap on 'Event History', a list of event records is show. List is sorted by date, newest event is at the top of the list.</li>
+<li>tap on 'Event History', a list of event records is show.</li>
 <li>tap on a row, event details are shown</li>
 <li>tap 'Share', the standard iOS share dialog opens</li>
 <li>choose how you want to share the file</li>
@@ -319,14 +319,14 @@ The file being shared is named <b>e3ds_event_<i>date</i>.json</b>, where <i>date
 
 <h4 id="share_ev_full">Share full event information</h4>
 <p>
-Use this option to share full event data with people using Easy3DScore app. The shared file can be imported into the app, or serve as backup of your events. You need to import shared file into Easy3DScore to display its content. You can share one or multiple events at a time.
+Use this option to share full event data with people using Easy3DScore app. The shared file can be imported into the app, or serve as backup of your events. You can share one or multiple events at a time.
 </p>
 <ul>
 <li>go to the start screen</li>
 <li>tap on 'Event History', a list of event records is show. List is sorted by date, newest event is at the top of the list.</li>
 <li>tap on 'Share', a selection list is shown</li>
 <li>select item(s) by tapping on a row</li> 
-<li>select sharing option 'Event dataset' by tapping on it</li>
+<li>choose sharing option 'Event dataset' by tapping on it</li>
 <li>tap 'Share', the standard iOS share dialog opens</li>
 <li>choose how you want to share the file</li>
 <li>iOS sharing dialog closes when done</li>
@@ -341,14 +341,14 @@ The file being shared is named <b>e3ds_events.json</b>.
 <b>Note: </b>Function is available in Easy3DScore Pro only.
 </p>
 <p>
-Use this option to export archer scores as comma-separated value (CSV). The exported file can be imported into a spreadsheet app for further processing. You can share scores for one or multiple events at a time.
+Use this option to export archer scores as comma-separated values (CSV). The exported file can be imported into a spreadsheet app for further processing. You can share scores for one or multiple events at a time.
 </p>
 <ul>
 <li>go to the start screen</li>
 <li>tap on 'Event History', a list of event records is show. List is sorted by date, newest event is at the top of the list.</li>
 <li>tap on 'Share', a selection list is shown</li>
 <li>select item(s) by tapping on a row</li> 
-<li>select sharing option 'Archer scores' by tapping on it</li>
+<li>choose sharing option 'Archer scores' by tapping on it</li>
 <li>tap 'Share', the standard iOS share dialog opens</li>
 <li>choose how you want to share the file</li>
 <li>iOS sharing dialog closes when done</li>
