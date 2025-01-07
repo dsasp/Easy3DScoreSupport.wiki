@@ -29,6 +29,7 @@
 		<ul>
 			<li><a href="#teilen_ergebnis_pdf">Ergebnis Zusammenfassung im PDF Format teilen</a></li>
 			<li><a href="#teilen_ergebnis_voll">Vollständige Ergebnisse teilen</a></li>
+                        <li><a href="#teilen_csv">Wertungen im CSV-Format teilen</a></li>
 			<li><a href="#importieren_ergebnis">Ergebnisse von Runden importieren</a></li>
 		</ul>
 	</li>
@@ -315,7 +316,7 @@ Nur Ergebnisse die zuvor gesichert wurden können geteilt werden.
 </p>
 
 <p>
-Du hast zwei Möglichkeiten Runden Ergebnisse zu teilen. Die beiden Möglichkeiten unterscheiden sich im Format der geteilten Information, und in der Anzahl an Runden Ergebnissen die du gleichzeitig teilen kannst.
+Du hast drei Möglichkeiten Runden Ergebnisse zu teilen. Die Möglichkeiten unterscheiden sich im Format der geteilten Information, und in der Anzahl an Runden Ergebnissen die du gleichzeitig teilen kannst.
 </p>
 
 <h4 id="teilen_ergebnis_pdf">Ergebnis Zusammenfassung im PDF Format teilen</h4>
@@ -340,24 +341,46 @@ Bitte beachten, eine Zusammenfassung im PDF Format kann nicht in die App importi
 Die Datei die verschickt wird heisst <b>e3ds_runde_<i>datum</i>.json</b>, wobei <i>datum</i> das Datum der Runde ist.
 </p>
 
-<h4 id="teilen_ergebnis_voll">Vollständige Ergebnisse teilen</h4>
+<h4 id="teilen_ergebnis_voll">Vollständige Runde teilen</h4>
 <p>
-Verwende diese Option um vollständige Runden Ergebnisse mit Personen zu teilen die Easy3DScore verwenden. Die Daten können in die App importiert werden, und sind dann unter Gesicherte Runden zu sehen. Die geteilte Datei kann auch als Sicherungskopie Deiner Ergebnisse dienen.
+Verwende diese Option um vollständige Runden-Daten mit Personen zu teilen die Easy3DScore verwenden. Die Daten können in die App importiert werden, und sind dann unter Gesicherte Runden zu sehen. Die geteilte Datei kann auch als Sicherungskopie Deiner Runden dienen.
 </p>
 <p>
 Bitte beachten, die so geteilten Daten können ohne die Easy3DScore App nicht angezeigt werden. Du kannst das Ergebnis einer, oder mehrere Runden gleichzeitig teilen. Teile Ergebnisse im PDF Format (s.o.) wenn Du diese an Personen, die Easy3DScore nicht verwenden, schicken möchtest. 
 </p>
 <ul>
 <li>gehe zum Startbildschirm</li>
-<li>tippe auf Gesicherte Runden, die Liste der Runden erscheint. Die Liste ist nach Datum sortiert, die neueste Runde ist oben.</li>
-<li>tippe auf Bearbeiten, eine Auswahliste erscheint</li>
-<li>wähle einen oder mehrere Einträge durch tippen die Zeile</li> 
+<li>tippe auf Gesicherte Runden, die Liste der Runden erscheint.</li>
+<li>tippe auf Teilen, eine Auswahlliste erscheint</li>
+<li>wähle einen oder mehrere Einträge durch tippen auf die Zeile</li> 
+<li>wähle das Exportformat 'Vollständige Runde'</li>
 <li>tippe auf 'Teilen', die Standard iOS App zum Teilen von Daten öffnet sich</li>
 <li>wähle wie Du die Datei verschicken, oder speichern, möchtest</li>
 <li>die Teilen App schliesst sich</li>
 </ul>
 <p>
 Die Datei die verschickt wird heisst <b>e3ds_runden.json</b>.
+</p>
+
+<h4 id="teilen_csv">Wertungen im CSV-Format teilen</h4>
+<p>
+Verwende diese Option um Wertungen der Bogenschützen im CSV-Format (comma-separated values) zu exportieren. Die exportierten Daten können in ein Programm für Tabellenkalkulation importiert werden.
+</p>
+<p>
+Du kannst Wertungen einer, oder mehrere Runden gleichzeitig teilen. 
+</p>
+<ul>
+<li>gehe zum Startbildschirm</li>
+<li>tippe auf Gesicherte Runden, die Liste der Runden erscheint.</li>
+<li>tippe auf Teilen, eine Auswahlliste erscheint</li>
+<li>wähle einen oder mehrere Einträge durch tippen auf die Zeile</li> 
+<li>wähle das Exportformat 'Wertungen'</li>
+<li>tippe auf 'Teilen', die Standard iOS App zum Teilen von Daten öffnet sich</li>
+<li>wähle wie Du die Datei verschicken, oder speichern, möchtest</li>
+<li>die Teilen App schliesst sich</li>
+</ul>
+<p>
+Die Datei die exportiert wird heisst <b>e3ds_wertungen.csv</b>.
 </p>
 
 
