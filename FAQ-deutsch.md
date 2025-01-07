@@ -51,7 +51,6 @@
 	<li><a href="#wertung_zuruecksetzen">Kann ich die Wertungsarten zurücksetzen?</a></li>
 	<li><a href="#datensicherung">Wie sichere ich meine Daten und Einstellungen?</a></li>
 	<li><a href="#datensicherung_wiederherstellen">Wie kann ich gesicherte Daten und Einstellungen wiederherstellen?</a></li>
-	<li><a href="#spende">Kann ich die App-Entwicklung durch eine Spende unterstützen?</a></li>
 	<li><a href="#datenschutz">Was ist mit Datenschutz?</a></li>
 </ul>
 </div>
@@ -791,18 +790,6 @@ Die Datei muss die Endung '.json' haben.
 <b>Achtung: Beim Wiederherstellen einer Sicherung werden allen vorhandenen Daten und Einstellungen überschrieben!</b>
 </p>
 
-
-
-<h2 id="spende">Kann ich die App-Entwicklung durch eine Spende unterstützen?</h2>
-<p>
-Die App ist kostenlos ohne funktionale Einschränkungen im App Store verfügbar. Wenn Dir die App gefällt kannst Du etwas spenden um die Entwicklungsarbeit zu unterstützen. 
-<ul>
-<li>Gehe zum Startbildschirm und tippe auf 'Spenden'.</li>
-<li>Wähle einen Spendenbetrag</li>
-<li>Bestätige den In-App-Kauf</li>
-</ul>
-Die App zeigt von Zeit zu Zeit einen Hinweis mit der Bitte um eine Spende zur Unterstützung der App-Entwicklung. Der Zeitpunkt hängt von der Nutzung der App ab. Wähle 'Spenden' wenn du spenden möchtest, wähle 'Später erinnern' um den Hinweis zu schliessen. Nach einer Spende erscheint der Hinweis nicht mehr.
-</p>
 
 <h2 id="fragen">Ich habe noch Fragen zur App. Wo bekomme ich Antworten?</h2>
 <p>
