@@ -28,7 +28,7 @@
 	<li><a href="#teilen_importieren_ergebnis">Wie teile/importiere ich Ergebnisse einer Runde?</a>
 		<ul>
 			<li><a href="#teilen_ergebnis_pdf">Ergebnis Zusammenfassung im PDF Format teilen</a></li>
-			<li><a href="#teilen_ergebnis_voll">Vollständige Ergebnisse teilen</a></li>
+			<li><a href="#teilen_ergebnis_voll">Vollständige Runden teilen</a></li>
                         <li><a href="#teilen_csv">Wertungen im CSV-Format teilen</a></li>
 			<li><a href="#importieren_ergebnis">Ergebnisse von Runden importieren</a></li>
 		</ul>
@@ -341,7 +341,7 @@ Bitte beachten, eine Zusammenfassung im PDF Format kann nicht in die App importi
 Die Datei die verschickt wird heisst <b>e3ds_runde_<i>datum</i>.json</b>, wobei <i>datum</i> das Datum der Runde ist.
 </p>
 
-<h4 id="teilen_ergebnis_voll">Vollständige Runde teilen</h4>
+<h4 id="teilen_ergebnis_voll">Vollständige Runden teilen</h4>
 <p>
 Verwende diese Option um vollständige Runden-Daten mit Personen zu teilen die Easy3DScore verwenden. Die Daten können in die App importiert werden, und sind dann unter Gesicherte Runden zu sehen. Die geteilte Datei kann auch als Sicherungskopie Deiner Runden dienen.
 </p>
