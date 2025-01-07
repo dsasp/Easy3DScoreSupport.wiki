@@ -175,3 +175,7 @@ Folgenden Information wird zur Bearbeitung eines Fehlers benötigt:
   - Problem für Sonderwertungen im PDF Bericht einer Runde behoben
 - v1.9.7
   - Runden beim Verlassen automatisch sichern
+- v2.0.0
+  - Die kostenlose Version hat jetzt Einschränkungen. Easy3DScore Pro ist als In-app Kauf verfügbar und hebt alle Einschränkungen auf.
+  - Unterstützung für den Export von Wertungen im CSV-Format (comma-separated values) - nur in Easy3DScore Pro
+  - Fehlerbehebungen und kleinere Anpassungen der Benutzeroberfläche
