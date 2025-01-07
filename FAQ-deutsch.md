@@ -338,7 +338,7 @@ Bitte beachten, eine Zusammenfassung im PDF Format kann nicht in die App importi
 <li>die Teilen App schliesst sich</li>
 </ul>
 <p>
-Die Datei die verschickt wird heisst <b>e3ds_runde_<i>datum</i>.json</b>, wobei <i>datum</i> das Datum der Runde ist.
+Die Datei die verschickt wird heisst <b>e3ds_runde_<i>datum</i>.pdf</b>, wobei <i>datum</i> das Datum der Runde ist.
 </p>
 
 <h4 id="teilen_ergebnis_voll">Vollständige Runden teilen</h4>
