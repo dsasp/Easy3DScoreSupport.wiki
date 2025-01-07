@@ -59,7 +59,6 @@
   <li><a href="#restore_scoring_systems">Can I restore built-in scoring systems?</a></li>
   <li><a href="#backup">How do I create a backup of my app data and settings?</a></li>
   <li><a href="#restore">How do I restore a backup of my app data and settings?</a></li>
-  <li><a href="#donate">How can I donate to support development?</a></li>
   <li><a href="#more">More questions?</a></li>
 </ul>
 
@@ -767,19 +766,6 @@ The backup file needs to be on your iPhone or on your iCloud drive. Ensure file 
 <b>Warning: restoring a backup will replace current app data and settings!</b>
 </p>
 
-
-<h2 id="donate">How can I donate to support development?</h2>
-<p>
-The app is available for free, but app development requires significant time and resources. Please support app development with a donation.
-</p>
-<ul>
-<li>go to the start screen, tap on 'Donate'</li>
-<li>tap on the amount you want to donate</li>
-<li>confirm in-app-purchase</li>
-</ul>
-<p>
-Note: App does display a dialog asking for a donation from time-to-time. Select 'Donate' to donate, select 'Remind me later' to close the dialog. A donation does prevent the dialog from showing again. 
-</p>
 
 <h2 id="more">More questions?</h2>
 <p>
