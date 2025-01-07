@@ -314,7 +314,7 @@ PDF format is widely supported, and can be viewed on most devices. Use this opti
 <li>iOS sharing dialog closes when done</li>
 </ul>
 <p>
-The file being shared is named <b>e3ds_event_<i>date</i>.json</b>, where <i>date</i> is the event date.
+The file being shared is named <b>e3ds_event_<i>date</i>.pdf</b>, where <i>date</i> is the event date.
 </p>
 
 <h4 id="share_ev_full">Share full event information</h4>
