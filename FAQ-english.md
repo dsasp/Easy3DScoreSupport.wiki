@@ -770,7 +770,7 @@ It is strongly recommended you <b>do not keep the backup file on your device</b>
 <li>tap Save, the sharing dialog closes</li>
 </ul>
 <p>
-The backup file is named <b>e3ds_backup_yyyymmdd.json</b>, where yyyymmdd ist the date when the backup was made. You can change the file name. Do not change '.json' file extension.
+The backup file is named <b>e3ds_backup__date_</b>, where _date_ ist the date when the backup was made. You can change the file name. Do not change '.json' file extension.
 </p>
 
 <h2 id="restore">How do I restore a backup of my app data and settings?</h2>
