@@ -792,7 +792,7 @@ Du kannst eine Sicherungskopie aller Daten und Einstellungen als Datei erstellen
 <li>tippe auf Sichern, der Teilen Dialog schliesst sich</li>
 </ul>
 <p>
-Die Datei mit der Sicherungskopie heisst <b>e3ds_backup.json</b>. Du kannst den Namen der Datei ändern, die Dateiendung '.json' darf nicht geändert werden.
+Die Datei mit der Sicherungskopie heisst <b>e3ds_backup-yyyy-mm-dd.json</b>, wobei 'yyyy-mm-dd' das Datum des Backups ist. Du kannst den Namen der Datei ändern, die Dateiendung '.json' darf nicht geändert werden.
 </p>
 
 <h2 id="datensicherung_wiederherstellen">Wie kann ich gesicherte Daten und Einstellungen wiederherstellen?</h2>
