@@ -176,6 +176,6 @@ Please put the following information into the email / issue:
 - v1.9.7
   - always save event on exit
 - v2.0.0
-  - Easy3DScore free version has some limitations. Easy3DScore Pro is available as in-app purchase and offers full functionality w/o limitations.
+  - Easy3DScore free version now has limitations. Easy3DScore Pro offers full functionality and is available as in-app purchase.
   - Support for export of archer scores as comma-separated values (CSV) - Easy3DScore Pro only
   - bug fixes and minor updates of user interface
