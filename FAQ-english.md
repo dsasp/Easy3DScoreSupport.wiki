@@ -626,16 +626,9 @@ modify scoring system name and description.
 <li>tap 'Save' to save your updates, Cancel to discard changes.</li>
 </ul>
 
-<p>
-<b>Hint:</b> In case a new version of the app includes new/updated scoring systems (see version info in App Store), you will
-not be able to use them if you updated/delete existing or created new scoring systems. The app maintains your changes and you can continue to
-use them. However, if you want to use latest scoring systems shipped, you have to reset to built-in scoring systems (see below).
-Your changes will be lost on reset. Ensure to save your changes and import them after reset.
-</p>
-
 <h2 id="create_scoring_system">How do I create a new scoring system?</h2>
 <p>
-App supports adding new scoring systems. These can be configured to your needs.
+App supports adding new scoring systems. These can be configured to your needs. There are two types of scoring systems. Scoring systems for 3D archery and scoring systems for target archery.
 </p>
 
 <ul>
