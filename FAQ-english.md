@@ -640,15 +640,17 @@ App supports adding new scoring systems. These can be configured to your needs. 
 <li>Description: short description of scoring system, description is optional</li>
 <li>Select archery type. Depending on your choice you need to enter different data.</li>
 </ul>
+</ul>
+<li>For 3D archery enter</li>
 <ul>
 <li>No. scoring areas: sets the no. of scoring areas on a target, default is 2</li>
 <li>No. arrows per end: sets the no. of arrows consecutively shot on a target, default is 1</li>
 <li>Stop on first hit: stop shooting after first hit, or shoot full no. of arrows set above. Default is 'shoot all arrows'</li>
 <li>Allow negative score: enables use of negative arrow scores. Default is off</li>
-</ul>
 <li>ensure to check above settings before moving on to next step (no. of arrows/scoring areas cannot be changed later on)</li>
 <li>tap on 'Add scores', the screen to set scores for arrows by scoring areas is shown</li>
 <li>enter names of the scoring areas and respective scores</li>
+</ul>
 <li>tap 'Save' to save new scoring system, tap Discard to discard changes</li>
 </ul>
 
