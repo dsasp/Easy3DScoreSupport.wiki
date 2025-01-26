@@ -490,11 +490,11 @@ Du brauchst nicht unbedingt einen Parcours um eine Runde zu starten. Runden kön
 Ein Parcours kann nur für 3D Runden verwendet werden. 
 </p>
 <p>
-Ein Parcours kann aber zusätzliche, nützliche Information welche in der Runde verwendet wird enthalten. Der Name des Parcours wird z.B. mit den Ergebnissen gespeichert wenn du die Runde sicherst. Damit kannst du später nachvollziehen wo die Runde war. Andere Information, z.B. Zielentfernung, wird für die Trefferauswertung der Runde verwendet.
+Ein Parcours enthält Information welche in der Runde verwendet wird. Der Name des Parcours wird z.B. mit den Ergebnissen gespeichert wenn du die Runde sicherst. Damit kannst du später nachvollziehen wo die Runde war. Andere Information, z.B. Zielentfernung für jedes Ziel, wird für die Trefferauswertung der Runde verwendet.
 </p>
 <p>
 Ein Parcours kann Information zu Zielen enthalten. Zielinformation besteht aus einer Ziel-Beschreibung (z.B. Hirsch), der Entfernung und Notizen. 
-Die Beschreibung wird automatisch während der Runde auf dem Bildschirm für die Treffereingabe angezeigt. Durch tippen auf 'Ziel #' kann die Zielinformation komplett angezeigt und bearbeitet werden. Damit kannst Du Zielinformation auch während der Runde bearbeiten. Voraussetzung ist, dass ein Parcours für die Runde ausgewählt wurde. Zielentfernung, sofern vorhanden, wird in das Ergebnis der Runde übernommen. Sind Entfernungen angegeben erfolgt eine zusätzliche Auswertung der Treffer nach Entfernung.
+Die Beschreibung wird automatisch während einer 3D Runde auf dem Bildschirm für die Treffereingabe angezeigt. Durch tippen auf 'Ziel #' kann die Zielinformation komplett angezeigt und bearbeitet werden. Damit kannst Du Zielinformation auch während der Runde bearbeiten. Voraussetzung ist, dass ein Parcours für die Runde ausgewählt wurde. Zielentfernung, sofern vorhanden, wird in das Ergebnis der Runde übernommen. Sind Entfernungen angegeben erfolgt eine zusätzliche Auswertung der Treffer nach Entfernung.
 </p>
 <p>
 Hilfe zum definieren von Zielinformation findest du weiter unten.
@@ -506,7 +506,7 @@ Erstelle einen Parcours mit Zielinformation und teile ihn mit Freunden. Diese k�
 
 <h2 id="parcours_anlegen">Wie lege ich einen Parcours an?</h2>
 <p>
-Parcours können entweder vom Startbildschirm oder in der Auswahlliste beim Start einer neuen Runde angelegt werden. 
+Parcours können entweder vom Startbildschirm oder in der Auswahlliste beim Start einer neuen 3D Runde angelegt werden. 
 </p>
 <ul>
 <li>gehe zum Startbildschirm und tippe auf 'Parcours', die Liste der Parcours erscheint</li>
