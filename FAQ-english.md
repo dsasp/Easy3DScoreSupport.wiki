@@ -631,7 +631,6 @@ modify scoring system name and description.
 App supports adding new scoring systems. These can be configured to your needs. There are two types of scoring systems. Scoring systems for 3D archery and scoring systems for target archery.
 </p>
 
-<ul>
 <li>go to the start screen, tap on 'Scoring', existing scoring systems are shown</li>
 <li>tap on 'New', the screen to configure a new scoring system is shown</li>
 <li>fill-in the following fields in the upper part of the screen</li>
@@ -639,7 +638,6 @@ App supports adding new scoring systems. These can be configured to your needs. 
 <li>Name: name of the scoring system, name is required</li>
 <li>Description: short description of scoring system, description is optional</li>
 <li>Select archery type. Depending on your choice you need to enter different data.</li>
-</ul>
 </ul>
 <li>For 3D archery enter</li>
 <ul>
