@@ -11,8 +11,6 @@ You can create courses for use with 3D archery in the app. Course data includes 
 
 App supports backup of all app data and settings to a file. Backup files can be restored on current or new device.
 
-App was built with focus on 3D archery but you can also use it for target archery and field archery.
-
 App runs on iOS and iPadOS devices with OS 15.5 or higher, but is optimized for use on iPhones.
 
 No internet connection is needed. FAQs are built-into the app.
