@@ -173,7 +173,7 @@ der Schützen anzuzeigen. Die Standardeinstellung ist 'nicht aktiviert'.
 Aktiviere die Einstellung um auf dem Bildschirm für die Treffereingabe die Zielentfernung zusätzlich zur Zielbeschreibung anzuzeigen.
 Die Anzeige der Zielentfernung erfordert dass Du einen Parcours für die Runde verwendest (siehe Parcours unten). Dieser muss Zielbeschreibung
 und Zielentfernung enthalten. Die Zielbeschreibung wird, sofern vorhanden, immer automatisch angezeigt.
-Die Standardeinstellung ist 'nicht aktiviert'.
+Die Standardeinstellung ist 'nicht aktiviert'. Die Option ist nur für 3D Runden verfügbar.
 </p>
 
 <h4 id="sonderwertung">Sonderwertung</h4>
@@ -182,7 +182,7 @@ Sonderwertung erlaubt die Eingabe beliebiger Wertungen für bis zu 3 Pfeile.
 Das ermöglicht die Wertung von Zielen welche nicht in das normale Wertungsschema für die Runde passen. 
 <b>Die Option ist nur während einer Runde verfügbar</b> und gilt jeweils für das aktuelle Ziel. 
 Du kannst Sonderwertungen für mehrere Ziele verwenden, musst dies aber pro Ziel aktivieren.
-Die Standardeinstellung ist 'nicht aktiviert'.
+Die Standardeinstellung ist 'nicht aktiviert'. Die Option ist nur für 3D Runden verfügbar.
 </p>
 <p>
 Sonderwertung erlaubt beliebige Pfeil-Wertungen, die Wertungen sind keiner Wertungszone zugeordnet,
