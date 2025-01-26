@@ -179,3 +179,6 @@ Folgenden Information wird zur Bearbeitung eines Fehlers benötigt:
   - Die kostenlose Version hat jetzt Einschränkungen. Easy3DScore Pro ist als In-app Kauf verfügbar und hebt alle Einschränkungen auf.
   - Unterstützung für den Export von Wertungen im CSV-Format (comma-separated values) - nur in Easy3DScore Pro
   - Fehlerbehebungen und kleinere Anpassungen der Benutzeroberfläche
+- v2.1.0
+  - Verbessert Unterstützung für Scheibenschießen. Definition von Scheibenauflagen.
+  - Neue vordefinierte Wertungsarten
