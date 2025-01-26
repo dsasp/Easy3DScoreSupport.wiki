@@ -168,7 +168,7 @@ Default for this setting is 'off'.
 Setting controls visibility of target distance on target scoring screen. Switch 'on' to display target distance in addition to target description.
 In order to display target description and target distance, you must use a course which has both, target descriptions and target distances included.
 Target description, if available, is displayed automatically.
-Default for this setting is 'off'. Option is available for 3D archery only. 
+Default for this setting is 'off'. Setting applies to 3D archery only. 
 </p>
 
 <h4 id="special_scoring">Special scoring</h4>
@@ -177,7 +177,7 @@ Special scoring supports entering arbitrary scores for up to 3 arrows. l
 This allows scoring of targets that do not fit into the normal scoring scheme.
 <b>The option is only available during a round</b> and applies to the current target only.
 You can use special scoring for multiple targets but need to explicitly switch it on by target.
-Default for this setting is 'off'. Option is available for 3D archery only. 
+Default for this setting is 'off'. Setting applies to 3D archery only. 
 </p>
 <p>
 Note: Special scoring does allow arbitrary scores, scores are not assigned to scoring zones,
@@ -186,7 +186,7 @@ While this approach provides a lot of flexibility, i.e. does cover a variety of 
 Some event statistics have to be omitted or are incomplete if special scoring is used for some targets in a round.
 </p>
 <p>
-Special scoring is not available if the standard scoring system selected for the round allows more than 3 arrows per target/end.
+Special scoring is not available if the selected 3D scoring system for the round allows more than 3 arrows per target/end. Special scoring is not supported for target archery.
 </p>
 
 <h2 id="how_do_i_track_scores">How do I track scores for a target?</h2>
