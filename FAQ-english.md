@@ -608,8 +608,17 @@ The selection screen does show scoring system name and a short description, but 
 The app supports modifying all built-in scorings systems. Depending on the type of scoring system (3D archery or target archery) you can change different information. You can always 
 modify scoring system name and description., arrow scores by scoring area, and adapt scoring area names.
 </p> 
-<li>For 3D archery scoring systems you can change arrow scores by scoring area and adapt scoring area names.</li>
-<li>For target archery you can change target distance, scoring ring names, scores and color for the scoring rings</li>
+<li>For 3D archery scoring systems you can also change</li>
+<ul>
+<li>scoring area names</li>
+<li>arrow scores by scoring area</li>
+</ul>
+<li>For target archery you can also change</li>
+<ul>
+<li>target distance, tap on Enable to enter a value and distance unit. Tap on Disable if you don't need distance info</li>
+<li>scoring ring names</li>
+<li>scoring ring colors </li>
+</ul>
 <ul>
 <li>go to the start screen, and tap on 'Scoring', scoring systems are shown</li>
 <li>tap on a row to open the details/edit view, then tap 'Edit'</li>
