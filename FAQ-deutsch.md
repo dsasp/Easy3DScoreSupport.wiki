@@ -658,7 +658,7 @@ Beim Anlegen einer Wertungsart musst Du festlegen ob diese für das Scheibenschi
 <ul>
 <li>Name: Name der Wertungsart, ein Name muss eingegeben werden</li>
 <li>Beschreibung: Kurzbeschreibung der Wertungsart, dieses Feld ist optional</li>
-<li>Wähle durch antippen den gewünschten Typ der Wertungsart</li>
+<li>Wähle durch antippen den gewünschten Typ der Wertungsart und gib die entsprechenden Werte an.</li>
 <li>3D Bogenschiessen</li>
 <ul>
 <li>Anzahl Trefferzonen: gibt an wieviele Wertungszonen die Ziele haben, die Voreinstellung ist 2</li>
@@ -666,15 +666,26 @@ Beim Anlegen einer Wertungsart musst Du festlegen ob diese für das Scheibenschi
 <li>Stopp nach erstem Treffer: legt fest ob alle Pfeile oder nur bis zum ersten Treffer geschossen wird. Die Voreinstellung ist 'alle Pfeile werden geschossen'</li>
 <li>Negative Wertung erlauben: ermöglicht die Eingabe negativer Pfeilwertungen. Die Voreinstellung erlaubt keine negativen Wertungen.</li>
 </ul>
+<li>Scheibenschiessen</li>
+<ul>
+<li>Anzahl Wertungsringe</li>
+<li>Anzahl Pfeile pro Passe</li>
+<li>Entfernung zum Ziel. Tippe auf Aktivieren um einen Wert eingeben zu können. Dann kannst du auch die Einheit für die Entfernung auswählen. Tippe auf Deaktivieren wenn du die Werte nicht benötigst.</li>
 </ul>
-<li>überprüfe deine bisherigen Eingaben vor dem nächsten Schritt. Anzahl Pfeile/Wertungszonen können später nicht mehr geändert werden.</li>
+</ul>
+<li>überprüfe deine bisherigen Eingaben vor dem nächsten Schritt. Einige Werte können später nicht mehr geändert werden.</li>
+<li>3D Bogenschießen</li>
+<ul>
 <li>tippe auf 'Pfeilwertungen hinzufügen', der Bereich für die Eingabe der Pfeilwertungen erscheint</li>
 <li>gib die Namen der Trefferzonen und deren Wertung für alle Pfeile ein. Namen der Wertungszonen müssen nur für den ersten Pfeil eingegeben werden. Die Punktzahl muss für alle Pfeile festgelegt werden.</li>
+</ul>
+<li>Scheibenschiessen</li>
+<ul>
+<li>tippe auf 'Scheibenauflage definieren' und gibt die Bezeichnung der Wertungsringe und die betreffende Punktzahl ein. Wähle die Farbe des Wertungsringe durch auswählen.</li> 
+</ul>
 <li>Sichern sichert deine Eingaben, Abbrechen verwirft die Änderungen</li>
 </ul>
 <p>
-<b>Tipp:</b> Wenn eine neue Version der App mit angepassten/neuen Wertungsarten verfügbar ist (siehe Info zur Version im App Store) sind diese für dich nicht sichtbar wenn du bereits Wertungsarten angepasst, gelöscht, oder neue Wertungsarten angelegt hast. Die App verwendet weiter die von dir veränderten Wertungsarten. Falls du die neu enthaltenen Wertungsarten verwenden möchtest muss du die Wertungsarten zurücksetzen (s.u.). Deine Änderungen gehen dabei verloren.
-</p>
 
 <h2 id="wertung_sichern">Kann ich Wertungsarten sichern?</h2>
 Verwende die Teilen Funktion ( siehe <a href="#wertung_teilen">Teilen von Wertungsarten</a> ) um eine Sicherungskopie der von Dir erstellten oder angepassten Wertungsarten zu erstellen.
