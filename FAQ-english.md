@@ -643,7 +643,7 @@ App supports adding new scoring systems. These can be configured to your needs. 
 </ul>
 <li>For 3D archery enter</li>
 <ul>
-<li>No. scoring areas: sets the no. of scoring areas on a target, default is 2</li>
+<li>No. scoring areas: sets the no. of scoring areas on targets, default is 2</li>
 <li>No. arrows per end: sets the no. of arrows consecutively shot on a target, default is 1</li>
 <li>Stop on first hit: stop shooting after first hit, or shoot full no. of arrows set above. Default is 'shoot all arrows'</li>
 <li>Allow negative score: enables use of negative arrow scores. Default is off</li>
@@ -651,8 +651,20 @@ App supports adding new scoring systems. These can be configured to your needs. 
 <li>tap on 'Add scores', the screen to set scores for arrows by scoring areas is shown</li>
 <li>enter names of the scoring areas and respective scores</li>
 </ul>
+<li>For target archery enter</li>
+<ul>
+<li>Number of scoring rings on the target face</li>
+<li>Number of arrows per end</li>
+<li>Number of ends. Tap Enable to enter a value, tap Disable to leave unset (which means you can shoot as many ends as you want.</li>
+<li>Distance, tap on Enable to enter a value and distance unit. Tap on Disable if you don't need distance info</li>
+<li>When done tap on Set target face</li>
+<li>Enter names for scoring rings, the score and select a color.</li>
+</ul>
 <li>tap 'Save' to save new scoring system, tap Discard to discard changes</li>
 </ul>
+<p>
+The number of ends, number of arrows per end and distance are used as defaults. You can change them when starting a new round.
+</p>
 
 
 <h2 id="del_scoring_systems">Can I delete unused scoring systems?</h2>
