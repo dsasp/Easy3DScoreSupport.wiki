@@ -180,5 +180,5 @@ Please put the following information into the email / issue:
   - Support for export of archer scores as comma-separated values (CSV) - Easy3DScore Pro only
   - bug fixes and minor updates of user interface
 - v2.1.0
-  - Better support for target archery. Support definition of target faces.
+  - Better support for target archery. Support custom target faces.
   - New built-in scoring systems
