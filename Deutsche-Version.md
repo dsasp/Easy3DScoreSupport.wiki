@@ -3,7 +3,7 @@
 Easy3DScore ist eine App für Bogenschützen. Verwende die App zur Dokumentation und Auswertung von Ergebnissen auf einem 3D Parcours oder
 beim Schiessen auf Scheiben. 
 
-Die App bietet eine detaillierte Treffer-Auswertung pro Schütze. Die Auswertung erfolgt nach Trefferzone, Ziel, und nach Entfernung. Die Auswertung nach Entfernung benötigt einen Parcours in dem Zielentfernungen hinterlegt sind.
+Die App bietet eine detaillierte Treffer-Auswertung pro Schütze. Die Auswertung erfolgt nach Trefferzone, Ziel, und ggfs. nach Entfernung falls bei einer 3D Runde ein Parcours mit hinterlegter Zielentfernung verwendet wird. 
 
 Ergebnisse können dauerhaft gespeichert werden. Eine Zusammenfassung der Ergebnisse kann als PDF Datei mit Freunden geteilt werden. Die PDF Datei kann auf fast allen Geräten angeschaut werden. Du kannst aber auch vollständige Ergebnisse teilen. Diese können in die App importiert werden.
 
