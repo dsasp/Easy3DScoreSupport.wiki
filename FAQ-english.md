@@ -655,7 +655,7 @@ App supports adding new scoring systems. These can be configured to your needs. 
 <ul>
 <li>Number of scoring rings on the target face</li>
 <li>Number of arrows per end</li>
-<li>Number of ends. Tap Enable to enter a value, tap Disable to leave unset (which means you can shoot as many ends as you want.</li>
+<li>Number of ends. Tap Enable to enter a value, tap Disable to leave unset (which means you can shoot as many ends as you want).</li>
 <li>Distance, tap on Enable to enter a value and distance unit. Tap on Disable if you don't need distance info</li>
 <li>When done tap on Set target face</li>
 <li>Enter names for scoring rings, the score and select a color.</li>
