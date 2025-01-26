@@ -179,3 +179,6 @@ Please put the following information into the email / issue:
   - Easy3DScore free version now has limitations. Easy3DScore Pro offers full functionality and is available as in-app purchase.
   - Support for export of archer scores as comma-separated values (CSV) - Easy3DScore Pro only
   - bug fixes and minor updates of user interface
+- v2.1.0
+  - Better support for target archery. Support definition of target faces.
+  - New built-in scoring systems
