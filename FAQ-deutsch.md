@@ -487,6 +487,7 @@ Die voreingestellte Wertungsart für neue Runden lässt sich entsprechend anpass
 <h2 id="wozu_parcours">Wozu brauche ich einen Parcours?</h2>
 <p>
 Du brauchst nicht unbedingt einen Parcours um eine Runde zu starten. Runden können auch ohne Parcours gestartet werden. 
+Ein Parcours kann nur für 3D Runden verwendet werden. 
 </p>
 <p>
 Ein Parcours kann aber zusätzliche, nützliche Information welche in der Runde verwendet wird enthalten. Der Name des Parcours wird z.B. mit den Ergebnissen gespeichert wenn du die Runde sicherst. Damit kannst du später nachvollziehen wo die Runde war. Andere Information, z.B. Zielentfernung, wird für die Trefferauswertung der Runde verwendet.
@@ -494,9 +495,6 @@ Ein Parcours kann aber zusätzliche, nützliche Information welche in der Runde 
 <p>
 Ein Parcours kann Information zu Zielen enthalten. Zielinformation besteht aus einer Ziel-Beschreibung (z.B. Hirsch), der Entfernung und Notizen. 
 Die Beschreibung wird automatisch während der Runde auf dem Bildschirm für die Treffereingabe angezeigt. Durch tippen auf 'Ziel #' kann die Zielinformation komplett angezeigt und bearbeitet werden. Damit kannst Du Zielinformation auch während der Runde bearbeiten. Voraussetzung ist, dass ein Parcours für die Runde ausgewählt wurde. Zielentfernung, sofern vorhanden, wird in das Ergebnis der Runde übernommen. Sind Entfernungen angegeben erfolgt eine zusätzliche Auswertung der Treffer nach Entfernung.
-</p>
-<p>
-<b>Tipp:</b> Ein Parcours ist nicht nur für eine 3D Runde nützlich. Du kannst einen Parcours auch beim Schiessen auf Scheiben einsetzen. Lege einen Parcours an und füge ein Ziel pro Passe hinzu. Gibt die Entfernung für jede Passe ein. Wenn du den Parcours jetzt für eine Scheiben-Runde verwendest bekommst du eine Auswertung der Treffer nach Entfernung.
 </p>
 <p>
 Hilfe zum definieren von Zielinformation findest du weiter unten.
@@ -621,7 +619,7 @@ Alternativ kannst du auch eine Sicherungskopie aller Daten und Einstellungen mac
 
 <h2 id="wertungsarten">Welche Wertungsarten gibt es?</h2> 
 <p>
-Die Easy3DScore App enthält bereits einige vordefinierter Wertungsarten für 3D Bogenschiessen, und für das Bogenschiessen auf Scheiben. Du kannst die vordefinierten Wertungsarten anpassen, oder neue Wertungsarten anlegen.
+Die Easy3DScore App enthält bereits vordefinierter Wertungsarten für 3D Bogenschiessen, und für das Bogenschiessen auf Scheiben. Du kannst die vordefinierten Wertungsarten anpassen, löschen, oder neue Wertungsarten selbst anlegen.
 </p>
 <p>
 Die Wertungsart für eine Runde wird beim Start einer Runde ausgewählt. Die Auswahlliste beim Starten einer neuen Runde zeigt aber nur den Namen und eine Kurzbeschreibung der Wertungsart. Um alle Details einer Wertungsart anzuzeigen
@@ -635,8 +633,9 @@ Die Wertungsart für eine Runde wird beim Start einer Runde ausgewählt. Die Aus
 
 <h2 id="wertung_anpassen">Wie passe ich eine Wertungsart an?</h2>
 <p>
-Die App erlaubt es die vordefinierten Wertungsarten anzupassen. Du kannst
+Die App erlaubt es die vordefinierten Wertungsarten anzupassen. Du kannst bei Wertungsarten für 3D Runden
 den Namen der Wertungsart, Pfeilwertungen für Trefferzonen oder die Namen der Trefferzonen nach deinen Wünschen anpassen.
+Bei Wertungsart für das Scheibenschießen kannst Du die Zielentfernung und die Definition der Scheibenauflage anpassen.
 </p>
 
 <ul>
@@ -646,26 +645,27 @@ den Namen der Wertungsart, Pfeilwertungen für Trefferzonen oder die Namen der T
 <li>Sichern sichert deine Eingaben, Abbrechen verwirft die Änderungen</li>
 </ul>
 
-<p>
-<b>Tipp:</b> Wenn eine neue Version der App mit angepassten/neuen Wertungsarten verfügbar ist (siehe Info zur Version im App Store) sind diese für dich nicht sichtbar wenn du bereits Wertungsarten angepasst, gelöscht, oder neue Wertungsarten angelegt hast. Die App verwendet weiter die von dir veränderten Wertungsarten. Falls du die neu enthaltenen Wertungsarten verwenden möchtest muss du die Wertungsarten zurücksetzen (s.u.). Deine Änderungen gehen dabei verloren.
-</p>
-
 <h2 id="wertung_anlegen">Wie lege ich eine neue Wertungsart an?</h2>
 <p>
 Die App erlaubt es neue Wertungsarten hinzuzufügen. Dabei kannst du alle Parameter der Wertungsart selbst festlegen.
+Beim Anlegen einer Wertungsart musst Du festlegen ob diese für das Scheibenschiessen oder für eine 3D Runde verwendet werden soll.
 </p>
 
 <ul>
 <li>gehe zum Startbildschirm und tippe auf 'Wertung', die Liste der vorhandenen Wertungsarten erscheint</li>
 <li>tippe auf 'Neu', der Bildschirm für das Anlegen einer neuen Wertungsart erscheint</li>
-<li>fülle zuerst folgende Felder im oberen Teil des Bildschirms aus</li>
+<li>gib zuerst den Namen und ggfs. eine Beschreibung ein. Anschliesssend wählst du den Typ der Wertungsart (3D Bogenschiessen oder Scheibenschiessen aus. Die weitern Eingabefelder ändern sich je nach Auswahl.</li>
 <ul>
 <li>Name: Name der Wertungsart, ein Name muss eingegeben werden</li>
 <li>Beschreibung: Kurzbeschreibung der Wertungsart, dieses Feld ist optional</li>
+<li>Wähle durch antippen den gewünschten Typ der Wertungsart</li>
+<li>3D Bogenschiessen</li>
+<ul>
 <li>Anzahl Trefferzonen: gibt an wieviele Wertungszonen die Ziele haben, die Voreinstellung ist 2</li>
 <li>Anzahl Pfeile pro Ziel: gibt an wieviele Pfeile auf jedes Ziel geschossen werden, die Voreinstellung ist 1</li>
 <li>Stopp nach erstem Treffer: legt fest ob alle Pfeile oder nur bis zum ersten Treffer geschossen wird. Die Voreinstellung ist 'alle Pfeile werden geschossen'</li>
 <li>Negative Wertung erlauben: ermöglicht die Eingabe negativer Pfeilwertungen. Die Voreinstellung erlaubt keine negativen Wertungen.</li>
+</ul>
 </ul>
 <li>überprüfe deine bisherigen Eingaben vor dem nächsten Schritt. Anzahl Pfeile/Wertungszonen können später nicht mehr geändert werden.</li>
 <li>tippe auf 'Pfeilwertungen hinzufügen', der Bereich für die Eingabe der Pfeilwertungen erscheint</li>
