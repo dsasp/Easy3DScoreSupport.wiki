@@ -457,17 +457,15 @@ The default scoring system for new event can be changed in a similar manner.
 
 <h2 id="why_using_course">Why using a course?</h2>
 <p>
-You do not need a course. You can start an event w/o a course.
+You do not need a course for a 3D event. You can start a 3D event w/o a course. Target archery does not support courses.
 </p>
 <p>
-A course contains additional useful information which is associated with an event if you select the course for an event. Some information is shown during the event, other information is used to create/improve statistics and is stored as part of event result in event history. 
+A course contains additional useful information which is associated with a 3D archery event if you select the course for the event. Some information is shown during the round, other information is used to create/improve statistics and is stored as part of round results in event history. 
 </p>
 <p>
 A course can include target information. Target information consists of a description (e.g. Grizzly), a distance and notes for every target. Target description is shown on the target scoring screen, distance and notes are only a tap away. Tap on 'Target #' to view/edit target information from the scoring screen. This allows to edit target information during an event (if a course was selected for the event). Target distance, if provided, is included in event statistics and used to create distance-based statistics. 
 </p>
 <p>
-<b>Hint:</b> Courses are not only useful for 3D archery, but are also useful when shooting targets. Create a course, add a target for every end, and include target distance information. Use the course for your indoor/outdoor target shots to get additional statistics by target distance.
-</p>
 <p>
 See below for instructions how to capture target information. 
 </p>
