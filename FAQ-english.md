@@ -638,6 +638,9 @@ App supports adding new scoring systems. These can be configured to your needs. 
 <ul>
 <li>Name: name of the scoring system, name is required</li>
 <li>Description: short description of scoring system, description is optional</li>
+<li>Select archery type. Depending on your choice you need to enter different data.</li>
+</ul>
+<ul>
 <li>No. scoring areas: sets the no. of scoring areas on a target, default is 2</li>
 <li>No. arrows per end: sets the no. of arrows consecutively shot on a target, default is 1</li>
 <li>Stop on first hit: stop shooting after first hit, or shoot full no. of arrows set above. Default is 'shoot all arrows'</li>
