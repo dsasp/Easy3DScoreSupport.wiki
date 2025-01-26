@@ -657,12 +657,11 @@ App supports adding new scoring systems. These can be configured to your needs. 
 <li>Distance, tap on Enable to enter a value and distance unit. Tap on Disable if you don't need distance info</li>
 <li>When done tap on Set target face</li>
 <li>Enter names for scoring rings, the score and select a color.</li>
+<li>Note: the number of ends, number of arrows per end and distance are used as defaults. You can change them when starting a new round.</li>
 </ul>
 <li>tap 'Save' to save new scoring system, tap Discard to discard changes</li>
 </ul>
-<p>
-The number of ends, number of arrows per end and distance are used as defaults. You can change them when starting a new round.
-</p>
+
 
 
 <h2 id="del_scoring_systems">Can I delete unused scoring systems?</h2>
