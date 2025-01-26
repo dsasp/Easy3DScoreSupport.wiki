@@ -7,13 +7,11 @@ Built-in scoring systems can be modified to fit your needs. New scoring systems 
 
 Archery events can be saved to event history for later review/analysis. The app provides detailed statistics for every archer. Statistics are available by scoring zone, target, and target distance. Statistics for target distance require use of a course with target distance information included. Event summary can be shared as PDF file which are can be displayed on most devices, or you can share full event results for import into the app.
 
-You can create courses in the app. Course data includes course name, address and target information (description, distance, notes). Target info is displayed when scoring a target. You can easily share courses with other archers, and import courses shared by others. 
-
-Courses are not only useful for 3D archery, but are also useful when shooting indoor targets. Create a course, add a target for every end and include target distance information. Use the course for your indoor shots to get statistics by target distance.
+You can create courses for use with 3D archery in the app. Course data includes course name, address and target information (description, distance, notes). Target info is displayed when scoring a target. You can easily share courses with other archers, and import courses shared by others. 
 
 App supports backup of all app data and settings to a file. Backup files can be restored on current or new device.
 
-App was built with focus on 3D archery but you can use it to track scores for almost any kind of target. Just create your own scoring in the app.
+App was built with focus on 3D archery but you can also use it for target archery and field archery.
 
 App runs on iOS and iPadOS devices with OS 15.5 or higher, but is optimized for use on iPhones.
 
