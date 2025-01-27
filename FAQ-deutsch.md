@@ -79,7 +79,7 @@ Tippe auf die Zeile um eine Einstellung anzupassen.
 <li>wähle eine Wertungsart, oder verwende die voreingestellte Wertungsart (**)</li>
 <li>wähle einen Parcours, oder starte die Runde ohne Parcours</li>
 <li>passe die Erweiterten Einstellungen an, oder verwende die Standardeinstellungen</li>
-<li>tippe auf 'Runde starten'</li>
+<li>tippe auf 'Runde starten' (***)</li>
 </ul>
 <p>
 (*) Der erste Schütze in der Schützenliste ist automatisch für eine Runde vorgewählt. 
@@ -90,6 +90,9 @@ Siehe <a href="#standard_schuetze">Wie ändere ich den Standard Schützen für e
 (**) Die voreingestellte Wertungsart für eine neue Runde ist der erste Eintrag in der Liste der Wertungsarten. 
 <b>Tipp: Schiebe die meistgenutzte Wertungsart an den Anfang der Liste. Damit wird sie die Voreinstellung.</b> 
 Siehe <a href="#wertung_reihenfolge">Kann ich die Reihenfolge der Wertungsarten ändern?</a>.
+</p>
+<p>
+(***) Falls Du eine Wertungsart für Scheibenschießen ausgewählt hast erscheint jetzt ein Bildschirm auf dem Du, falls gewünscht, noch Einstellungen für die Runde vornehmen kannst. 
 </p>
 
 
