@@ -684,7 +684,7 @@ Beim Anlegen einer Wertungsart musst Du festlegen ob diese für das Scheibenschi
 </ul>
 <li>Scheibenschiessen</li>
 <ul>
-<li>tippe auf 'Scheibenauflage definieren' und gibt die Bezeichnung der Wertungsringe und die betreffende Punktzahl ein. Wähle die Farbe des Wertungsringe durch auswählen.</li> 
+<li>tippe auf 'Scheibenauflage definieren' und gibt die Bezeichnung der Wertungsringe und die Punktzahl ein. Setze die Farbe der Wertungsringe durch tippen auf den Namen der Farbe. Wähle aus den angezeigten Farben.</li> 
 </ul>
 <li>Sichern sichert deine Eingaben, Abbrechen verwirft die Änderungen</li>
 </ul>
