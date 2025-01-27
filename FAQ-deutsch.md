@@ -657,11 +657,9 @@ Beim Anlegen einer Wertungsart musst Du festlegen ob diese für das Scheibenschi
 <ul>
 <li>gehe zum Startbildschirm und tippe auf 'Wertung', die Liste der vorhandenen Wertungsarten erscheint</li>
 <li>tippe auf 'Neu', der Bildschirm für das Anlegen einer neuen Wertungsart erscheint</li>
-<li>gib zuerst den Namen und ggfs. eine Beschreibung ein. Anschliessend wählst du den Typ der Wertungsart aus. Du kannst zwischen 3D Bogenschiessen und Scheibenschiessen wählen. Die weiteren Eingabefelder ändern sich je nach Auswahl.</li>
-<ul>
-<li>Name: Name der Wertungsart, ein Name muss eingegeben werden</li>
-<li>Beschreibung: Kurzbeschreibung der Wertungsart, dieses Feld ist optional</li>
-<li>Wähle durch antippen den gewünschten Typ der Wertungsart und gib die entsprechenden Werte an.</li>
+<li>gib den Namen der Wertungsart ein, ein Name muß angegeben werden</li>
+<li>gib eine Beschreibung ein. Beschreibung ist optional</li>
+<li>Wähle durch antippen den Typ der Wertungsart aus (3D Bogenschiessen oder Scheibenschiessen). Die weiteren Eingabefelder ändern sich je nach Auswahl.</li>
 <li>3D Bogenschiessen</li>
 <ul>
 <li>Anzahl Trefferzonen: gibt an wieviele Wertungszonen die Ziele haben, die Voreinstellung ist 2</li>
