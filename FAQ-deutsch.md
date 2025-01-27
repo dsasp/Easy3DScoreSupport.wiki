@@ -659,7 +659,7 @@ Beim Anlegen einer Wertungsart musst Du festlegen ob diese für das Scheibenschi
 <li>tippe auf 'Neu', der Bildschirm für das Anlegen einer neuen Wertungsart erscheint</li>
 <li>gib den Namen der Wertungsart ein, ein Name muß angegeben werden</li>
 <li>gib eine Beschreibung ein. Beschreibung ist optional</li>
-<li>Wähle durch antippen den Typ der Wertungsart aus (3D Bogenschiessen oder Scheibenschiessen). Die weiteren Eingabefelder ändern sich je nach Auswahl.</li>
+<li>wähle durch antippen den Typ der Wertungsart aus (3D Bogenschiessen oder Scheibenschiessen). Die weiteren Eingabefelder ändern sich je nach Auswahl.</li>
 <li>3D Bogenschiessen</li>
 <ul>
 <li>Anzahl Trefferzonen: gibt an wieviele Wertungszonen die Ziele haben, die Voreinstellung ist 2</li>
@@ -674,7 +674,7 @@ Beim Anlegen einer Wertungsart musst Du festlegen ob diese für das Scheibenschi
 <li>Entfernung zum Ziel. Tippe auf Aktivieren um einen Wert eingeben zu können. Dann kannst du auch die Einheit für die Entfernung auswählen. Tippe auf Deaktivieren wenn du die Werte nicht benötigst.</li>
 </ul>
 </ul>
-<li>überprüfe deine bisherigen Eingaben vor dem nächsten Schritt. Einige Werte können später nicht mehr geändert werden.</li>
+Überprüfe deine bisherigen Eingaben vor dem nächsten Schritt. Einige Werte können später nicht mehr geändert werden.
 <li>3D Bogenschießen</li>
 <ul>
 <li>tippe auf 'Pfeilwertungen hinzufügen', der Bereich für die Eingabe der Pfeilwertungen erscheint</li>
