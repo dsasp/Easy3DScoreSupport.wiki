@@ -529,6 +529,9 @@ Der Parcoursname muß eingetragen werden. Die anderen Felder sind optional. Das 
 Zielinformation besteht aus einer Ziel-Beschreibung, der Entfernung und Notizen. Die Beschreibung (z.B Hirsch) erscheint auf dem Bildschirm für die Treffereingabe unterhalb der Zielnummer. Die Entfernung und Notizen werden dort durch tippen auf 'Ziel #' sichtbar.
 </p>
 <p>
+<b>Einschränkung:</b> Der Begriff Ziel meint eine Station im 3D Bogenparcours. Für jede Station kann nur eine Entfernung angegeben werden. Falls an der Station eine Tiergruppe steht kannst du nur für eines der Tiere die Entfernung angeben.
+</p>
+<p>
 <b>Tipp:</b>Vergiss nicht die Einheit für die Entfernung beim Erstellen des Parcours anzugeben. Du kannst die Einheit aber auch später hinzufügen/ändern.</b>
 </p>
 <p>
@@ -651,7 +654,7 @@ Bei Wertungsart für das Scheibenschießen kannst Du die Zielentfernung und die 
 <h2 id="wertung_anlegen">Wie lege ich eine neue Wertungsart an?</h2>
 <p>
 Die App erlaubt es neue Wertungsarten hinzuzufügen. Dabei kannst du alle Parameter der Wertungsart selbst festlegen.
-Beim Anlegen einer Wertungsart musst Du festlegen ob diese für das Scheibenschiessen oder für eine 3D Runde verwendet werden soll.
+Beim Anlegen einer Wertungsart musst Du festlegen ob diese für das Scheibenschießen oder für eine 3D Runde verwendet werden soll.
 </p>
 
 <ul>
@@ -659,15 +662,15 @@ Beim Anlegen einer Wertungsart musst Du festlegen ob diese für das Scheibenschi
 <li>tippe auf 'Neu', der Bildschirm für das Anlegen einer neuen Wertungsart erscheint</li>
 <li>gib den Namen der Wertungsart ein, ein Name muß angegeben werden</li>
 <li>gib eine Beschreibung ein. Beschreibung ist optional</li>
-<li>wähle durch antippen den Typ der Wertungsart aus (3D Bogenschiessen oder Scheibenschiessen). Die weiteren Eingabefelder ändern sich je nach Auswahl.</li>
-<li>3D Bogenschiessen</li>
+<li>wähle durch antippen den Typ der Wertungsart aus (3D Bogenschießen oder Scheibenschießen). Die weiteren Eingabefelder ändern sich je nach Auswahl.</li>
+<li>3D Bogenschießen</li>
 <ul>
 <li>Anzahl Trefferzonen: gibt an wieviele Wertungszonen die Ziele haben, die Voreinstellung ist 2</li>
 <li>Anzahl Pfeile pro Ziel: gibt an wieviele Pfeile auf jedes Ziel geschossen werden, die Voreinstellung ist 1</li>
 <li>Stopp nach erstem Treffer: legt fest ob alle Pfeile oder nur bis zum ersten Treffer geschossen wird. Die Voreinstellung ist 'alle Pfeile werden geschossen'</li>
 <li>Negative Wertung erlauben: ermöglicht die Eingabe negativer Pfeilwertungen. Die Voreinstellung erlaubt keine negativen Wertungen.</li>
 </ul>
-<li>Scheibenschiessen</li>
+<li>Scheibenschießen</li>
 <ul>
 <li>Anzahl Wertungsringe</li>
 <li>Anzahl Pfeile pro Passe</li>
