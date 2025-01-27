@@ -674,13 +674,15 @@ Beim Anlegen einer Wertungsart musst Du festlegen ob diese für das Scheibenschi
 <li>Entfernung zum Ziel. Tippe auf Aktivieren um einen Wert eingeben zu können. Dann kannst du auch die Einheit für die Entfernung auswählen. Tippe auf Deaktivieren wenn du die Werte nicht benötigst.</li>
 </ul>
 </ul>
+<p>
 Überprüfe deine bisherigen Eingaben vor dem nächsten Schritt. Einige Werte können später nicht mehr geändert werden.
+</p>
 <li>3D Bogenschießen</li>
 <ul>
 <li>tippe auf 'Pfeilwertungen hinzufügen', der Bereich für die Eingabe der Pfeilwertungen erscheint</li>
 <li>gib die Namen der Trefferzonen und deren Wertung für alle Pfeile ein. Namen der Wertungszonen müssen nur für den ersten Pfeil eingegeben werden. Die Punktzahl muss für alle Pfeile festgelegt werden.</li>
 </ul>
-<li>Scheibenschiessen</li>
+<li>Scheibenschießen</li>
 <ul>
 <li>tippe auf 'Scheibenauflage definieren' und gibt die Bezeichnung der Wertungsringe und die Punktzahl ein. Setze die Farbe der Wertungsringe durch tippen auf den Namen der Farbe. Wähle aus den angezeigten Farben.</li> 
 </ul>
