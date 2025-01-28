@@ -57,7 +57,7 @@
   <li><a href="#share_import_scoring_systems">How to share/import scoring systems?</a></li>
   <li><a href="#backup_scoring">How to backup scoring systems?</a></li>
   <li><a href="#preselect_scoring_system">Can I change scoring system pre-selected for new event?</a></li>
-  <li><a href="#restore_scoring_systems">Can I restore built-in scoring systems?</a></li>
+  <li><a href="#restore_scoring_systems">Can I restore built-in scoring systems which I deleted?</a></li>
   <li><a href="#backup">How do I create a backup of my app data and settings?</a></li>
   <li><a href="#restore">How do I restore a backup of my app data and settings?</a></li>
   <li><a href="#more">More questions?</a></li>
@@ -748,9 +748,9 @@ Move your favorite scoring system to the top of the list.
 You can also swipe left to delete an item from the list, or tap and hold on to an item and drag up/down to rearrange.
 </p>
 
-<h2 id="restore_scoring_systems">Can I restore built-in scoring systems?</h2>
+<h2 id="restore_scoring_systems">Can I restore built-in scoring systems which I deleted?</h2>
 <p>
-Easy3DScore ships with a set of built-in scoring systems. You can restore built-in scoring systems if needed.
+You can restore integrated scoring types that you have deleted at any time. Other scoring types contained in the list will be retained.
 </p>
 <ul>
 <li>go to the start screen</li>
@@ -759,8 +759,7 @@ Easy3DScore ships with a set of built-in scoring systems. You can restore built-
 <li>confirm restoring built-in scoring systems</li>
 </ul>
 <p>
-<b>Warning: restore resets all your changes and deletes scoring systems you created or imported.</b> 
-Ensure to save your changes before restoring built-in scoring systems. See section <a href="#backup_scoring">How to backup scoring systems?</a> for details.
+<b>Restored built-in scoring systems are appended to the end of the list.
 </p>
 
 <h2 id="backup">How do I create a backup of my app data and settings?</h2>
