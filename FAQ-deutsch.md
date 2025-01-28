@@ -789,9 +789,8 @@ Von Dir gelöschte vorinstallierte Wertungsarten sind nicht verloren. Sie könne
 <li>tippe auf 'Vordefinierte Wertungsarten', bestätige den Vorgang</li>
 </ul>
 <p>
-Wiederhergestellte Wertungarten findest Du am Ende der Liste.
+Wiederhergestellte Wertungsarten findest Du danach am Ende der Liste.
 </p>
-
 
 <h2 id="datensicherung">Wie sichere ich meine Daten und Einstellungen?</h2>
 <p>
