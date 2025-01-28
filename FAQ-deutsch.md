@@ -781,7 +781,7 @@ Wertungsarten zu importieren bedeutet eine Datei mit den Definitionen der Wertun
 
 <h2 id="wertung_zuruecksetzen">Kann ich gelöschte vorinstallierte Wertungsarten wiederherstellen?</h2>
 <p>
-Von Dir gelöschte vorinstallierte Wertungsarten sind nicht verloren. Sie können wiederhergestellt werden.
+Du kannst von Dir gelöschte integrierte Wertungsarten jederzeit wiederherstellen. Andere, in der Liste enthaltene Wertungsarten, bleiben dabei erhalten.
 </p>
 
 <ul>
