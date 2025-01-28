@@ -750,7 +750,7 @@ You can also swipe left to delete an item from the list, or tap and hold on to a
 
 <h2 id="restore_scoring_systems">Can I restore built-in scoring systems which I deleted?</h2>
 <p>
-You can restore integrated scoring types that you have deleted at any time. Other scoring types contained in the list will be retained.
+You can restore integrated scoring systems that you have deleted at any time. Other scoring systems contained in the list will be retained.
 </p>
 <ul>
 <li>go to the start screen</li>
@@ -759,7 +759,7 @@ You can restore integrated scoring types that you have deleted at any time. Othe
 <li>confirm restoring built-in scoring systems</li>
 </ul>
 <p>
-<b>Restored built-in scoring systems are appended to the end of the list.
+Restored built-in scoring systems are appended to the end of the list.
 </p>
 
 <h2 id="backup">How do I create a backup of my app data and settings?</h2>
