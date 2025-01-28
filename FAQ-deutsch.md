@@ -49,7 +49,7 @@
 	<li><a href="#wertung_löschen">Kann ich Wertungsarten löschen?</a></li>
 	<li><a href="#wertung_reihenfolge">Kann ich die Reihenfolge der Wertungsarten ändern?</a></li>
 	<li><a href="#wertung_teilen_importieren">Wie teile/importiere ich Wertungsarten?</a></li>
-	<li><a href="#wertung_zuruecksetzen">Kann ich die Wertungsarten zurücksetzen?</a></li>
+	<li><a href="#wertung_zuruecksetzen">Kann ich gelöschte vordefinierte Wertungsarten wiederherstellen?</a></li>
 	<li><a href="#datensicherung">Wie sichere ich meine Daten und Einstellungen?</a></li>
 	<li><a href="#datensicherung_wiederherstellen">Wie kann ich gesicherte Daten und Einstellungen wiederherstellen?</a></li>
 	<li><a href="#datenschutz">Was ist mit Datenschutz?</a></li>
@@ -779,10 +779,9 @@ Wertungsarten zu importieren bedeutet eine Datei mit den Definitionen der Wertun
 </p>
 
 
-<h2 id="wertung_zuruecksetzen">Kann ich die Wertungsarten zurücksetzen?</h2>
+<h2 id="wertung_zuruecksetzen">Kann ich gelöschte vordefinierte Wertungsarten wiederherstellen?</h2>
 <p>
-Die in der App vordefinierten Wertungsarten können bei Bedarf wiederhergestellt werden.
-<b>Alle von Dir vorgenommenen Anpassungen, neu erstellte und importierte Wertungsarten gehen verloren.</b>
+Von Dir gelöschte vordefinierte Wertungsarten können wiederhergestellt werden. Diese werden an das Ende der Liste von Wertungsarten angehängt.
 </p>
 
 <ul>
