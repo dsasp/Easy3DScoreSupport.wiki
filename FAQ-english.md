@@ -57,7 +57,7 @@
   <li><a href="#share_import_scoring_systems">How to share/import scoring systems?</a></li>
   <li><a href="#backup_scoring">How to backup scoring systems?</a></li>
   <li><a href="#preselect_scoring_system">Can I change scoring system pre-selected for new event?</a></li>
-  <li><a href="#restore_scoring_systems">Can I restore built-in scoring systems which I deleted?</a></li>
+  <li><a href="#restore_scoring_systems">How do I restore missing integrated scoring systems?</a></li>
   <li><a href="#backup">How do I create a backup of my app data and settings?</a></li>
   <li><a href="#restore">How do I restore a backup of my app data and settings?</a></li>
   <li><a href="#more">More questions?</a></li>
@@ -748,9 +748,10 @@ Move your favorite scoring system to the top of the list.
 You can also swipe left to delete an item from the list, or tap and hold on to an item and drag up/down to rearrange.
 </p>
 
-<h2 id="restore_scoring_systems">Can I restore built-in scoring systems which I deleted?</h2>
+<h2 id="restore_scoring_systems">How do I restore missing integrated scoring systems?</h2>
 <p>
-You can restore integrated scoring systems that you have deleted at any time. Other scoring systems contained in the list will be retained.
+You can restore built-in scoring systems that are missing in the list of scoring systems at any time. Integrated scoring systems may be missing because you deleted them or because you restored an app backup which does not include them.   
+Other scoring systems contained in the list will be retained.
 </p>
 <ul>
 <li>go to the start screen</li>
