@@ -178,3 +178,4 @@ Folgenden Information wird zur Bearbeitung eines Fehlers benötigt:
 - v2.1.0
   - Verbessert Unterstützung für Scheibenschießen. Definition von Scheibenauflagen.
   - Neue vordefinierte Wertungsarten
+  - Fehlende vordefinierte Wertungsarten lassen sich wieder herstellen (bestehende Wertungsarten bleiben erhalten)
