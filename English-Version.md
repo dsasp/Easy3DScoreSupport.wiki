@@ -178,3 +178,4 @@ Please put the following information into the email / issue:
 - v2.1.0
   - Better support for target archery. Support custom target faces.
   - New built-in scoring systems
+  - Restore missing built-in scoring systems (retain existing scoring systems)
