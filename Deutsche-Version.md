@@ -180,4 +180,4 @@ Folgenden Information wird zur Bearbeitung eines Fehlers benötigt:
   - Neue vordefinierte Wertungsarten
   - Fehlende vordefinierte Wertungsarten lassen sich wieder herstellen (bestehende Wertungsarten bleiben erhalten)
 - v2.1.1
-  - Manchmal auftretender Fehler in Runden Statistik (erreichbar Gesamtpunktzahl nicht korrekt) behoben. Fehler tritt nur bei Verwendung von (manchen) selbst erstellten Wertungsarten (mit mehrere Pfeilen pro Ziel und abhängig von den Pfeilwertungen) auf.
+  - Manchmal auftretender Fehler in Runden Statistik (erreichbar Gesamtpunktzahl nicht korrekt) behoben. Der Fehler tritt nur bei Verwendung von selbst erstellten Wertungsarten, mit mehrere Pfeilen pro Ziel und in Abhängigkeit von den definierten Pfeilwertungen, auf.
