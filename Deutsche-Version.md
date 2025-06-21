@@ -179,3 +179,5 @@ Folgenden Information wird zur Bearbeitung eines Fehlers benötigt:
   - Verbessert Unterstützung für Scheibenschießen. Definition von Scheibenauflagen.
   - Neue vordefinierte Wertungsarten
   - Fehlende vordefinierte Wertungsarten lassen sich wieder herstellen (bestehende Wertungsarten bleiben erhalten)
+- v2.1.1
+  - Manchmal auftretender Fehler in Runden Statistik (erreichbar Gesamtpunktzahl nicht korrekt) behoben. Fehler tritt nur bei Verwendung von (manchen) selbst erstellten Wertungsarten (mit mehrere Pfeilen pro Ziel und abhängig von den Pfeilwertungen) auf.
