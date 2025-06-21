@@ -180,4 +180,4 @@ Please put the following information into the email / issue:
   - New built-in scoring systems
   - Restore missing built-in scoring systems (retain existing scoring systems)
 - v2.1.1
-  - Fix round stats issue. Round stats for rounds using custom scoring system (multiple arrows and specific arrow scores) may show incorrect value for max achievable points in round.
+  - Fix round statistics issue. Statistics for rounds using custom scoring system (multiple arrows and specific arrow scores only) may show incorrect value for max achievable points in round.
