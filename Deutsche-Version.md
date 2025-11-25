@@ -181,3 +181,5 @@ Folgenden Information wird zur Bearbeitung eines Fehlers benötigt:
   - Fehlende vordefinierte Wertungsarten lassen sich wieder herstellen (bestehende Wertungsarten bleiben erhalten)
 - v2.1.1
   - Manchmal auftretender Fehler in Runden Statistik (erreichbar Gesamtpunktzahl nicht korrekt) behoben. Der Fehler tritt nur bei Verwendung von selbst erstellten Wertungsarten, mit mehrere Pfeilen pro Ziel und in Abhängigkeit von den definierten Pfeilwertungen, auf.
+- v2.2.0
+  - Anpassungen für iOS 26 (Liquid Glass Design) und kleinere Optimierungen
