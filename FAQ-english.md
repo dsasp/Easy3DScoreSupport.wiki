@@ -14,6 +14,7 @@
       		<li><a href="#show_total_score">Show total score</a></li>
       		<li><a href="#show_target_distance">Show target distance</a></li>
       		<li><a href="#special_scoring">Special scoring</a></li>
+                <li><a href="#rotate_archers">Rotate archers</a></li>
    		  </ul>
       </li>
     </ul>
@@ -114,6 +115,7 @@ The following extended settings are available
 <li>Show total score</li>
 <li>Show target distance</li>
 <li>Special scoring</li>
+<li>Rotate archers</li>
 </ul>
 
 <p>
@@ -187,6 +189,11 @@ Some event statistics have to be omitted or are incomplete if special scoring is
 </p>
 <p>
 Special scoring is not available if the selected 3D scoring system for the round allows more than 3 arrows per target/end. Special scoring is not supported for target archery.
+</p>
+<h4 id="rotate_archers">Rotate archers</h4>
+<p>
+This setting allows the order of the archers to be automatically rearranged each time the target changes.
+Default for this setting is 'off'.
 </p>
 
 <h2 id="how_do_i_track_scores">How do I track scores for a target?</h2>
