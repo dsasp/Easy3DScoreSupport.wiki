@@ -16,6 +16,7 @@
                         <li><a href="#ges_punkte">Gesamtpunktzahl anzeigen</a></li>
 			<li><a href="#entf_anzeigen">Zielentfernung anzeigen</a></li>
 			<li><a href="#sonderwertung">Sonderwertung</a></li>
+                        <li><a href="#schuetzen_rotieren">Schützen rotieren</a></li>
 		  </ul>
 	    </li>
       </ul>
@@ -119,6 +120,7 @@ Folgende Einstellungen gibt es
 <li>Gesamtpunktzahl anzeigen</li>
 <li>Zielentfernung anzeigen</li>
 <li>Sonderwertung</li>
+<li>Schützen rotieren</li>
 </ul>
 
 <p>
@@ -195,6 +197,11 @@ Einige Runden-Statistiken müssen weggelassen werden oder sind unvollständig fa
 </p>
 <p>
 Sonderwertungen sind nur verfügbar wenn die für eine Runde eingestellte Wertungsart nicht mehr als 3 Pfeile pro Ziel erlaubt.
+</p>
+
+<h4 id="schuetzen_rotieren">Schützen rotieren</h4>
+<p>
+Diese Einstellung ermöglich es die Reihenfolge der Bogenschützen bei jedem Wechsel des Ziels automatisch neu anzuordnen. Die Standardeinstellung ist 'nicht aktiviert'.
 </p>
 
 <h2 id="treffererfassung">Wie erfasse ich Treffer für ein Ziel?</h2>
