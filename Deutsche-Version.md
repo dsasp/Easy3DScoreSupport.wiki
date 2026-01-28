@@ -183,3 +183,6 @@ Folgenden Information wird zur Bearbeitung eines Fehlers benötigt:
   - Manchmal auftretender Fehler in Runden Statistik (erreichbar Gesamtpunktzahl nicht korrekt) behoben. Der Fehler tritt nur bei Verwendung von selbst erstellten Wertungsarten, mit mehrere Pfeilen pro Ziel und in Abhängigkeit von den definierten Pfeilwertungen, auf.
 - v2.2.0
   - Anpassungen für iOS 26 (Liquid Glass Design) und kleinere Optimierungen
+- v2.3.0
+  - Neue NFAS Wertungsarten hinzugefügt
+  - Schützen rotieren, automatisch Änderung der Schützen Reihenfolge bei Zielwechsel. 
