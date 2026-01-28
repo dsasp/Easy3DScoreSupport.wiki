@@ -183,3 +183,6 @@ Please put the following information into the email / issue:
   - Fix round statistics issue. Statistics for rounds using custom scoring system (multiple arrows and specific arrow scores only) may show incorrect value for max achievable points in round.
 - v2.2.0
   - Adaptations for iOS 26 (Liquid Glass design) and minor optimizations
+- v2.3.0
+  - New NFAS scoring systems added 
+  - Rotate archers, automatically change order of archers when switching target.
