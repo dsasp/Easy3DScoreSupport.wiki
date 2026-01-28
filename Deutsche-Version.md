@@ -185,4 +185,4 @@ Folgenden Information wird zur Bearbeitung eines Fehlers benötigt:
   - Anpassungen für iOS 26 (Liquid Glass Design) und kleinere Optimierungen
 - v2.3.0
   - Neue NFAS Wertungsarten hinzugefügt
-  - Schützen rotieren, automatisch Änderung der Schützen Reihenfolge bei Zielwechsel. 
+  - Schützen rotieren, automatische Änderung der Schützen Reihenfolge bei Zielwechsel. 
