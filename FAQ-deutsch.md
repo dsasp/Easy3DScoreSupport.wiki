@@ -124,8 +124,8 @@ Folgende Einstellungen gibt es
 </ul>
 
 <p>
-Einstellungen, ausser Sprachansagen, können während einer Runde verändert werden. 
-<b>Sprachansagen müssen vor Beginn einer neuen Runde aktiviert werden. Sonderwertung ist nur während einer Runde verfügbar.</b>
+<b>Einstellungen können auch während einer Runde verändert werden. 
+Sonderwertung ist nur während einer Runde verfügbar.</b>
 </p>
 <p>
 Tippe zur Anpassung der Einstellungen während einer Runde auf das Zahnradsymbol welches
@@ -157,12 +157,6 @@ Die Einstellung verändert das Verhalten der App wenn die Wertung des aktuellen 
 <p>
 Die Einstellung aktiviert/deaktiviert die Sprachansage für Wertungen während einer Runde. 
 </p>
-<p>
-<b>Sprachansagen müssen immer vor Beginn einer neuen Runde aktiviert werden.</b> Du kannst die Ansage aber während der Runde stumm schalten.
-Tippe dazu auf das Zahnradsymbol welches auf dem Bildschirm für die Treffereingabe unten in der Mitte zu sehen ist.
-Tippe auf 'Sprachansagen stumm schalten' um die Ansage stumm zu schalten, nochmaliges tippen aktiviert die Ansage wieder.
-</p>
-
 <p>
 <b>Wichtig: </b>Sprachansage erfordert dass der Schalter "Klingeln/Lautlos" auf der linken Seite des iPhones auf "Klingeln" steht, d.h. die rote Markierung ist nicht zu sehen. Bitte die Position des Schalters überprüfen und die Lautstärke so einstellen dass die Ansage zu hören ist. Bei zu geringer Lautstärke und/oder falscher Schalterposition ist die Sprachansage nicht hörbar.
 </p>
