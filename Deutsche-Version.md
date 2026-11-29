@@ -186,3 +186,6 @@ Folgenden Information wird zur Bearbeitung eines Fehlers benötigt:
 - v2.3.0
   - Neue NFAS Wertungsarten hinzugefügt
   - Schützen rotieren, automatische Änderung der Schützen Reihenfolge bei Zielwechsel. 
+- v2.3.4
+  - Behebt ein gelegentlich auftretendes Problem mit der Sprachansage.
+  - Es kann jetzt auf dem 'Info' Bildschirm geprüft werden ob eine neue Version der App verfügbar ist. 
