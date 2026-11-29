@@ -119,7 +119,7 @@ The following extended settings are available
 </ul>
 
 <p>
-You can change most settings during an event.
+<b>You can also change most settings during an event.
 Special scoring is available while event is in progress only</b>. 
 </p>
 
@@ -147,11 +147,6 @@ Default for this setting is 'off'.
 <h4 id="voice_announcement">Voice announcement</h4>
 <p>
 Setting enables voice announcement of scores.
-</p>
-<p>
-<b>Voice announcements must be activated before you start the event</b>, but you can mute/unmute voice announcements at any time during the event. 
-Tap on the gearwheel icon shown at bottom center of target scoring screen. Tap 'Mute voice announcements' to mute, tap again to unmute.
-Default for this setting is 'off'.
 </p>
 <p>
 <b>Important: </b>Voice announcement requires 'Ring'/'Silent' switch on the iPhone set to 'Ring', i.e. read marker on the switch not visible.
