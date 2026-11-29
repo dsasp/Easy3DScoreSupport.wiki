@@ -41,7 +41,7 @@ Es gibt keinen automatisierten Austausch von Daten mit anderen Geräten.
 Ausgewählte Daten können aber vom Nutzer manuell auf andere Geräte übertragen werden oder in die App geladen werden.
 Die App benötigt keinen Internetzugriff *).
 
-*) Die App funktioniert auch offline. Die Verwendung von In-App-Käufen oder die In-App-Bewertung erfordert eine Internetverbindung.
+*) Die App funktioniert auch offline. Die Verwendung von In-App-Käufen, die In-App-Bewertung, oder die Suche nach Aktualisierungen erfordert eine Internetverbindung.
 
 # Probleme melden
 <p>
