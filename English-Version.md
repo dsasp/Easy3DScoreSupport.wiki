@@ -186,3 +186,6 @@ Please put the following information into the email / issue:
 - v2.3.0
   - New NFAS scoring systems added 
   - Rotate archers, automatically change order of archers when switching target.
+- v2.3.4
+  - Fix intermittent issue with voice announcement (stops working after interruption like incoming call) 
+  - Add button to check for updates to About screen
